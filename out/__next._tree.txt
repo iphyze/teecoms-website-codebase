@@ -4,4 +4,4 @@
 :HL["/_next/static/chunks/0klr0xbjr24z9.css","style"]
 :HL["/images/digitalinvoice/digitalinvoice-logo-compact-light.svg","image"]
 :HL["/images/digitalinvoice/digitalinvoice-logo-compact-dark.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"SZ6PNBcbiMtQGNIR7soU7"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"PkVMTxRiHoh7Hfqoj1T0e"}

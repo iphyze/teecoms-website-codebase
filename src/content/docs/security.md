@@ -3,7 +3,7 @@ title: Security and compliance overview
 description: A source-reviewed overview of DigitalInvoice's authentication, authorisation, encryption, audit and NRS assurance status.
 version: 1.1
 effective:
-updated: 2026-11-25
+updated: 2026-12-01
 status: published
 pdf:
 ---
@@ -119,3 +119,8 @@ For security or privacy concerns, use the verified contact options on the [Teeco
 Read the [system architecture](/developers/architecture/) for trust boundaries, [API documentation](/developers/api/) for OAuth and webhooks, [invoice schema](/developers/data-structure/) for the local UBL-style mapping, and [the approved SLA](/sla/) for service terms effective 27 November 2026.
 
 **Documentation revision — 25 November 2026:** Recorded Teecoms' ISO/IEC 27001:2022 certification particulars and DigitalInvoice VAPT as in progress. Phase 5 sandbox and signing-readiness boundaries remain unchanged; NRS production licensing is still pending.
+
+
+## Reporting security vulnerabilities
+
+Please use our [vulnerability disclosure policy](/security/disclosure/) for reporting suspected security issues responsibly.

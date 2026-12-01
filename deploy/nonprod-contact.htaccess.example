@@ -1,0 +1,9 @@
+# VAPT-10 — staging ONLY; replace staging /api/.htaccess, not production.
+# Inherits AuthType/AuthName/AuthUserFile from the protected staging root.
+# Explicit Require valid-user avoids the production contact exception overriding Basic Auth.
+Options -Indexes
+Require all denied
+<Files "contact.php">
+    Require valid-user
+</Files>
+Header always set X-Robots-Tag "noindex, nofollow"

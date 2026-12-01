@@ -4,7 +4,7 @@ import path from 'node:path'
 import { renderMarkdown } from './markdown'
 
 const DOCS_DIR = path.join(process.cwd(), 'src/content/docs')
-const VALID_SLUGS = new Set(['developers', 'api', 'data-structure', 'samples', 'architecture', 'security', 'sla', 'timeline'])
+const VALID_SLUGS = new Set(['developers', 'api', 'data-structure', 'samples', 'architecture', 'security', 'sla', 'timeline', 'disclosure'])
 const FRONT_MATTER_KEYS = new Set(['title', 'description', 'version', 'effective', 'updated', 'status', 'pdf'])
 
 /** Small intentionally strict parser: no executable YAML or third-party YAML runtime. */

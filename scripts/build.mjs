@@ -11,6 +11,7 @@ import path from 'node:path'
 import process from 'node:process'
 import sharp from 'sharp'
 import { writeMailerEnv } from './write-mailer-env.mjs'
+import { buildCsp } from './build-csp.mjs'
 
 const ROOT = process.cwd()
 const BACKUP_DIR = path.join(ROOT, '.image-build-backup')
@@ -235,6 +236,8 @@ try {
   await runNextBuild()
   // Contact mailer settings from .env -> out/api/env.php
   await writeMailerEnv()
+  // VAPT-08: generate enforced hashes from the final exported HTML.
+  await buildCsp()
 } catch (error) {
   buildError = error
 } finally {

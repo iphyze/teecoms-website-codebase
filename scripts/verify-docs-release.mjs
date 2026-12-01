@@ -24,6 +24,7 @@ const DOC_ROUTES = Object.freeze({
   security: '/developers/security/',
   timeline: '/developers/timeline/',
   sla: '/sla/',
+  disclosure: '/security/disclosure/',
 })
 const STATUSES = new Set(['foundation', 'planned', 'draft', 'published', 'approved'])
 const IMAGE_MAGIC = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])

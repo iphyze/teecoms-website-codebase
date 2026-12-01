@@ -13,6 +13,7 @@ const DOC_PATHS = [
   ['security', '/developers/security/'],
   ['timeline', '/developers/timeline/'],
   ['sla', '/sla/'],
+  ['disclosure', '/security/disclosure/'],
 ]
 
 export default function sitemap() {

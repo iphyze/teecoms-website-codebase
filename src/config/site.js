@@ -19,7 +19,8 @@ export const site = {
   description:
     'Innovative ICT, telecommunications and digital transformation solutions for a connected future.',
   // Set NEXT_PUBLIC_SITE_URL in .env for production so canonical and Open Graph URLs resolve
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
+  url: process.env.NEXT_PUBLIC_SITE_URL || (process.env.NODE_ENV === 'production'
+    ? 'https://teecomsintegratedsolutions.ng' : 'http://localhost:3000'),
   locale: 'en_NG',
   // Live DigitalInvoice app address. Empty: the button scrolls to the feature list instead
   digitalInvoiceUrl: publicWebUrl(process.env.NEXT_PUBLIC_DIGITALINVOICE_URL),

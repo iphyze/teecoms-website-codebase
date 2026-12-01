@@ -1,5 +1,12 @@
 # Teecoms website changelog
 
+## 2026-12-01 — VAPT remediation Step 2 (VAPT-08, VAPT-12, VAPT-15)
+
+- Added production root `.htaccess`: fixed non-www HTTPS canonical redirects, security headers, no indexes/dotfiles, custom 404 and differentiated caching. Existing contact-directory ACL is preserved and explicitly copied into the export. Server banner removal is best-effort.
+- Added `scripts/build-csp.mjs` to the existing build wrapper after the mailer config step. Hashes every exported inline script, chooses shared or page-specific CSP within a 7,000-byte budget, fails on oversize/ambiguous input and never permits script unsafe-inline. Kept inline styles and Turnstile origins as requested. Production canonical defaults to the approved HTTPS host and is verified against exported metadata.
+- Added RFC 9116 `security.txt`, `/security/disclosure/` via existing DocsLayout and Markdown, footer/security links, sitemap and release verification. Added read-only two-host header checker and four unit tests. See `docs/VAPT-STEP2.md` for deployment, exact checks and manual acceptance.
+- Validation: 18 source/unit tests passed; local Apache HTTPS static fixtures passed header/cache/redirect and disclosure/404/contact ACL checks. Next build blocked by missing `sharp`; browser navigation blocked, full hydration, theme, Turnstile and real integration testing pending. No new dependency, no UI redesign, no API/database changes.
+
 ## 2026-11-26 — About and Services typography, card and layout refinement (Update 007)
 
 - Applied a reusable inline blue italic underline treatment to “Built” and “Your Business” in the About title, “Technology Solutions” in the Services introduction, and “Technology Services” in the catalogue title. Kept all approved copy, with no global heading or theme changes.
@@ -298,3 +305,10 @@
 - Restored the low-contrast, non-animated dotted mat over the homepage hero's subtle light/dark gradients (no wave/orb artwork, no change to slides or CTA functionality).
 - Fine-tuned the shared scroll-reveal easing for the whole site: softer entrance travel, 850ms eased transitions, and staggered card entrances. Existing native smooth anchor scrolling and `prefers-reduced-motion` handling remain intact; no scroll-wheel hijacking library or disruptive scroll locking added.
 - Added `tests/about-story-option2.test.mjs` for copy bindings, real portrait assets, theme/dot regression and accessibility motion safeguards. All four Node tests passed; JSX and CSS parsing passed. Isolated Chromium layout-fixture checks found no horizontal overflow at 320px, 390px or 1440px in light/dark themes. Full Next.js build remains unverified without local dependencies.
+
+
+## 2026-12-01 — VAPT Step 5: private environments and retest verification (VAPT-10, T7)
+
+- VAPT-10: documented private staging policy; added a staging-only TLS-only Basic Auth/noindex overlay and a separate contact-directory ACL, because the production contact.php exception would otherwise override the inherited access gate. No production website source, redirects, design, CSP generator or contact code changed.
+- VAPT-08/12/15, T7: extended the existing dependency-free `scripts/check-security-headers.mjs` to cover the API, strict API CSP, no-store (including invalid customer portal), blocked private paths via HEAD, API hostname-root security.txt and both production API HTTPS redirects. App CSP now compared with the full existing integration policy. Explicit two-host invocation remains supported; default/three-host mode checks all hosts. Added `docs/ENVIRONMENTS.md`, `docs/VAPT-REMEDIATION.md` and three regression tests.
+- Validation: 21 website source tests passed. Mocked API checker happy/failure paths and local Apache auth/header fixtures passed (91 assertions across the batch). Full Next build blocked by missing `sharp`; actual deployed pages, Turnstile, hydration, theme and live checker remain to be verified. No production requests made.

@@ -6,6 +6,7 @@ export const documentationLinks = [
   { label: 'PDF samples', href: '/developers/samples/' },
   { label: 'Architecture', href: '/developers/architecture/' },
   { label: 'Security', href: '/developers/security/' },
+  { label: 'Vulnerability disclosure', href: '/security/disclosure/' },
   { label: 'Implementation timeline', href: '/developers/timeline/' },
   { label: 'Service Level Agreement', href: '/sla/' },
 ]
