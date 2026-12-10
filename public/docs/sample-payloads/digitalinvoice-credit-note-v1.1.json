@@ -1,0 +1,98 @@
+{
+  "business_id": "6389237e-4f6e-4371-aece-aea5d2536df3",
+  "irn": "CN20261201-A7F4C2D9-20261202",
+  "issue_date": "2026-12-02",
+  "issue_time": "09:30:00",
+  "tax_point_date": "2026-12-02",
+  "actual_delivery_date": "2026-12-02",
+  "invoice_type_code": "380",
+  "invoice_kind": "B2B",
+  "note": "Credit for one returned riding horse, including its share of the original discount.",
+  "document_currency_code": "NGN",
+  "tax_currency_code": "NGN",
+  "accounting_supplier_party": {
+    "party_name": "Aldercrest Agro-Industrial Trading Limited",
+    "tin": "76348219-0001",
+    "email": "accounts@aldercrest.example.com",
+    "telephone": "+2348025550148",
+    "business_description": "Livestock, food and specialist industrial supplies; contract cultivation",
+    "postal_address": {
+      "street_name": "24 Cedar Trade Avenue",
+      "city_name": "Aba",
+      "postal_zone": "450102",
+      "lga": "NG-AB-ANO",
+      "state": "NG-AB",
+      "country": "NG"
+    }
+  },
+  "accounting_customer_party": {
+    "party_name": "Meridian Grove Procurement Limited",
+    "tin": "83419572-0001",
+    "email": "procurement@meridiangrove.example.com",
+    "telephone": "+2348035550193",
+    "business_description": "Agricultural and equestrian supplies procurement and distribution",
+    "postal_address": {
+      "street_name": "18 Willow Commerce Road",
+      "city_name": "Aba",
+      "postal_zone": "450211",
+      "lga": "NG-AB-ASO",
+      "state": "NG-AB",
+      "country": "NG"
+    }
+  },
+  "allowance_charge": [
+    {
+      "charge_indicator": false,
+      "amount": 37500
+    }
+  ],
+  "tax_total": [
+    {
+      "tax_amount": 42187.5,
+      "tax_subtotal": [
+        {
+          "taxable_amount": 562500,
+          "tax_amount": 42187.5,
+          "tax_category": {
+            "id": "STANDARD_VAT",
+            "percent": 7.5
+          }
+        }
+      ]
+    }
+  ],
+  "legal_monetary_total": {
+    "line_extension_amount": 600000,
+    "tax_exclusive_amount": 562500,
+    "tax_inclusive_amount": 604687.5,
+    "payable_amount": 604687.5
+  },
+  "invoice_line": [
+    {
+      "invoiced_quantity": 1,
+      "line_extension_amount": 600000,
+      "discount_amount": 0,
+      "discount_rate": 0,
+      "fee_rate": 0,
+      "fee_amount": 0,
+      "item": {
+        "name": "Recreational riding horse",
+        "description": "One returned riding horse from the original supply.",
+        "sellers_item_identification": "HORSE"
+      },
+      "price": {
+        "price_amount": 600000,
+        "base_quantity": 1,
+        "price_unit": "EA"
+      },
+      "hsn_code": "0101.29",
+      "product_category": "Horses; live, other than pure-bred breeding animals"
+    }
+  ],
+  "billing_reference": [
+    {
+      "irn": "DI20261201-A7F4C2D9-20261201",
+      "issue_date": "2026-12-01"
+    }
+  ]
+}

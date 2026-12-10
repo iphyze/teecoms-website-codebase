@@ -85,7 +85,7 @@ export default function DevelopersPage() {
             <span className={styles.statusIcon}><Workflow size={19} aria-hidden="true" /></span>
             <div>
               <h3>NRS MBS preparation</h3>
-              <p>The UBL-style adapter, local readiness checks and credential-gated sandbox client exist. Sandbox capability does not mean a live NRS integration has been established.</p>
+              <p>The UBL-style adapter, reference-data preflight, sandbox lifecycle and QR rendering have offline implementation candidates. NRS sandbox access and external acceptance are outstanding. See the project review for remaining SI and APP readiness gates.</p>
             </div>
             <span className={styles.statusValue} data-state="review">Sandbox-controlled</span>
           </div>
@@ -93,7 +93,7 @@ export default function DevelopersPage() {
             <span className={styles.statusIcon}><BadgeCheck size={19} aria-hidden="true" /></span>
             <div>
               <h3>ISO/IEC 27001:2022 certification</h3>
-              <p>Teecoms Integrated Solutions Limited is certified to ISO/IEC 27001:2022 for its Information Security Management System (certificate SCK/05/TIS/26/23/9804). <a href="/developers/security/">Certificate details and verification</a> are in the security overview; independent DigitalInvoice VAPT remains in progress.</p>
+              <p>Teecoms Integrated Solutions Limited is certified to ISO/IEC 27001:2022 for its Information Security Management System (certificate SCK/05/TIS/26/23/9804). <a href="/developers/security/">Certificate details and verification</a> are in the security overview; the independent VAPT report was received on 30 November 2026; infrastructure remediation and independent retest remain outstanding.</p>
             </div>
             <span className={styles.statusValue}>Certified</span>
           </div>

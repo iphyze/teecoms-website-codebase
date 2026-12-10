@@ -1,91 +1,89 @@
 ---
 title: System architecture and data flow
-description: DigitalInvoice application architecture, security trust boundaries, ERP integration and licence-gated NRS transaction flows.
+description: Standard DigitalInvoice system architecture and numbered NRS MBS data flows for the System Integrator and Access Point Provider application.
 version: 1.1
-effective:
-updated: 2026-11-25
+updated: 2026-12-08
 status: published
-pdf: /docs/digitalinvoice-architecture-v1.0.pdf
+pdf: /docs/digitalinvoice-architecture-v1.1.pdf
 ---
 
 # System architecture and data flow
 
-## Scope and deployment status
+DigitalInvoice is a multi-organisation invoicing service by Teecoms Integrated Solutions Limited, applying for both **System Integrator (SI)** and **Access Point Provider (APP)** roles in the Nigeria Revenue Service (NRS) Merchant Buyer Solution (MBS) programme. The diagrams below explain the logical connection with NRS MBS, including the data exchanged, security boundaries and conditional integration lifecycle. They do not disclose private addresses, credentials or customer information.
 
-DigitalInvoice is a multi-organisation invoicing application. Its browser-based React interface communicates with a PHP API backed by a relational database. It includes invoices, approvals, credit notes, payments and supporting documents. A separate, scoped ERP integration API and outbound webhook service allow authorised business applications to read records and receive event notifications.
-
-:::info How to read the diagrams
-**Implemented** indicates a path or control present in the reviewed application source, not independent verification of a live deployment. **Sandbox-gated** indicates an optional NRS request path which requires explicit server-side approval and authorised credentials. **Future / licence-gated** indicates a process described by the MBS model which is **not** an enabled production transport in DigitalInvoice. Sequence diagrams of NRS exchanges are target workflows, **not** evidence of successful clearance, signing, transmission or receipt.
+:::info Implementation and verification status — 8 December 2026
+Solid lines describe local application capabilities or local processing; dashed lines identify external NRS exchanges, sandbox-gated requests and planned operations. The core invoicing service is deployed according to the project records. The updated payload, sandbox lifecycle and QR rendering are offline implementation candidates, not independently verified deployments. No NRS sandbox access is available, no production licence has been granted, and no successful NRS clearance or transmission is claimed. Hosting-level TLS, tenant isolation and independent VAPT retest remain outstanding.
 :::
 
-The diagrams are public system-design overviews. They intentionally omit credentials, private network addresses, infrastructure topology, internal file paths and customer records. They are based on the DigitalInvoice service and document generator, including **Phase 5 changes reviewed 13 November 2026**. Hosting provider, geographical data location and independent production verification remain unconfirmed.
+## Standard system diagram — numbered data flow
 
-## Layered system and trust boundaries
+![DigitalInvoice and NRS MBS: system components, trust boundaries, numbered data flows and protocol legend](/docs/diagrams/digitalinvoice-nrs-system-data-flow-v1.1.svg)
 
-![Layered DigitalInvoice system architecture: browsers, PHP API, database, ERP applications, third-party providers and licence-gated NRS service](/docs/diagrams/digitalinvoice-system-architecture-v1.0.svg)
+Download the [two-page A3 landscape PDF v1.1](/docs/digitalinvoice-architecture-v1.1.pdf), [editable system SVG](/docs/diagrams/digitalinvoice-nrs-system-data-flow-v1.1.svg) or [300 dpi system PNG](/docs/diagrams/digitalinvoice-nrs-system-data-flow-v1.1.png). The print sheet includes the numbered protocol legend on the same page. The diagrams retain a white background in both site themes for consistent print and review.
 
-The **browser boundary** separates end-user devices from the application API. Browser requests use HTTPS in production and protected session cookies, with CSRF checks for state-changing operations. The **integration boundary** separates external ERP clients, whose short-lived bearer tokens are scoped to one organisation, from browser sessions. The **data boundary** encloses the API's database access, organisation-scoped records, audit events and selected AES-256-GCM-encrypted secrets. The **third-party boundary** covers external services: Google identity verification, Paystack payment processing, email delivery and approved webhook receivers. The **NRS boundary** is separate and remains licence-gated for production.
+### Components and boundaries
 
-| Connection | Purpose | Implemented protection / limitation |
-| --- | --- | --- |
-| Browser ↔ DigitalInvoice API | Invoices, approvals and account access | HTTPS requirement outside local mode, Secure/HttpOnly session cookies where applicable, JWT session binding, CSRF checks and role/organisation checks |
-| ERP client → integration API | Read-only customer, invoice, item, credit-note, payment and NRS status data | HTTPS deployment requirement, OAuth 2.0 client credentials, short-lived hashed bearer tokens, scopes and organisation boundaries |
-| API ↔ database | Application state and job/outbox records | Parameterised SQL, role and tenant checks; AES-256-GCM for designated secrets; database-at-rest disk encryption **not verified** |
-| API → ERP webhook receiver | Event notifications | Public HTTPS destination, DNS/IP checks, HMAC-SHA256 signed payload, queued delivery and retry logic |
-| API ↔ Paystack | Subscription payments and callbacks | HTTPS provider requests and signature validation of inbound Paystack webhooks |
-| Browser / API ↔ Google | Optional Google sign-in | Google ID token verification by the server; accounts and MFA policy still enforced |
-| API → email service | Verification, notifications, document delivery | Authenticated SMTP over SSL/TLS (port 465) to Teecoms' mail server `mail.teecomsintegratedsolutions.ng`; outbound mail is DKIM-signed for `teecomsintegratedsolutions.ng` |
-| API → NRS MBS sandbox | Authorised reference synchronisation and approved-invoice `/validate` testing | Explicit sandbox flag, approved HTTPS host, credential gate, TLS peer verification, official-code preflight and redacted audit summaries; **no successful external test evidenced** |
-| API → NRS MBS production | Future clearance, reporting and transmission | **Not enabled:** requires licence, testing, independent review and a separate production integration |
+- **Taxpayer staff and buyers:** browser sessions support invoice creation, approval, customer access and document downloads. The ERP client is a separate authorised, scoped read-only integration; invoice creation and approval remain in the application workflow.
+- **Teecoms:** the React application, PHP API and MySQL/MariaDB database enforce role and organisation boundaries. The NRS integration service builds UBL JSON, checks reference codes and manages the sandbox lifecycle. The document service renders PDFs and eligible QR evidence. The reporting queue tracks B2C deadlines and notifications provide secure document delivery.
+- **NRS MBS:** external reference lists, IRN validation, invoice validation, signing, confirmation, encrypted download, payment updates, APP exchange and reporting. MBS360 is operated externally and provides QR verification.
+- **Third parties:** Paystack supports subscription payments; authenticated email services deliver notifications. Google identity verification is an additional optional sign-in dependency, not part of the fiscal data flow.
 
-## B2B clearance — target sequence
+### Numbered connections and security
 
-![Target B2B clearance sequence: approved invoice, local UBL validation, NRS validation, sign, confirm, exchange and acknowledgement](/docs/diagrams/digitalinvoice-b2b-clearance-v1.0.svg)
+| Step | From → to | Data exchanged | Protocol / security |
+| --- | --- | --- | --- |
+| 1 | Staff ↔ web app | Invoice data, approval inputs | HTTPS; TLS 1.2+ design target; protected session |
+| 2 | Web app ↔ API | JSON, document data, role and status | HTTPS, session cookies, CSRF, RBAC |
+| 3 | ERP ↔ API | Read requests/results; outbound events | HTTPS, OAuth 2.0 client credentials and scopes; HMAC-SHA256 signed webhooks |
+| 4 | API ↔ database | Tenant records, reference cache, lifecycle events | Parameterised SQL; encrypted designated secrets; hosting storage encryption unverified |
+| 5 | API ↔ integration | Approved snapshot, IRN, payload preflight | Internal PHP calls; permissions and validation |
+| 6 | Integration ↔ NRS resources | Authorised code lists and dated snapshots | HTTPS JSON; NRS API headers; sandbox-gated |
+| 7 | Integration ↔ NRS SI | IRN, UBL payload, sign/confirm, encrypted download; planned update | HTTPS JSON; `x-api-key` and `x-api-secret`; durable sign claim |
+| 8 | API → reporting queue | Approved invoice and deadline | Internal database queue; dry-run tracking |
+| 9 | Queue → integration | Due report, retries and reconciliation | Planned worker; not operational |
+| 10 | Integration ↔ NRS APP | Health, lookup, transmit, notifications, pull and acknowledgement; reporting | HTTPS JSON; NRS headers; planned |
+| 11 | Integration → QR/PDF | Accepted evidence, matched IRN, QR data | Encrypted evidence; environment and identity gates |
+| 12 | Document service → buyer via UI | PDF and verification status | HTTPS; authorised portal or document access |
+| 13 | Document workflow → email service | Notification and document link | Authenticated SMTP/TLS; no NRS credentials |
+| 14 | API ↔ Paystack | Subscription checkout and webhook | HTTPS; provider signature validation |
+| 15 | Buyer ↔ MBS360 | Genuine QR scan and verification result | External NRS application; verification not tested by Teecoms |
 
-The implemented system creates, approves and locally validates invoices and can prepare a UBL-style JSON projection. **Phase 5 adds authenticated sandbox reference synchronisation, official-code checks and an explicit approved-invoice sandbox `/validate` request.** The NRS client also defines sandbox-only operations for signing, confirmation and transmission, but **there is no connected production orchestrator** linking an approved invoice to a licensed B2B clearance process.
+The public-facing HTTPS design targets TLS 1.2 or later; actual protocol support and hosting configuration must be independently verified. NRS credentials are server-held and separate from ERP tokens, with separate sandbox and production configuration. A line crossing in the diagram is not an additional connection.
 
-In the target B2B flow, an approved invoice is validated against business data and reference codes; an authorised service submits the structured document for NRS validation and signing; an authenticated response supplies IRN, CSID and QR evidence; the invoice is confirmed and delivered to the buyer; and the relevant transmission/acknowledgement steps are completed in accordance with the authorised MBS role. These steps are **future / licence-gated**, not current production events. DigitalInvoice does not generate or publish fake official evidence.
+## Clearance and reporting — sequence design
 
-:::warning Verification evidence is production-only
-The document renderer exposes verified IRN, CSID and QR values only when the record is explicitly confirmed in the **production** evidence environment, with a verification timestamp and required fields. Sandbox records and illustrative sample PDFs must never pass this production verification gate.
-:::
+![B2B and B2G clearance sequence with NRS endpoints and B2C 24-hour reporting flow, exception handling and evidence legend](/docs/diagrams/digitalinvoice-nrs-clearance-reporting-v1.1.svg)
 
-## B2C reporting — target sequence and 24-hour tracking
+Download the [editable workflow SVG](/docs/diagrams/digitalinvoice-nrs-clearance-reporting-v1.1.svg) or [300 dpi workflow PNG](/docs/diagrams/digitalinvoice-nrs-clearance-reporting-v1.1.png). Both flows are also included on page 2 of the A3 PDF.
 
-![Target B2C reporting sequence with the local 24-hour queue timer and future NRS reporting](/docs/diagrams/digitalinvoice-b2c-reporting-v1.0.svg)
+### B2B / B2G clearance
 
-For a simplified B2C invoice, the local queue is created at approval with a due timestamp **24 hours after approval**. The current CLI worker supports **dry runs only**: it records what a connector would attempt, produces local events and flags overdue items, but makes **zero NRS network submissions**. An approved B2C invoice in the local queue is therefore **not** proof it has been reported to NRS.
+The intended flow is create and approve an invoice, build the UBL payload and check current NRS resource data, complete preflight, validate the IRN, validate the invoice, sign, confirm and download. The sandbox candidate is manually advanced and guarded by approved configuration, verified reference data and explicit contract checks. A durable sign-attempt claim prevents automatic duplicate signing after an uncertain response. Downloaded NRS data is encrypted, not a ready-made PDF; decryption and matching IRN checks are required before evidence is presented. B2G is presently demonstrated at adapter level only, not as an end-to-end workflow.
 
-The future workflow requires an authorised production worker to validate and report eligible B2C invoices within the statutory reporting window, monitor acceptance, handle retries according to safe idempotency rules and alert on failures. Scheduled execution, remote acceptance and production delivery performance have not been verified. The service target in the [approved SLA](/sla/) takes effect only after licensed NRS production go-live; it is not a description of current NRS transmission.
+The planned APP exchange uses the health and lookup endpoints, `POST /transmit/{irn}`, notification handling, `GET /transmit/pull` and `PATCH /transmit/{irn}` for acknowledgement. All participating parties must acknowledge under the NRS exchange contract. Automatic submission on approval, live APP receipt processing and `PATCH /update/{irn}` payment updates remain outstanding. JAdES/CSID signing responsibilities require confirmation against the official contract before production activation. See the [API guide](/developers/api/) for the current endpoint inventory.
 
-## Buyer QR verification — intended external workflow
+### B2C reporting
 
-![Target buyer verification sequence using a real production QR code and the NRS MBS360 verification experience](/docs/diagrams/digitalinvoice-buyer-verification-v1.0.svg)
+NRS use cases specify reporting issued B2C receipts within 24 hours. The existing local queue records an approval-based due time (approval + 24 hours) and dry-run events only. It makes no remote reporting calls. The future worker must use the authorised reporting contract, enforce the actual issue-time deadline, reconcile acceptance and uncertain responses, and alert on failures. The precise fiscalization request contract and reporting host still require confirmation. A local queue entry or a locally rendered PDF is not evidence of regulatory reporting.
 
-The MBS documentation describes a buyer scanning a **genuine NRS-issued QR code** using the external MBS360 verification experience. The verification result comes from the NRS service, not from a DigitalInvoice-local mock QR. DigitalInvoice's production document evidence gate is designed to prevent sandbox-only or fictional identifiers from being displayed as verified production credentials. This diagram describes the **intended external verification journey**; it does not imply Teecoms operates MBS360 or that current sample QR codes are verifiable there.
+### QR and evidence boundary
 
-## Phase 5 controlled sandbox validation path
+The offline candidate prepares NRS QR data using the documented cryptographic approach and requires accepted signing evidence with matching-IRN confirmation before sandbox QR display. Sandbox evidence is clearly marked as not valid for tax purposes. Production verification requires separately authorised, verified production evidence. Unsigned documents display pending validation rather than a fabricated official QR. MBS360 verification and the actual rendered sandbox PDF remain untested.
 
-A privileged platform operator may synchronise one approved code-list catalogue at a time into the local resource cache, where only a verified provider response sets `synced`. Invoice readiness compares the approved document's frozen fields against those cached codes. An authenticated user with `invoices.approve` permission may then invoke the **sandbox-only** validation operation, subject to approved IDs, IRN format, UBL totals, catalogue match and configured HTTPS/credential gates.
+## Supporting diagrams — historical reference (v1.0)
 
-The sandbox response is recorded as a **redacted validation-test summary**, without changing the submission queue, adding verified production evidence or signing/transmitting the invoice. Certificate checks and production activation review are separate, advisory safeguards; the production HTTP sender is not implemented. The existing sequence SVGs depict **future end-to-end NRS workflows**, not a Phase 5 operational clearance sequence.
+The following older diagrams provide additional design context. They predate the Batch 1–3 candidate changes and are not the primary resubmission diagrams. Use the v1.1 sheets above for the current status and data flow.
 
-## Diagram legend and downloadable source
+- [Layered system architecture SVG](/docs/diagrams/digitalinvoice-system-architecture-v1.0.svg) and [Mermaid source](/docs/diagrams/digitalinvoice-system-architecture-v1.0.mmd).
+- [Original B2B clearance SVG](/docs/diagrams/digitalinvoice-b2b-clearance-v1.0.svg) and [Mermaid source](/docs/diagrams/digitalinvoice-b2b-clearance-v1.0.mmd).
+- [Original B2C reporting SVG](/docs/diagrams/digitalinvoice-b2c-reporting-v1.0.svg) and [Mermaid source](/docs/diagrams/digitalinvoice-b2c-reporting-v1.0.mmd).
+- [Buyer verification SVG](/docs/diagrams/digitalinvoice-buyer-verification-v1.0.svg) and [Mermaid source](/docs/diagrams/digitalinvoice-buyer-verification-v1.0.mmd).
+- [Historical A3 PDF v1.0](/docs/digitalinvoice-architecture-v1.0.pdf).
 
-| Classification | Meaning |
-| --- | --- |
-| Implemented | Application-side capability evidenced by source code; deployment is not independently attested |
-| Sandbox-gated | Optional NRS network path, enabled only with authorised sandbox configuration |
-| Future / licence-gated | Intended post-licence flow, not a live DigitalInvoice NRS operation |
-| External service | Provider or buyer-operated component beyond Teecoms' direct service boundary |
+## References and release history
 
-The diagrams above are downloadable as SVG by selecting **View full-size diagram** on each illustration. Corresponding editable Mermaid source files are provided for design review: [system architecture](/docs/diagrams/digitalinvoice-system-architecture-v1.0.mmd), [B2B clearance](/docs/diagrams/digitalinvoice-b2b-clearance-v1.0.mmd), [B2C reporting](/docs/diagrams/digitalinvoice-b2c-reporting-v1.0.mmd) and [buyer verification](/docs/diagrams/digitalinvoice-buyer-verification-v1.0.mmd). The [A3 landscape architecture PDF](/docs/digitalinvoice-architecture-v1.0.pdf) contains the four annotated diagrams and status legend.
+The [NRS MBS project review](/developers/project-review/) contains the programme scope, assurance and readiness gates; the [data structure](/developers/data-structure/) describes the implementation schema; the [security overview](/developers/security/) describes controls and unresolved assurance items. See the [approved SLA](/sla/) for conditional service targets and the [implementation timeline](/developers/timeline/) for dependencies.
 
-## NRS v1.1 protocol and signing boundaries
+Official source references: [NRS v1.1 documentation](https://einvoice.nrs.gov.ng/docs/), [invoice schema](https://einvoice.nrs.gov.ng/docs/system-integrator/invoice-schema), [APP exchange](https://einvoice.nrs.gov.ng/docs/access-point-providers/exchange), [download](https://einvoice.nrs.gov.ng/docs/access-point-providers/download), [QR code](https://einvoice.nrs.gov.ng/docs/system-integrator/qr-code?version=1.1), [B2C use cases](https://einvoice.nrs.gov.ng/docs/introduction/use-cases) and [SI signing responsibilities](https://einvoice.nrs.gov.ng/serivce-providers/system-integrators). Official contracts and actual regulatory acceptance remain authoritative.
 
-The latest [NRS System Integrator reference](https://einvoice.nrs.gov.ng/serivce-providers/system-integrators) documents ECDSA/JAdES signing expectations. The diagrams above depict **intended post-licence flows**, not proof that a local JAdES signer, an authorised APP exchange or NRS production sender has been deployed. The reviewed PHP client sends NRS `x-api-key` and secret headers only behind an approved sandbox gate; ERP OAuth clients use separate credentials. DigitalInvoice tracks NRS MBS v1.1 guidance for payment status, quantity codes and tax categories; production exchange remains subject to the licensing and testing dependencies in the [implementation timeline](/developers/timeline/).
-
-
-## Related documentation and changes
-
-The [API documentation](/developers/api/) describes authenticated ERP read access, webhooks and NRS limitations; the [invoice data structure](/developers/data-structure/) describes the local invoice projection, schema and field mapping; the [security overview](/developers/security/) describes application controls and assurance gaps. **Diagram set v1.0 — 7 November 2026:** original target architecture and future workflow diagrams. **Page revision 13 November 2026:** added Phase 5 implemented sandbox controls; the diagrams remain illustrative targets and are not presented as executed regulatory flows. Future diagrams use new, versioned filenames while retaining this page URL.
+**Version 1.1 — 8 December 2026:** standard numbered A3 system diagram, protocol legend, clearance sequence and B2C reporting flow. **Version 1.0 — November 2026:** original architecture and target sequences; retained as historical supporting material.

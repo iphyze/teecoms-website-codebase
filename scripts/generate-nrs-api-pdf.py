@@ -1,0 +1,9 @@
+"""Generate the API PDF and compatibility alias from the website Markdown (WeasyPrint, mistune)."""
+from pathlib import Path
+import re, shutil, mistune
+from weasyprint import HTML
+root=Path(__file__).resolve().parents[1]
+pub=root/'public/docs'
+s=(root/'src/content/docs/api.md').read_text()
+body=s.split('---',2)[2]; body=re.sub(r':::.*?\n','',body); body=body.replace('[[METHOD:','').replace(']]',''); md=mistune.create_markdown(plugins=['table']); content=md(body); css='''@page {size:A4; margin:18mm 16mm 19mm; @top-left {content:"TEE COMS  /  DIGITALINVOICE";font-size:8pt;color:#15648d;} @bottom-left {content:"API specification  •  v1.3";font-size:8pt;color:#536779;} @bottom-right {content:counter(page) " / " counter(pages);font-size:8pt;color:#536779;}} body {font-family:DejaVu Sans,sans-serif;font-size:9pt;line-height:1.45;color:#243648;} h1{font-size:26pt;color:#163047;border-bottom:3px solid #15648d;padding-bottom:8pt;} h2{font-size:16pt;color:#163047;break-after:avoid;margin-top:20pt;} h3,h4{color:#15648d;break-after:avoid;} pre{font-size:7pt;line-height:1.3;background:#f1f5f8;padding:9pt;white-space:pre-wrap;overflow-wrap:anywhere;border-left:2pt solid #15648d;} code{font-family:DejaVu Sans Mono,monospace;overflow-wrap:anywhere;} table{border-collapse:collapse;width:100%;font-size:8pt;table-layout:fixed;} td,th{border:0.5pt solid #d2dce3;padding:5pt;overflow-wrap:anywhere;vertical-align:top;} th{background:#163047;color:white;} tr{break-inside:avoid;} a{color:#15648d;overflow-wrap:anywhere;} p{orphans:3;widows:3;}'''; HTML(string=f'<html><head><meta charset="utf-8"><style>{css}</style></head><body>{content}</body></html>',base_url=str(root)).write_pdf(str(pub/'digitalinvoice-api-documentation-v1.3.pdf')); shutil.copyfile(pub/'digitalinvoice-api-documentation-v1.3.pdf',pub/'digitalinvoice-api-documentation-v1.2.pdf')
+

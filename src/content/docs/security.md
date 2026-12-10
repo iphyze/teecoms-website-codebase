@@ -1,9 +1,9 @@
 ---
 title: Security and compliance overview
 description: A source-reviewed overview of DigitalInvoice's authentication, authorisation, encryption, audit and NRS assurance status.
-version: 1.1
+version: 1.2
 effective:
-updated: 2026-12-01
+updated: 2026-12-08
 status: published
 pdf:
 ---
@@ -12,10 +12,10 @@ pdf:
 
 ## Scope, evidence and assurance status
 
-This overview describes security mechanisms identified in the DigitalInvoice application code reviewed in November 2026, including the **13 November 2026 NRS Phase 5 backend/admin changes**. Source review demonstrates implemented controls, but is **not** a production penetration test, deployment audit or NRS licence. The ISO/IEC 27001:2022 management-system certification described below is separate from application penetration testing and NRS accreditation. Actual production TLS configuration, hosting provider, data location and backup evidence still require deployment-level verification.
+This overview describes security mechanisms identified in the DigitalInvoice application code reviewed in November 2026, including the November NRS readiness work, the deployed December VAPT code remediation and the offline December NRS resubmission candidates. Source review demonstrates implemented controls, but is **not** a production penetration test, deployment audit or NRS licence. The ISO/IEC 27001:2022 management-system certification described below is separate from application penetration testing and NRS accreditation. Actual production TLS configuration, hosting provider, data location and backup evidence still require deployment-level verification.
 
 :::warning Accreditation status
-Teecoms Integrated Solutions Limited **is certified to ISO/IEC 27001:2022** for its Information Security Management System (certificate SCK/05/TIS/26/23/9804). **No NRS MBS production licence, completed independent DigitalInvoice VAPT or live NRS production connection is claimed.** NRS production submission remains blocked until authorised licensing and review.
+Teecoms Integrated Solutions Limited **is certified to ISO/IEC 27001:2022** for its Information Security Management System (certificate SCK/05/TIS/26/23/9804). **No NRS MBS production licence, independently verified closure of VAPT findings or live NRS production connection is claimed.** NRS production submission remains blocked until authorised licensing and review.
 :::
 
 ## ISO/IEC 27001:2022 certification
@@ -40,7 +40,7 @@ Teecoms Integrated Solutions Limited **is certified to ISO/IEC 27001:2022** for 
 
 [Download ISO/IEC 27001:2022 certificate](/docs/teecoms-iso-iec-27001-2022-certificate.pdf) · Verify the record using [SCK Certifications](https://www.sckcerts.com/) and the [IAF CertSearch](https://www.iafcertsearch.org/). The download link is enabled only when the source certificate PDF is present and valid at build time.
 
-**Independent DigitalInvoice VAPT:** In progress. A signed assessment and retest report will be made available when complete. This status does not constitute a completed independent assessment.
+**Independent DigitalInvoice VAPT:** According to the project handover, Cybergon Limited issued its assessment on 30 November 2026 (reference CYB/SRV/TCMS/VAPT/ROE/01). The five code-side remediation stages were deployed and the combined application security checker recorded 57/57 passing checks on 1 December. Hosting, DNS, network and TLS remediation and independent retest remain outstanding. The checker is not an independent closure report. See the [project review](/developers/project-review/) for the current assurance status.
 
 ## Identity and authentication
 
@@ -68,7 +68,7 @@ These are controls observed in source code. A complete tenant-isolation audit, d
 
 ## Transport security and integration boundaries
 
-Production-mode API requests require **HTTPS** by default; secure responses include HSTS when the server recognises HTTPS (`max-age=15552000; includeSubDomains`). Other configured response headers include `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: no-referrer` and no-store cache directives. Browser CORS origins are restricted by the server's configured allowlist. The minimum TLS version, certificate renewal, edge proxy headers and actual public-site HSTS behaviour must be checked at deployment; **TLS 1.2+ has not been independently proven by source review alone**.
+Production-mode API requests require **HTTPS** by default; secure responses include HSTS when the server recognises HTTPS (`max-age=31536000; includeSubDomains`). Other configured response headers include `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: no-referrer` and no-store cache directives. Browser CORS origins are restricted by the server's configured allowlist. The minimum TLS version, certificate renewal, edge proxy headers and actual public-site HSTS behaviour must be checked at deployment; **TLS 1.2+ has not been independently proven by source review alone**.
 
 Outbound ERP webhooks use **public HTTPS hosts on port 443**, validate resolved IPv4 addresses against non-public ranges, disable redirects, and pin DNS resolution for a request. Each payload is signed using **HMAC-SHA256** over the timestamp and raw JSON body; downstream receivers should validate the signature and apply a timestamp tolerance to resist replay. Deliveries use database-backed outbox records with status and retry handling. Inbound Paystack callbacks require provider signature verification. The API exchanges data with configured email and payment services; provider assurances and region controls are not certified by this document.
 
@@ -80,7 +80,7 @@ The NRS sandbox client requires an explicitly enabled sandbox state, a server-al
 
 ## Auditability, document evidence and availability
 
-DigitalInvoice logs relevant account, invoice, payment, subscription and integration actions with event metadata. ERP webhook events and delivery attempts have persistent outbox/history records. The NRS queue stores due times, retry-plan metadata, dry-run events and overdue markers for simplified B2C invoices. **The NRS queue worker is offline-only today**: dry-running does not transmit documents or generate genuine IRN/CSID/QR evidence. The PDF/document evidence adapter only exposes verified production credentials when the corresponding production confirmation record is complete.
+DigitalInvoice logs relevant account, invoice, payment, subscription and integration actions with event metadata. ERP webhook events and delivery attempts have persistent outbox/history records. The NRS queue stores due times, retry-plan metadata, dry-run events and overdue markers for simplified B2C invoices. **The NRS queue worker is offline-only today**: dry-running does not transmit documents or generate genuine IRN/CSID/QR evidence. The offline December candidate also supports a separate, manually advanced sandbox lifecycle with a durable sign-attempt guard and encrypted QR configuration. Its document evidence adapter requires matching signing and confirmation evidence and labels eligible sandbox documents as not valid for tax purposes. No genuine sandbox evidence has been obtained; the production evidence gate remains separate.
 
 Implemented data structures support audit trails, but retention duration, independent log monitoring, central SIEM, backup schedules, restore tests, incident-response drills, RPO/RTO and 24/7 operational staffing are **not verified by the supplied code**. The [approved SLA](/sla/) takes effect on **27 November 2026**; stated service objectives are contractual commitments from the applicable commencement date, not independent evidence that the controls have already been exercised or verified.
 
@@ -92,15 +92,15 @@ Data controller/processor responsibilities, privacy notices, international trans
 
 ## Assurance programme and unresolved items
 
-| Item | Status at 25 November 2026 | Next evidence needed |
+| Item | Status at 8 December 2026 | Next evidence needed |
 | --- | --- | --- |
 | MFA, JWT/CSRF, role enforcement and scoped ERP access | Implemented in reviewed source | Independent deployment and negative-path verification |
 | Encrypted MFA seeds and selected NRS/integration credentials | Implemented in reviewed source | Key custody, rotation and disaster-recovery evidence |
 | HTTPS/HSTS policy in API source | Implemented conditionally | Production TLS report and response-header review |
-| NRS client and invoice preflight | Local validation, authenticated sandbox sync path, official-code preflight and gated sandbox `/validate` route implemented | Real authorised resource responses and sandbox validation; correct historical invoice fields and IRN aliases |
+| NRS client and invoice preflight | Local validation, authenticated sandbox sync, official-code preflight and a gated SI lifecycle candidate; no real sandbox calls verified | Real authorised resource responses and sandbox validation; correct historical invoice fields and IRN aliases |
 | ECDSA certificate inspection | X.509 public-key/curve, validity and fingerprint inspection implemented; **no signing** | Approved HSM/KMS custody, JAdES interoperability, NRS certificate enrolment and real signing tests |
 | NRS clearance, reporting and production IRN/CSID/QR | **Licence-gated / not live**; activation preflight always leaves sending disabled | NRS authorisation, production worker and verified production responses |
-| Independent DigitalInvoice VAPT | **In progress** | Signed report, remediation and retest letter to be available on completion |
+| Independent DigitalInvoice VAPT | **Report received; code-side checks passed; infrastructure and retest outstanding** | Original signed report, provider remediation evidence and independent retest closure |
 | ISO/IEC 27001 certification | **Certified: ISO/IEC 27001:2022, certificate SCK/05/TIS/26/23/9804, valid to 19 Nov 2029 subject to surveillance** | [Certificate (download)](/docs/teecoms-iso-iec-27001-2022-certificate.pdf) · verify at [sckcerts.com](https://www.sckcerts.com/) / [iafcertsearch.org](https://www.iafcertsearch.org/) |
 | Hosting provider, geographic data location and backup controls | **Not independently evidenced** | Hosting agreements, region and restore evidence |
 | Business continuity, incident handling and privacy governance | **Operational evidence pending** | Approved policies, owners, exercises and records |
@@ -118,7 +118,7 @@ For security or privacy concerns, use the verified contact options on the [Teeco
 
 Read the [system architecture](/developers/architecture/) for trust boundaries, [API documentation](/developers/api/) for OAuth and webhooks, [invoice schema](/developers/data-structure/) for the local UBL-style mapping, and [the approved SLA](/sla/) for service terms effective 27 November 2026.
 
-**Documentation revision — 25 November 2026:** Recorded Teecoms' ISO/IEC 27001:2022 certification particulars and DigitalInvoice VAPT as in progress. Phase 5 sandbox and signing-readiness boundaries remain unchanged; NRS production licensing is still pending.
+**Documentation revision — 8 December 2026:** Reconciled the VAPT handover and offline SI lifecycle/QR readiness. Production licensing, external interoperability and infrastructure assurance remain pending.
 
 
 ## Reporting security vulnerabilities

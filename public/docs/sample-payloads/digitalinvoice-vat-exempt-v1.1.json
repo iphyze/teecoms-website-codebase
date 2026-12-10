@@ -1,0 +1,97 @@
+{
+  "business_id": "6389237e-4f6e-4371-aece-aea5d2536df3",
+  "irn": "DI20261203-A7F4C2D9-20261201",
+  "issue_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "issue_time": "09:30:00",
+  "tax_point_date": "2026-12-01",
+  "actual_delivery_date": "2026-12-01",
+  "payment_terms_note": "Payment due by the stated due date.",
+  "invoice_type_code": "381",
+  "invoice_kind": "B2B",
+  "payment_status": "PENDING",
+  "note": "Supply under agreed terms; values in Nigerian naira.",
+  "document_currency_code": "NGN",
+  "tax_currency_code": "NGN",
+  "buyer_reference": "PROC-2026-0482",
+  "order_reference": "PO-2026-0482",
+  "accounting_supplier_party": {
+    "party_name": "Aldercrest Agro-Industrial Trading Limited",
+    "tin": "76348219-0001",
+    "email": "accounts@aldercrest.example.com",
+    "telephone": "+2348025550148",
+    "business_description": "Livestock, food and specialist industrial supplies; contract cultivation",
+    "postal_address": {
+      "street_name": "24 Cedar Trade Avenue",
+      "city_name": "Aba",
+      "postal_zone": "450102",
+      "lga": "NG-AB-ANO",
+      "state": "NG-AB",
+      "country": "NG"
+    }
+  },
+  "accounting_customer_party": {
+    "party_name": "Meridian Grove Procurement Limited",
+    "tin": "83419572-0001",
+    "email": "procurement@meridiangrove.example.com",
+    "telephone": "+2348035550193",
+    "business_description": "Agricultural and equestrian supplies procurement and distribution",
+    "postal_address": {
+      "street_name": "18 Willow Commerce Road",
+      "city_name": "Aba",
+      "postal_zone": "450211",
+      "lga": "NG-AB-ASO",
+      "state": "NG-AB",
+      "country": "NG"
+    }
+  },
+  "payment_means": [
+    {
+      "payment_means_code": "30",
+      "payment_due_date": "2026-12-31"
+    }
+  ],
+  "tax_total": [
+    {
+      "tax_amount": 0,
+      "tax_subtotal": [
+        {
+          "taxable_amount": 90000,
+          "tax_amount": 0,
+          "tax_category": {
+            "id": "EXEMPTED",
+            "percent": 0
+          }
+        }
+      ]
+    }
+  ],
+  "legal_monetary_total": {
+    "line_extension_amount": 90000,
+    "tax_exclusive_amount": 90000,
+    "tax_inclusive_amount": 90000,
+    "payable_amount": 90000
+  },
+  "invoice_line": [
+    {
+      "invoiced_quantity": 20,
+      "line_extension_amount": 90000,
+      "discount_amount": 0,
+      "discount_rate": 0,
+      "fee_rate": 0,
+      "fee_amount": 0,
+      "item": {
+        "name": "Pharmaceutical-grade ethyl acetate",
+        "description": "Medical/pharmaceutical raw material (NRS VAT-exemption resource entry 2915.31)",
+        "sellers_item_identification": "MED"
+      },
+      "price": {
+        "price_amount": 4500,
+        "base_quantity": 1,
+        "price_unit": "LTR"
+      },
+      "hsn_code": "2915.31",
+      "product_category": "Ethyl acetate"
+    }
+  ]
+}

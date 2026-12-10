@@ -1,0 +1,97 @@
+{
+  "business_id": "6389237e-4f6e-4371-aece-aea5d2536df3",
+  "irn": "DI20261208-A7F4C2D9-20261201",
+  "issue_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "issue_time": "09:30:00",
+  "tax_point_date": "2026-12-01",
+  "actual_delivery_date": "2026-12-01",
+  "payment_terms_note": "Payment due by the stated due date.",
+  "invoice_type_code": "381",
+  "invoice_kind": "B2G",
+  "payment_status": "PENDING",
+  "note": "Supply under agreed terms; values in Nigerian naira.",
+  "document_currency_code": "NGN",
+  "tax_currency_code": "NGN",
+  "buyer_reference": "PROC-2026-0486",
+  "order_reference": "PO-2026-0486",
+  "accounting_supplier_party": {
+    "party_name": "Aldercrest Agro-Industrial Trading Limited",
+    "tin": "76348219-0001",
+    "email": "accounts@aldercrest.example.com",
+    "telephone": "+2348025550148",
+    "business_description": "Livestock, food and specialist industrial supplies; contract cultivation",
+    "postal_address": {
+      "street_name": "24 Cedar Trade Avenue",
+      "city_name": "Aba",
+      "postal_zone": "450102",
+      "lga": "NG-AB-ANO",
+      "state": "NG-AB",
+      "country": "NG"
+    }
+  },
+  "accounting_customer_party": {
+    "party_name": "Cedarfield Agricultural Services Directorate",
+    "tin": "78342519-0001",
+    "email": "accounts@cedarfield.example.com",
+    "telephone": "+2348065550131",
+    "business_description": "Public agricultural services and asset disposal",
+    "postal_address": {
+      "street_name": "12 Civic Orchard Road",
+      "city_name": "Aba",
+      "postal_zone": "450211",
+      "lga": "NG-AB-ASO",
+      "state": "NG-AB",
+      "country": "NG"
+    }
+  },
+  "payment_means": [
+    {
+      "payment_means_code": "30",
+      "payment_due_date": "2026-12-31"
+    }
+  ],
+  "tax_total": [
+    {
+      "tax_amount": 0,
+      "tax_subtotal": [
+        {
+          "taxable_amount": 600000,
+          "tax_amount": 0,
+          "tax_category": {
+            "id": "ZERO_VAT",
+            "percent": 0
+          }
+        }
+      ]
+    }
+  ],
+  "legal_monetary_total": {
+    "line_extension_amount": 600000,
+    "tax_exclusive_amount": 600000,
+    "tax_inclusive_amount": 600000,
+    "payable_amount": 600000
+  },
+  "invoice_line": [
+    {
+      "invoiced_quantity": 5,
+      "line_extension_amount": 600000,
+      "discount_amount": 0,
+      "discount_rate": 0,
+      "fee_rate": 0,
+      "fee_amount": 0,
+      "item": {
+        "name": "Live sheep",
+        "description": "Adult sheep for food supply",
+        "sellers_item_identification": "SHEEP"
+      },
+      "price": {
+        "price_amount": 120000,
+        "base_quantity": 1,
+        "price_unit": "EA"
+      },
+      "hsn_code": "0104.10",
+      "product_category": "Sheep; live"
+    }
+  ]
+}

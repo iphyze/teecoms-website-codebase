@@ -1,3 +1,5 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import { getDocumentation } from '@/lib/docs'
 import { docsMetadata } from '@/lib/docs/metadata'
 import { getSampleAvailability } from '@/lib/docs/sampleAvailability'
@@ -7,6 +9,9 @@ import styles from './page.module.css'
 
 const document = getDocumentation('samples')
 const { rows: sampleRows, readyCount, totalCount, complete } = getSampleAvailability()
+
+const specimenManifest = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public/docs/samples/samples-manifest.json'), 'utf8'))
+const freshSpecimens = specimenManifest.items.filter(i => i.specimen).every(i => i.renderedBy === 'admin/src/components/documents/pdf.jsx')
 
 // Prevent publishing a gallery with broken or missing files.
 if (document.status === 'published' && !complete) {
@@ -21,7 +26,7 @@ export default function SamplesPage() {
       <section className={styles.section} aria-label="Fictional DigitalInvoice document gallery">
         <div className={styles.headingRow}>
           <div>
-            <p className={styles.eyebrow}>Eight illustrated documents</p>
+            <p className={styles.eyebrow}>Three QR specimens and one payment receipt</p>
             <h2>Visual sample gallery</h2>
           </div>
           <span className={styles.count}>{readyCount} of {totalCount} available</span>
@@ -31,6 +36,7 @@ export default function SamplesPage() {
             Some PDF and PNG examples are missing from this site. Missing files have no download links; upload the complete set before publishing the gallery.
           </p>
         ) : null}
+        {!freshSpecimens ? <p className={styles.notice} role="note">Compatibility previews only; the latest JSON examples require a fresh application export before submission.</p> : null}
         <div className={styles.grid}>
           {sampleRows.map((row) => (
             <SampleCard
@@ -45,7 +51,7 @@ export default function SamplesPage() {
           ))}
         </div>
         <p className={styles.disclaimer}>
-          All documents use fictional demonstration data. The verification-field previews show mock IRN, CSID and QR values solely to illustrate the design, not to represent official verification.
+          All documents use fictional data. The invoice specimens contain QR codes generated using the public sample key from the NRS documentation. They are not issued by NRS.
         </p>
       </section>
     </DocsLayout>

@@ -142,7 +142,7 @@ async function run(website, app, api) {
     if (kind === 'website') {
       await inspect(origin, kind, '/api/contact.php', 405, { caching: 'no-store' })
       await inspect(origin, kind, '/api/contact.php?action=token', 200, { caching: 'no-store' })
-      await inspect(origin, kind, '/docs/digitalinvoice-api-documentation-v1.1.pdf', 200, { caching: 'max-age=86400', method: 'HEAD' })
+      await inspect(origin, kind, '/docs/digitalinvoice-api-documentation-v1.2.pdf', 200, { caching: 'max-age=86400', method: 'HEAD' })
       await inspect(origin, kind, '/images/brand/teecoms-logo-dark.webp', 200, { caching: 'max-age=86400', method: 'HEAD' })
       await inspect(origin, kind, '/sitemap.xml', 200, { method: 'HEAD' })
       await inspect(origin, kind, '/robots.txt', 200, { method: 'HEAD' })

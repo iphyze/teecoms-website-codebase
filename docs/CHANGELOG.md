@@ -1,5 +1,37 @@
 # Teecoms website changelog
 
+### 2026-12-08 — NRS resubmission, Batch 6: release reconciliation
+- Add internal resubmission pack with reviewer responses, official sandbox-access request, exact upload/URL mapping, deployment gates and outstanding SI/APP work. Supersede outdated publication instructions.
+- Reconcile the public security and timeline pages with the supplied VAPT handover; retain historical timeline and approved SLA document, and add a dated non-contractual SLA-page note.
+- Add dependency-free method/path coverage, manifest authenticity-state checks, current asset presence and retired asset checks; local/live release checker verifies current artifact bytes and exported API endpoint table. Ordinary builds validate source; `--nrs` fails closed before loading build dependencies. CSP and mailer generation retained. Retire old API PDFs v1.0/v1.1, alongside earlier removals.
+- Verification: 44/44 website and 46/46 Admin Node tests; 14 selected offline PHP scripts and 8 schema fixtures passed. Composer-dependent tests unavailable; Next/Vite builds blocked by missing packages, and static/live verification not completed. Genuine sandbox evidence and ISO certificate remain pending. No backend or Admin code changes in Batch 6.
+
+### 2026-12-08 — NRS resubmission, Batch 5: standard architecture and data flow
+- Publish two A3 landscape print sheets v1.1 as a vector PDF, editable SVGs and 4961 × 3508 PNGs at 300 dpi. Include fifteen numbered logical exchanges, protocol legend, SI/APP boundaries, clearance and B2C reporting with error/reconciliation paths. Distinguish offline local capability from gated and planned NRS operations.
+- Update architecture Markdown to make the new sheets primary; retain earlier diagram set as historical reference. Update the project review to v1.1 (18 A4 pages, including two landscape vector annexes), contents, references and inline figures. Keep white sheets in both themes using the existing diagram renderer.
+- Register new files in the local/live release verifier; exempt only the two new print PNGs from build-time optimization to preserve exact print metadata. Add five tests; update the existing project-review version assertions. No backend, Admin, database, credential, or CSP policy changes.
+- Verification: 38/38 website source tests pass, all eight published payloads pass, both PDFs render and text bounds are valid; PNG dimensions and density verified. Next.js build blocked by missing Sharp; static release verification cannot complete without out/. No NRS or production calls.
+
+### 2026-12-08 — NRS resubmission, Batch 4: project review
+- Add the 16-page NRS MBS project review v1.0 and matching Markdown page for SI and APP, using the approved SLA, timeline, remediation handover and offline delivery records. Distinguish recorded tests from unrun sandbox/UAT and pending production licensing.
+- Register the route in the documentation loader, developer hub, footer navigation, sitemap and release checker; retain existing CSP and strict NRS signed-sample gate. Add reproducible PDF generator and six source tests.
+- Verification: 33/33 website source tests passed after applying prior required removals; PDF rendered and visually checked. Full Next.js build blocked by missing Sharp; static export and live site not verified. New standard diagrams and reconciliation of earlier dated documents are later work.
+
+### 2026-12-08 — NRS resubmission, Batch 3 (offline candidate)
+- Withdraw eight mock-QR PDF/PNG downloads and list only four unchanged unsigned layout pairs; clarify sandbox evidence requirements in public documentation.
+- Release checks reject retired mock assets and block strict NRS resubmission until genuine sandbox QR evidence is available. Existing API v1.2 download remains the Batch 2 snapshot; it will be reconciled in final documentation. Full static build pending.
+
+
+### 2026-12-08 — NRS resubmission, Batch 2 (offline candidate)
+- Publish candidate API documentation v1.2 source and PDF with populated illustrative NRS requests, endpoint inventory, local browser routes and sandbox flow diagram. Preserve existing ERP read-only contract. Actual response contracts, resource exports and real evidence remain pending; full build unverified.
+
+
+### 2026-12-08 — NRS resubmission, Batch 1
+- Replace obsolete v1.0 schema, field mapping and six samples with v1.1 schema, 83-row mapping, eight populated examples and clearly labelled documentation reference data.
+- Update the data-structure page and add a build and release gate for missing, null, legacy placeholder and duplicate-party sample data. Existing CSP and security headers are retained.
+- Examples are illustrative and not sandbox-accepted. API lifecycle documentation, QR and project-review materials remain later batches.
+
+
 ## 2026-12-01 — VAPT remediation Step 2 (VAPT-08, VAPT-12, VAPT-15)
 
 - Added production root `.htaccess`: fixed non-www HTTPS canonical redirects, security headers, no indexes/dotfiles, custom 404 and differentiated caching. Existing contact-directory ACL is preserved and explicitly copied into the export. Server banner removal is best-effort.
@@ -312,3 +344,22 @@
 - VAPT-10: documented private staging policy; added a staging-only TLS-only Basic Auth/noindex overlay and a separate contact-directory ACL, because the production contact.php exception would otherwise override the inherited access gate. No production website source, redirects, design, CSP generator or contact code changed.
 - VAPT-08/12/15, T7: extended the existing dependency-free `scripts/check-security-headers.mjs` to cover the API, strict API CSP, no-store (including invalid customer portal), blocked private paths via HEAD, API hostname-root security.txt and both production API HTTPS redirects. App CSP now compared with the full existing integration policy. Explicit two-host invocation remains supported; default/three-host mode checks all hosts. Added `docs/ENVIRONMENTS.md`, `docs/VAPT-REMEDIATION.md` and three regression tests.
 - Validation: 21 website source tests passed. Mocked API checker happy/failure paths and local Apache auth/header fixtures passed (91 assertions across the batch). Full Next build blocked by missing `sharp`; actual deployed pages, Turnstile, hydration, theme and live checker remain to be verified. No production requests made.
+
+### 2026-12-08 — NRS project review v1.1: security and compliance wording
+
+- Replace only the ISO/IEC 27001:2022 certification and VAPT paragraphs in section 8 with the supplied wording; regenerate the matching v1.1 PDF using the existing generator. Preserve all other project-review wording, including NRS licensing, sandbox and production readiness.
+- Align the existing project-review retest wording assertion with the replacement paragraph; no release-gate changes.
+- Verification: 44/44 website tests pass; all 17 unaffected PDF pages are text- and pixel-identical, and both updated paragraphs match the regenerated page 10. Strict release verification passes source coverage but remains blocked by the existing sandbox QR gate, the absent genuine ISO certificate PDF in the supplied archive, and missing static export (build requires Sharp).
+
+## 2026-12-10 — Technical Capabilities remediation (partial)
+- Added API v1.3 and NRS invoice schema/mapping v1.2 with 12 adapter-generated examples; retained old document URLs as compatibility aliases to avoid breaking the unchanged project review.
+- Added three labelled QR specimen PDFs/PNGs generated with NRS public sample crypto keys on existing app layouts. No NRS issuance claimed.
+- Source checks accept specimen metadata; strict submission remains blocked for outstanding ERP write/download, APP webhook and fresh renderer/build verification.
+
+## 2026-12-10 — Technical Capabilities part 2
+
+- Reconciled twelve realistic wire samples, updated API PDF and ERP/APP documentation, added specimen hash checks and retired the pasted-panel generator. Fresh renderer outputs required before technical submission.
+
+## 2026-12-10 — Technical Capabilities Part 3
+
+- Protected specimen previews from image optimization; normalized QR verification PDF text; refreshed NRS payloads, schemas, mapping, documentation and API PDF; added regression tests.

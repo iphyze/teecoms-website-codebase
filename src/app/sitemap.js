@@ -10,6 +10,7 @@ const DOC_PATHS = [
   ['data-structure', '/developers/data-structure/'],
   ['samples', '/developers/samples/'],
   ['architecture', '/developers/architecture/'],
+  ['project-review', '/developers/project-review/'],
   ['security', '/developers/security/'],
   ['timeline', '/developers/timeline/'],
   ['sla', '/sla/'],

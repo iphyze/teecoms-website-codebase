@@ -9,25 +9,1209 @@
 :HL["/_next/static/media/PlusJakartaSans_Variable-s.p.1xh6pintd6r8e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/chunks/0iown0-_u9a-m.css","style"]
 f:X
-0:{"P":null,"c":["","developers","api",""],"q":"","i":false,"f":[[["",{"children":["developers",{"children":["api",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1uvvuu_wr9f83.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2d9-549fa9lsx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-NG","className":"jakarta_3c4cb340-module__wAA7DG__variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem('teecoms-theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}var r=document.documentElement;r.dataset.theme=t;r.style.colorScheme=t}catch(e){}})()"}}]}],["$","body",null,{"children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[[["$","$L5",null,{}],["$","main",null,{"id":"main","className":"DocsLayout-module__pYLoOa__page","children":[["$","div",null,{"className":"DocsHeader-module__2F8vLq__band","children":["$","div",null,{"className":"container DocsHeader-module__2F8vLq__inner","children":[["$","nav",null,{"className":"DocsHeader-module__2F8vLq__breadcrumbs","aria-label":"Breadcrumb","children":["$","ol",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"/","children":"Home"}]}],[["$","li","/developers/",{"children":[["$","$L6",null,{"ref":"$undefined","icon":{"name":"chevron-right","size":24,"node":[["path",{"d":"m9 18 6-6-6-6","key":"mthhwq"}]]},"className":"$undefined","size":14,"aria-hidden":"true"}],["$","a",null,{"href":"/developers/","children":"Developers"}]]}]],["$","li",null,{"aria-current":"page","children":[["$","$L6",null,{"ref":"$undefined","icon":"$0:f:0:1:1:children:1:children:1:children:0:props:children:0:1:props:children:0:props:children:props:children:0:props:children:props:children:1:0:props:children:0:props:icon","className":"$undefined","size":14,"aria-hidden":"true"}],["$","span",null,{"children":"DigitalInvoice API documentation"}]]}]]}]}],["$","p",null,{"className":"Eyebrow-module__xQzhpG__eyebrow ","data-tone":"brand","children":"Developer resources"}],["$","h1",null,{"className":"DocsHeader-module__2F8vLq__title","children":"DigitalInvoice API documentation"}],["$","p",null,{"className":"DocsHeader-module__2F8vLq__description","children":"Versioned ERP read API, OAuth 2.0, webhooks, web application authentication and NRS readiness boundaries."}],["$","div",null,{"className":"DocsHeader-module__2F8vLq__bottom","children":[["$","div",null,{"className":"DocsHeader-module__2F8vLq__meta","aria-label":"Document information","children":[["$","span",null,{"children":["Version ","1.1"]}],"",["$","span",null,{"children":["Updated ","2026-11-25"]}],["$","span",null,{"className":"DocsHeader-module__2F8vLq__status","data-status":"published","children":"published"}]]}],"$L7"]}]]}]}],null,"$L8"]}],"$L9","$La","$Lb"],["$Lc","$Ld"],"$Le"]}],{},null,false,null]},null,false,"$f"]},null,false,"$f"]},null,false,null],"$L10",false]],"m":"$undefined","G":["$11",["$L12"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PkVMTxRiHoh7Hfqoj1T0e"}
+0:{"P":null,"c":["","developers","api",""],"q":"","i":false,"f":[[["",{"children":["developers",{"children":["api",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1uvvuu_wr9f83.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2d9-549fa9lsx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-NG","className":"jakarta_3c4cb340-module__wAA7DG__variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem('teecoms-theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}var r=document.documentElement;r.dataset.theme=t;r.style.colorScheme=t}catch(e){}})()"}}]}],["$","body",null,{"children":["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[[["$","$L5",null,{}],["$","main",null,{"id":"main","className":"DocsLayout-module__pYLoOa__page","children":[["$","div",null,{"className":"DocsHeader-module__2F8vLq__band","children":["$","div",null,{"className":"container DocsHeader-module__2F8vLq__inner","children":[["$","nav",null,{"className":"DocsHeader-module__2F8vLq__breadcrumbs","aria-label":"Breadcrumb","children":["$","ol",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"/","children":"Home"}]}],[["$","li","/developers/",{"children":[["$","$L6",null,{"ref":"$undefined","icon":{"name":"chevron-right","size":24,"node":[["path",{"d":"m9 18 6-6-6-6","key":"mthhwq"}]]},"className":"$undefined","size":14,"aria-hidden":"true"}],["$","a",null,{"href":"/developers/","children":"Developers"}]]}]],["$","li",null,{"aria-current":"page","children":[["$","$L6",null,{"ref":"$undefined","icon":"$0:f:0:1:1:children:1:children:1:children:0:props:children:0:1:props:children:0:props:children:props:children:0:props:children:props:children:1:0:props:children:0:props:icon","className":"$undefined","size":14,"aria-hidden":"true"}],["$","span",null,{"children":"DigitalInvoice API documentation"}]]}]]}]}],["$","p",null,{"className":"Eyebrow-module__xQzhpG__eyebrow ","data-tone":"brand","children":"Developer resources"}],["$","h1",null,{"className":"DocsHeader-module__2F8vLq__title","children":"DigitalInvoice API documentation"}],["$","p",null,{"className":"DocsHeader-module__2F8vLq__description","children":"NRS v1.1 system integrator and access point reference; DigitalInvoice ERP and browser interfaces."}],["$","div",null,{"className":"DocsHeader-module__2F8vLq__bottom","children":[["$","div",null,{"className":"DocsHeader-module__2F8vLq__meta","aria-label":"Document information","children":[["$","span",null,{"children":["Version ","1.3"]}],"",["$","span",null,{"children":["Updated ","2026-12-10"]}],["$","span",null,{"className":"DocsHeader-module__2F8vLq__status","data-status":"published","children":"published"}]]}],"$L7"]}]]}]}],null,"$L8"]}],"$L9","$La","$Lb"],["$Lc","$Ld"],"$Le"]}],{},null,false,null]},null,false,"$f"]},null,false,"$f"]},null,false,null],"$L10",false]],"m":"$undefined","G":["$11",["$L12"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pX8kZTNXOBdGH6spIeMHt"}
 13:I[99390,["/_next/static/chunks/2d9-549fa9lsx.js","/_next/static/chunks/1gyj6c0wf5cbe.js"],"default"]
 14:I[37667,["/_next/static/chunks/2d9-549fa9lsx.js","/_next/static/chunks/1gyj6c0wf5cbe.js"],"default"]
 16:I[55515,["/_next/static/chunks/2d9-549fa9lsx.js","/_next/static/chunks/1gyj6c0wf5cbe.js"],"default"]
-1b:I[32991,["/_next/static/chunks/2d9-549fa9lsx.js","/_next/static/chunks/1gyj6c0wf5cbe.js"],"default"]
-1c:I[97367,["/_next/static/chunks/2d9-549fa9lsx.js"],"OutletBoundary"]
-1d:"$Sreact.suspense"
-1f:I[97367,["/_next/static/chunks/2d9-549fa9lsx.js"],"ViewportBoundary"]
-21:I[97367,["/_next/static/chunks/2d9-549fa9lsx.js"],"MetadataBoundary"]
-7:["$","div",null,{"className":"DocsHeader-module__2F8vLq__actions","children":[["$","a",null,{"href":"/docs/digitalinvoice-api-documentation-v1.1.pdf","type":"$undefined","className":"Button-module__8RiFmG__button ","data-variant":"outline","data-size":"sm","data-shine":"hover","download":true,"children":[["$","span",null,{"className":"Button-module__8RiFmG__label","children":[["$","$L6",null,{"ref":"$undefined","icon":{"name":"file-down","size":24,"node":[["path",{"d":"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z","key":"1oefj6"}],["path",{"d":"M14 2v5a1 1 0 0 0 1 1h5","key":"wfsgrz"}],["path",{"d":"M12 18v-6","key":"17g6i2"}],["path",{"d":"m9 15 3 3 3-3","key":"1npd3o"}]]},"className":"$undefined","size":16,"aria-hidden":"true"}]," Download PDF"]}],null]}],["$","$L13",null,{}]]}]
-15:Tc07e,<aside class="docs-callout" data-tone="warning" aria-label="Integration availability and licensing"><strong class="docs-callout-title">Integration availability and licensing</strong><div><p>This reference documents interfaces <strong>implemented in DigitalInvoice</strong>, not a guarantee that every interface is enabled on the public server. ERP OAuth access and outbound webhooks are feature-gated and require deployment configuration. The production API origin is distributed privately during authorised integration provisioning; a public endpoint has <strong>not been independently verified</strong>. The NRS sandbox base URL is likewise supplied only through approved configuration. <strong>Teecoms has not yet obtained an NRS MBS licence. External NRS production submission is disabled.</strong> Local readiness and queue results are not NRS clearance, validation, an IRN or a CSID.</p>
-</div></aside><h2 id="overview">Overview</h2><p>DigitalInvoice is an invoicing platform developed by Teecoms Integrated Solutions Limited. This document is for integrators and technical reviewers. It describes two <strong>separate</strong> interfaces:</p>
-<ol>
-<li><strong>ERP integration API (v1):</strong> OAuth 2.0 client-credentials access to <strong>organisation-scoped, read-only</strong> customer, item, invoice, credit-note, payment and local NRS-readiness information; signed outbound webhooks for selected events. This is the API intended for external ERP clients.</li>
-<li><strong>Web application API:</strong> cookie-based authenticated business workflows used by the DigitalInvoice web application. These include invoice creation, approval, payments and local NRS readiness. They are <strong>not</strong> writable ERP endpoints.</li>
-</ol>
-<p>The ERP route descriptions reflect the DigitalInvoice integration API documented on <strong>7 November 2026</strong>; the NRS sandbox/resource sections incorporate the <strong>13 November 2026 Phase 5 changes</strong>. External sandbox acceptance and live NRS production access are separate from these API definitions.</p>
-<h2 id="environments-and-base-urls">Environments and base URLs</h2><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Environment</th><th>Address</th><th>Status</th></tr></thead><tbody><tr><td>DigitalInvoice web application</td><td><code>https://app.digitalinvoice.ng</code></td><td>Application address provided in project brief; live reachability not verified here</td></tr><tr><td>Production API</td><td>Supplied directly to authorised integration clients after deployment verification</td><td>API origin and mounted base path have not been independently verified</td></tr><tr><td>Sandbox / staging API</td><td>Provided through controlled onboarding if enabled</td><td>Sandbox credentials and access are deployment-dependent</td></tr><tr><td>NRS MBS</td><td>NRS-provided endpoint and credentials</td><td>Sandbox-gated adapter; external production submission disabled pending licensing</td></tr></tbody></table></div><p>All paths in this document are <strong>relative to the DigitalInvoice API root</strong> (the directory serving the PHP router, often mounted beneath <code>/api/</code>). For example, append <code>/oauth/token</code> to your <strong>confirmed</strong> API base URL. The ERP API&#39;s <code>/integrations/v1/</code> segment is <strong>part of the route</strong>, not a second hostname. Do not send ERP client credentials to the browser application or NRS.</p>
-<h2 id="authentication-and-security">Authentication and security</h2><h3 id="erp-access-oauth-20-client-credentials">ERP access — OAuth 2.0 client credentials</h3><p>A workspace owner or administrator creates a named ERP client, with only the read scopes it needs. The client identifier (<code>di_...</code>) and secret (<code>di_secret_...</code>) are returned on creation; the secret is shown <strong>once</strong>. Send these using <strong>HTTP Basic</strong> to <span class="docs-method" data-method="POST">POST</span> <code>/oauth/token</code> with <code>Content-Type: application/x-www-form-urlencoded</code>, <code>grant_type=client_credentials</code> and, optionally, a space-separated <code>scope</code> subset. The response is an OAuth bearer token; include it in <code>Authorization: Bearer ...</code> on versioned ERP read requests.</p>
+1c:I[32991,["/_next/static/chunks/2d9-549fa9lsx.js","/_next/static/chunks/1gyj6c0wf5cbe.js"],"default"]
+1d:I[97367,["/_next/static/chunks/2d9-549fa9lsx.js"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+20:I[97367,["/_next/static/chunks/2d9-549fa9lsx.js"],"ViewportBoundary"]
+22:I[97367,["/_next/static/chunks/2d9-549fa9lsx.js"],"MetadataBoundary"]
+7:["$","div",null,{"className":"DocsHeader-module__2F8vLq__actions","children":[["$","a",null,{"href":"/docs/digitalinvoice-api-documentation-v1.3.pdf","type":"$undefined","className":"Button-module__8RiFmG__button ","data-variant":"outline","data-size":"sm","data-shine":"hover","download":true,"children":[["$","span",null,{"className":"Button-module__8RiFmG__label","children":[["$","$L6",null,{"ref":"$undefined","icon":{"name":"file-down","size":24,"node":[["path",{"d":"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z","key":"1oefj6"}],["path",{"d":"M14 2v5a1 1 0 0 0 1 1h5","key":"wfsgrz"}],["path",{"d":"M12 18v-6","key":"17g6i2"}],["path",{"d":"m9 15 3 3 3-3","key":"1npd3o"}]]},"className":"$undefined","size":16,"aria-hidden":"true"}]," Download PDF"]}],null]}],["$","$L13",null,{}]]}]
+8:["$","div",null,{"className":"container DocsLayout-module__pYLoOa__content","children":[["$","aside",null,{"className":"DocsLayout-module__pYLoOa__sidebar","children":["$","$L14",null,{"items":[{"id":"1-integration-architecture-and-authentication","label":"1. Integration architecture and authentication","depth":2},{"id":"2-reference-data","label":"2. Reference data","depth":2},{"id":"get-apiv1invoiceresourcesinvoice-types","label":"GET /api/v1/invoice/resources/invoice-types","depth":3},{"id":"get-apiv1invoiceresourcestax-categories","label":"GET /api/v1/invoice/resources/tax-categories","depth":3},{"id":"get-apiv1invoiceresourcespaymentmeans","label":"GET /api/v1/invoice/resources/paymentmeans","depth":3},{"id":"get-apiv1invoiceresourcescurrencies","label":"GET /api/v1/invoice/resources/currencies","depth":3},{"id":"get-apiv1invoiceresourcesinvoice-quantity-codes","label":"GET /api/v1/invoice/resources/invoice-quantity-codes","depth":3},{"id":"get-apiv1invoiceresourceshs-codes","label":"GET /api/v1/invoice/resources/hs-codes","depth":3},{"id":"get-apiv1invoiceresourcesservices-codes","label":"GET /api/v1/invoice/resources/services-codes","depth":3},{"id":"get-apiv1invoiceresourcesvat-exemptions","label":"GET /api/v1/invoice/resources/vat-exemptions","depth":3},{"id":"get-apiv1invoiceresourcesstates","label":"GET /api/v1/invoice/resources/states","depth":3},{"id":"get-apiv1invoiceresourceslgas","label":"GET /api/v1/invoice/resources/lgas","depth":3},{"id":"get-apiv1invoiceresourcescountries","label":"GET /api/v1/invoice/resources/countries","depth":3},{"id":"3-irn-and-qr","label":"3. IRN and QR","depth":2},{"id":"4-system-integrator-lifecycle","label":"4. System integrator lifecycle","depth":2},{"id":"validate-irn","label":"Validate IRN","depth":3},{"id":"validate-invoice","label":"Validate invoice","depth":3},{"id":"create-sign-invoice","label":"Create (sign) invoice","depth":3},{"id":"invoice-field-table-validate-and-sign","label":"Invoice field table (validate and sign)","depth":3},{"id":"confirm-invoice","label":"Confirm invoice","depth":3},{"id":"download-invoice","label":"Download invoice","depth":3},{"id":"update-payment-status","label":"Update payment status","depth":3},{"id":"credit-and-debit-notes","label":"Credit and debit notes","depth":3},{"id":"5-app-exchange","label":"5. APP exchange","depth":2},{"id":"6-digitalinvoice-erp-integration","label":"6. DigitalInvoice ERP integration","depth":2},{"id":"create-an-erp-invoice-post-integrationsv1invoices","label":"Create an ERP invoice — POST /integrations/v1/invoices","depth":3},{"id":"create-a-credit-note-post-integrationsv1credit-notes","label":"Create a credit note — POST /integrations/v1/credit-notes","depth":3},{"id":"submit-post-integrationsv1invoicesidsubmit","label":"Submit — POST /integrations/v1/invoices/{id}/submit","depth":3},{"id":"status-get-integrationsv1invoicesidnrs","label":"Status — GET /integrations/v1/invoices/{id}/nrs","depth":3},{"id":"download-get-integrationsv1invoicesiddownload","label":"Download — GET /integrations/v1/invoices/{id}/download","depth":3},{"id":"payment-patch-integrationsv1invoicesidpayment","label":"Payment — PATCH /integrations/v1/invoices/{id}/payment","depth":3},{"id":"resources-get-integrationsv1resourcesname","label":"Resources — GET /integrations/v1/resources/{name}","depth":3},{"id":"incoming-app-notifications-post-nrswebhooktoken","label":"Incoming APP notifications — POST /nrs/webhook/{token}","depth":3},{"id":"erp-si-errors","label":"ERP SI errors","depth":3},{"id":"erp-access-oauth-20-client-credentials","label":"ERP access — OAuth 2.0 client credentials","depth":3},{"id":"current-erp-scopes","label":"Current ERP scopes","depth":3},{"id":"web-application-sessions-csrf-and-mfa","label":"Web application sessions, CSRF and MFA","depth":3},{"id":"api-conventions","label":"API conventions","depth":2},{"id":"errors-and-limits","label":"Errors and limits","depth":2},{"id":"invoice-lifecycle","label":"Invoice lifecycle","depth":2},{"id":"erp-integration-endpoint-reference","label":"ERP integration endpoint reference","depth":2},{"id":"post-oauthtoken","label":"POST /oauth/token","depth":3},{"id":"get-integrationsv1customers","label":"GET /integrations/v1/customers","depth":3},{"id":"get-integrationsv1items","label":"GET /integrations/v1/items","depth":3},{"id":"get-integrationsv1invoices","label":"GET /integrations/v1/invoices","depth":3},{"id":"get-integrationsv1invoice","label":"GET /integrations/v1/invoice","depth":3},{"id":"get-integrationsv1credit-notes","label":"GET /integrations/v1/credit-notes","depth":3},{"id":"get-integrationsv1credit-note","label":"GET /integrations/v1/credit-note","depth":3},{"id":"get-integrationsv1payments","label":"GET /integrations/v1/payments","depth":3},{"id":"get-integrationsv1payment","label":"GET /integrations/v1/payment","depth":3},{"id":"get-integrationsv1nrs-status","label":"GET /integrations/v1/nrs-status","depth":3},{"id":"integration-administration-browser-session-only","label":"Integration administration — browser session only","depth":2},{"id":"outbound-signed-webhooks","label":"Outbound signed webhooks","depth":2},{"id":"events-and-delivery-contract","label":"Events and delivery contract","depth":3},{"id":"headers-and-hmac-sha256-signature","label":"Headers and HMAC-SHA256 signature","depth":3},{"id":"digitalinvoice-browser-api-create-approve-submit-status-download-and-payment","label":"DigitalInvoice browser API: create, approve, submit, status, download and payment","depth":3},{"id":"7-errors","label":"7. Errors","depth":2},{"id":"8-nrs-change-coverage","label":"8. NRS change coverage","depth":2}]}]}],"$L15"]}]
+9:["$","$L16",null,{}]
+a:["$","footer",null,{"id":"footer","className":"Footer-module__3hUVsW__footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"Footer-module__3hUVsW__top","children":[["$","div",null,{"className":"Footer-module__3hUVsW__brand","children":[["$","a",null,{"className":"Footer-module__3hUVsW__brandLink","href":"/","aria-label":"Teecoms — home","children":["$","img",null,{"src":"/images/brand/teecoms-logo-dark.webp","alt":"Teecoms Integrated Solutions Limited","className":"","width":242,"height":40,"decoding":"async","loading":"lazy","fetchPriority":"$undefined","style":{"width":"auto","height":40}}]}],["$","p",null,{"className":"Footer-module__3hUVsW__tagline","children":"Connecting People. Securing Systems. Transforming Businesses."}],["$","p",null,{"className":"Footer-module__3hUVsW__description","children":"Innovative ICT, telecommunications and digital transformation solutions for a connected future."}]]}],["$","nav",null,{"className":"Footer-module__3hUVsW__column","aria-label":"Footer quick links","children":[["$","h2",null,{"className":"Footer-module__3hUVsW__heading","children":"Quick links"}],["$","ul",null,{"className":"Footer-module__3hUVsW__links","children":[["$","li","#home",{"children":["$","a",null,{"href":"/#home","children":"Home"}]}],["$","li","#about",{"children":["$","a",null,{"href":"/#about","children":"About Us"}]}],["$","li","#services",{"children":["$","a",null,{"href":"/#services","children":"Our Services"}]}],["$","li","#digitalinvoice",{"children":["$","a",null,{"href":"/#digitalinvoice","children":"DigitalInvoice"}]}],["$","li","#team",{"children":["$","a",null,{"href":"/#team","children":"Our Team"}]}],["$","li","#contact",{"children":["$","a",null,{"href":"/#contact","children":"Contact"}]}]]}]]}],["$","nav",null,{"className":"Footer-module__3hUVsW__column","aria-label":"Footer services","children":[["$","h2",null,{"className":"Footer-module__3hUVsW__heading","children":"Our services"}],["$","ul",null,{"className":"Footer-module__3hUVsW__links","children":[["$","li","IT Infrastructure",{"children":["$","a",null,{"href":"/#services","children":"IT Infrastructure"}]}],["$","li","Cloud & Hosting",{"children":["$","a",null,{"href":"/#services","children":"Cloud & Hosting"}]}],["$","li","Cybersecurity",{"children":["$","a",null,{"href":"/#services","children":"Cybersecurity"}]}],["$","li","Managed ICT",{"children":["$","a",null,{"href":"/#services","children":"Managed ICT"}]}],["$","li","Software Solutions",{"children":["$","a",null,{"href":"/#services","children":"Software Solutions"}]}],["$","li","Digital Transformation",{"children":["$","a",null,{"href":"/#services","children":"Digital Transformation"}]}]]}]]}],["$","nav",null,{"className":"Footer-module__3hUVsW__column","aria-label":"Legal and developers","children":[["$","h2",null,{"className":"Footer-module__3hUVsW__heading","children":"Legal & developers"}],["$","ul",null,{"className":"Footer-module__3hUVsW__links","children":[["$","li","/developers/",{"children":["$","a",null,{"href":"/developers/","children":"Developers"}]}],["$","li","/developers/api/",{"children":["$","a",null,{"href":"/developers/api/","children":"API documentation"}]}],["$","li","/developers/data-structure/",{"children":["$","a",null,{"href":"/developers/data-structure/","children":"Data structure"}]}],["$","li","/developers/samples/",{"children":["$","a",null,{"href":"/developers/samples/","children":"PDF samples"}]}],["$","li","/developers/architecture/",{"children":["$","a",null,{"href":"/developers/architecture/","children":"Architecture"}]}],["$","li","/developers/project-review/",{"children":["$","a",null,{"href":"/developers/project-review/","children":"NRS MBS project review"}]}],["$","li","/developers/security/",{"children":["$","a",null,{"href":"/developers/security/","children":"Security"}]}],["$","li","/security/disclosure/",{"children":["$","a",null,{"href":"/security/disclosure/","children":"Vulnerability disclosure"}]}],["$","li","/developers/timeline/",{"children":["$","a",null,{"href":"/developers/timeline/","children":"Implementation timeline"}]}],["$","li","/sla/",{"children":["$","a",null,{"href":"/sla/","children":"Service Level Agreement"}]}]]}]]}],["$","div",null,{"className":"Footer-module__3hUVsW__product","children":[["$","h2",null,{"className":"Footer-module__3hUVsW__heading","children":"Flagship product"}],["$","a",null,{"href":"https://app.teecomsintegratedsolutions.ng/","className":"Footer-module__3hUVsW__productLogoLink","aria-label":"Explore DigitalInvoice","children":"$L17"}],"$L18","$L19","$L1a"]}]]}],"$L1b"]}]}]
+b:["$","$L1c",null,{}]
+c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0iown0-_u9a-m.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+d:["$","script","script-0",{"src":"/_next/static/chunks/1gyj6c0wf5cbe.js","async":true,"nonce":"$undefined"}]
+e:["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+10:["$","$1","h",{"children":[null,["$","$L20",null,{"children":"$L21"}],["$","div",null,{"hidden":true,"children":["$","$L22",null,{"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L23"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+12:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1uvvuu_wr9f83.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+f:C
+24:T2029f,<p><strong>Teecoms Integrated Solutions Limited · DigitalInvoice · Version 1.3 · 10 December 2026</strong></p>
+<p>Teecoms is completing NRS accreditation. Examples use test data. Calls to NRS MBS are enabled after NRS issues Teecoms&#39; credentials.</p>
+<h2 id="1-integration-architecture-and-authentication">1. Integration architecture and authentication</h2><p>DigitalInvoice maps taxpayer invoice data to the NRS v1.1 schema, prepares an IRN, validates, signs, confirms and retrieves the invoice using the configured MBS service. Access Point Provider (APP) exchange is a separate interface. See the <a href="/developers/architecture/">architecture</a> for the system context. ERP OAuth access supports existing read operations and the dedicated SI source-document write routes described in section 6. Browser sessions retain the native accounting workflow. The protected inbound APP receiver stores notifications for gated sandbox processing.</p>
+<p>NRS base URL: the HTTPS origin assigned by NRS, represented as <code>NRS_BASE_URL</code>. Each request sends <code>x-api-key</code> and <code>x-api-secret</code> server-side; JSON requests use <code>Content-Type: application/json</code>. DigitalInvoice API root: <code>https://api.teecomsintegratedsolutions.ng/digitalinvoice-server/api</code>. Do not reuse NRS credentials as ERP credentials.</p>
+<h2 id="2-reference-data">2. Reference data</h2><p>Use <code>GET NRS_BASE_URL/api/v1/invoice/resources/{resource}</code> with the NRS headers. The following entries are from the supplied NRS documentation; they are not authenticated snapshots and are not exhaustive. The backend accepts bare lists and <code>code/data</code> envelopes, normalises keys, and requires authenticated snapshots for production preflight.</p>
+<div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Resource</th><th>Invoice field</th><th>Response entry fields</th></tr></thead><tbody><tr><td>invoice-types</td><td>invoice_type_code</td><td>code, value</td></tr><tr><td>tax-categories</td><td>tax_total[].tax_subtotal[].tax_category.id</td><td>code, value</td></tr><tr><td>payment_means</td><td>payment_means[].payment_means_code</td><td>code, value</td></tr><tr><td>currencies</td><td>document_currency_code; tax_currency_code</td><td>symbol, name, symbol_native, decimal_digits, rounding, code, name_plural</td></tr><tr><td>invoice-quantity-codes</td><td>invoice_line[].price.price_unit</td><td>code, name, description</td></tr><tr><td>hs-codes</td><td>invoice_line[].hsn_code; product_category</td><td>hscode, description</td></tr><tr><td>services-codes</td><td>invoice_line[].isic_code; service_category</td><td>code, description</td></tr><tr><td>vat-exemptions</td><td>exemption classification</td><td>heading_no, harmonized_system_code, tariff_category, tariff, description</td></tr><tr><td>states</td><td>postal_address.state</td><td>name, code</td></tr><tr><td>lgas</td><td>postal_address.lga</td><td>name, code, state_code</td></tr><tr><td>countries</td><td>postal_address.country</td><td>name, alpha_2, alpha_3, country_code, iso_3166_2, region, sub_region</td></tr></tbody></table></div><h3 id="get-apiv1invoiceresourcesinvoice-types">GET /api/v1/invoice/resources/invoice-types</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">[
+  {
+    &quot;code&quot;: &quot;380&quot;,
+    &quot;value&quot;: &quot;Credit Note&quot;
+  },
+  {
+    &quot;code&quot;: &quot;381&quot;,
+    &quot;value&quot;: &quot;Commercial Invoice&quot;
+  },
+  {
+    &quot;code&quot;: &quot;384&quot;,
+    &quot;value&quot;: &quot;Debit Note&quot;
+  }
+]</code></pre></div><h3 id="get-apiv1invoiceresourcestax-categories">GET /api/v1/invoice/resources/tax-categories</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">[
+  {
+    &quot;code&quot;: &quot;STANDARD_GST&quot;,
+    &quot;value&quot;: &quot;Standard Gst&quot;
+  },
+  {
+    &quot;code&quot;: &quot;REDUCED_GST&quot;,
+    &quot;value&quot;: &quot;Reduced Gst&quot;
+  },
+  {
+    &quot;code&quot;: &quot;ZERO_GST&quot;,
+    &quot;value&quot;: &quot;Zero Gst&quot;
+  }
+]</code></pre></div><h3 id="get-apiv1invoiceresourcespaymentmeans">GET /api/v1/invoice/resources/payment_means</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">[
+  {
+    &quot;code&quot;: &quot;10&quot;,
+    &quot;value&quot;: &quot;Cash&quot;
+  },
+  {
+    &quot;code&quot;: &quot;20&quot;,
+    &quot;value&quot;: &quot;Cheque&quot;
+  },
+  {
+    &quot;code&quot;: &quot;30&quot;,
+    &quot;value&quot;: &quot;Credit Transfer&quot;
+  }
+]</code></pre></div><h3 id="get-apiv1invoiceresourcescurrencies">GET /api/v1/invoice/resources/currencies</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">[
+  {
+    &quot;symbol&quot;: &quot;$&quot;,
+    &quot;name&quot;: &quot;US Dollar&quot;,
+    &quot;symbol_native&quot;: &quot;$&quot;,
+    &quot;decimal_digits&quot;: 2,
+    &quot;rounding&quot;: 0,
+    &quot;code&quot;: &quot;USD&quot;,
+    &quot;name_plural&quot;: &quot;US dollars&quot;
+  },
+  {
+    &quot;symbol&quot;: &quot;₦&quot;,
+    &quot;name&quot;: &quot;Nigerian Naira&quot;,
+    &quot;symbol_native&quot;: &quot;₦&quot;,
+    &quot;decimal_digits&quot;: 2,
+    &quot;rounding&quot;: 0,
+    &quot;code&quot;: &quot;NGN&quot;,
+    &quot;name_plural&quot;: &quot;Nigerian nairas&quot;
+  }
+]</code></pre></div><h3 id="get-apiv1invoiceresourcesinvoice-quantity-codes">GET /api/v1/invoice/resources/invoice-quantity-codes</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">[
+  {
+    &quot;code&quot;: &quot;10&quot;,
+    &quot;name&quot;: &quot;group&quot;,
+    &quot;description&quot;: &quot;A unit of count defining the number of groups&quot;
+  },
+  {
+    &quot;code&quot;: &quot;11&quot;,
+    &quot;name&quot;: &quot;outfit&quot;,
+    &quot;description&quot;: &quot;A unit of count defining the number of outfits&quot;
+  }
+]</code></pre></div><h3 id="get-apiv1invoiceresourceshs-codes">GET /api/v1/invoice/resources/hs-codes</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;code&quot;: 200,
+  &quot;data&quot;: [
+    {
+      &quot;hscode&quot;: &quot;0101.29&quot;,
+      &quot;description&quot;: &quot;Horses; live, other than pure-bred breeding animals&quot;
+    },
+    {
+      &quot;hscode&quot;: &quot;0101.30&quot;,
+      &quot;description&quot;: &quot;Asses; live&quot;
+    },
+    {
+      &quot;hscode&quot;: &quot;0104.10&quot;,
+      &quot;description&quot;: &quot;Sheep; live&quot;
+    },
+    {
+      &quot;hscode&quot;: &quot;2915.31&quot;,
+      &quot;description&quot;: &quot;Ethyl acetate&quot;
+    }
+  ]
+}</code></pre></div><h3 id="get-apiv1invoiceresourcesservices-codes">GET /api/v1/invoice/resources/services-codes</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;code&quot;: 200,
+  &quot;data&quot;: [
+    {
+      &quot;code&quot;: &quot;0112&quot;,
+      &quot;description&quot;: &quot;Growing of rice&quot;
+    },
+    {
+      &quot;code&quot;: &quot;0114&quot;,
+      &quot;description&quot;: &quot;Growing of sugar cane&quot;
+    }
+  ]
+}</code></pre></div><h3 id="get-apiv1invoiceresourcesvat-exemptions">GET /api/v1/invoice/resources/vat-exemptions</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">[
+  {
+    &quot;heading_no&quot;: &quot;29.15&quot;,
+    &quot;harmonized_system_code&quot;: &quot;2915.31&quot;,
+    &quot;tariff_category&quot;: &quot;MEDICAL, VENTIRINARY AND PHARMACEUTICAL RAW MATERIALS AND PRODUCTS&quot;,
+    &quot;tariff&quot;: &quot;Ethyl acetate&quot;,
+    &quot;description&quot;: &quot;Saturated acyclic monocarboxylic acids and their derivatives.&quot;
+  }
+]</code></pre></div><h3 id="get-apiv1invoiceresourcesstates">GET /api/v1/invoice/resources/states</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;code&quot;: 200,
+  &quot;data&quot;: [
+    {
+      &quot;name&quot;: &quot;Abia&quot;,
+      &quot;code&quot;: &quot;NG-AB&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Adamawa&quot;,
+      &quot;code&quot;: &quot;NG-AD&quot;
+    }
+  ]
+}</code></pre></div><h3 id="get-apiv1invoiceresourceslgas">GET /api/v1/invoice/resources/lgas</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;code&quot;: 200,
+  &quot;data&quot;: [
+    {
+      &quot;name&quot;: &quot;Aba North&quot;,
+      &quot;code&quot;: &quot;NG-AB-ANO&quot;,
+      &quot;state_code&quot;: &quot;NG-AB&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Aba South&quot;,
+      &quot;code&quot;: &quot;NG-AB-ASO&quot;,
+      &quot;state_code&quot;: &quot;NG-AB&quot;
+    }
+  ]
+}</code></pre></div><h3 id="get-apiv1invoiceresourcescountries">GET /api/v1/invoice/resources/countries</h3><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">[
+  {
+    &quot;name&quot;: &quot;Afghanistan&quot;,
+    &quot;alpha_2&quot;: &quot;AF&quot;,
+    &quot;alpha_3&quot;: &quot;AFG&quot;,
+    &quot;country_code&quot;: &quot;004&quot;,
+    &quot;iso_3166_2&quot;: &quot;ISO 3166-2:AF&quot;,
+    &quot;region&quot;: &quot;Asia&quot;,
+    &quot;sub_region&quot;: &quot;Southern Asia&quot;,
+    &quot;intermediate_region&quot;: &quot;&quot;,
+    &quot;region_code&quot;: &quot;142&quot;,
+    &quot;sub_region_code&quot;: &quot;034&quot;,
+    &quot;intermediate_region_code&quot;: &quot;&quot;
+  }
+]</code></pre></div><p>Invoice type codes: <strong>381 Commercial Invoice, 380 Credit Note, 384 Debit Note</strong>. The NRS invoice-type summary and JSON examples differ for certain secondary types; the JSON list is used for the documentation snapshot. Tax identifiers include <code>STANDARD_VAT</code>, <code>EXEMPTED</code>, <code>WITHHOLDING_TAX</code>, and <code>STAMP_DUTY</code>. Preserve leading zeroes in classification codes. The official HS response uses <code>hscode</code>; <code>alpha_2</code> is the country code.</p>
+<h2 id="3-irn-and-qr">3. IRN and QR</h2><p>IRN = alphanumeric invoice number + hyphen + eight-character NRS service ID + hyphen + invoice issue date (<code>YYYYMMDD</code>), maximum 80 characters. Example: <code>DI20261211-A7F4C2D9-20261201</code>. The timestamp in the QR is a Unix timestamp in seconds, separate from the issue date. Obtain <code>crypto_keys.txt</code> from the taxpayer portal; decode its Base64 public key to PEM, retain the certificate string, encrypt the compact JSON object <code>{&quot;irn&quot;:&quot;IRN.timestamp&quot;,&quot;certificate&quot;:&quot;certificate string&quot;}</code> with RSA PKCS#1 v1.5, Base64-encode the ciphertext, and render the result as a QR. RSA-2048 yields 344 Base64 characters. Store credentials encrypted; do not publish real keys. Production verification remains subject to the evidence gate; the QR does not itself prove NRS issuance. See <a href="/developers/samples/">QR specimens</a>.</p>
+<h2 id="4-system-integrator-lifecycle">4. System integrator lifecycle</h2><p>Each row is relative to the NRS HTTPS origin; the full request URL is <code>NRS_BASE_URL</code> plus the path. All requests use the NRS headers specified in section 1. GET calls have no request body. Error response format is in section 7.</p>
+<div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Method</th><th>Path</th><th>Purpose</th></tr></thead><tbody><tr><td>POST</td><td>/api/v1/invoice/irn/validate</td><td>Validate generated IRN</td></tr><tr><td>POST</td><td>/api/v1/invoice/validate</td><td>Validate full invoice</td></tr><tr><td>POST</td><td>/api/v1/invoice/sign</td><td>Create (sign) invoice</td></tr><tr><td>GET</td><td>/api/v1/invoice/confirm/{irn}</td><td>Confirm state</td></tr><tr><td>GET</td><td>/api/v1/invoice/download/{irn}</td><td>Retrieve encrypted invoice</td></tr><tr><td>PATCH</td><td>/api/v1/invoice/update/{irn}</td><td>Update payment state</td></tr></tbody></table></div><h3 id="validate-irn">Validate IRN</h3><p>The supplied documentation describes IRN generation, but not the IRN validation request contract. The existing adapter sends the following body; verify this route and its field names with NRS before use.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;business_id&quot;: &quot;6389237e-4f6e-4371-aece-aea5d2536df3&quot;,
+  &quot;irn&quot;: &quot;DI20261211-A7F4C2D9-20261201&quot;,
+  &quot;invoice_number&quot;: &quot;DI20261211&quot;
+}</code></pre></div><p>A success response for this endpoint is not established by the supplied source.</p>
+<h3 id="validate-invoice">Validate invoice</h3><p><code>POST /api/v1/invoice/validate</code> — full populated adapter-generated reference invoice.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;business_id&quot;: &quot;6389237e-4f6e-4371-aece-aea5d2536df3&quot;,
+  &quot;irn&quot;: &quot;DI20261211-A7F4C2D9-20261201&quot;,
+  &quot;issue_date&quot;: &quot;2026-12-01&quot;,
+  &quot;due_date&quot;: &quot;2026-12-31&quot;,
+  &quot;issue_time&quot;: &quot;09:30:00&quot;,
+  &quot;tax_point_date&quot;: &quot;2026-12-01&quot;,
+  &quot;actual_delivery_date&quot;: &quot;2026-12-01&quot;,
+  &quot;payment_terms_note&quot;: &quot;Payment due by the stated due date.&quot;,
+  &quot;invoice_type_code&quot;: &quot;381&quot;,
+  &quot;invoice_kind&quot;: &quot;B2B&quot;,
+  &quot;payment_status&quot;: &quot;PENDING&quot;,
+  &quot;note&quot;: &quot;Supply under agreed terms; values in Nigerian naira.&quot;,
+  &quot;document_currency_code&quot;: &quot;NGN&quot;,
+  &quot;tax_currency_code&quot;: &quot;NGN&quot;,
+  &quot;buyer_reference&quot;: &quot;PROC-2026-0489&quot;,
+  &quot;order_reference&quot;: &quot;PO-2026-0489&quot;,
+  &quot;accounting_supplier_party&quot;: {
+    &quot;party_name&quot;: &quot;Aldercrest Agro-Industrial Trading Limited&quot;,
+    &quot;tin&quot;: &quot;76348219-0001&quot;,
+    &quot;email&quot;: &quot;accounts@aldercrest.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348025550148&quot;,
+    &quot;business_description&quot;: &quot;Livestock, food and specialist industrial supplies; contract cultivation&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;24 Cedar Trade Avenue&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450102&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ANO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;accounting_customer_party&quot;: {
+    &quot;party_name&quot;: &quot;Meridian Grove Procurement Limited&quot;,
+    &quot;tin&quot;: &quot;83419572-0001&quot;,
+    &quot;email&quot;: &quot;procurement@meridiangrove.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348035550193&quot;,
+    &quot;business_description&quot;: &quot;Agricultural and equestrian supplies procurement and distribution&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;18 Willow Commerce Road&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450211&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ASO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;payment_means&quot;: [
+    {
+      &quot;payment_means_code&quot;: &quot;30&quot;,
+      &quot;payment_due_date&quot;: &quot;2026-12-31&quot;
+    }
+  ],
+  &quot;allowance_charge&quot;: [
+    {
+      &quot;charge_indicator&quot;: false,
+      &quot;amount&quot;: 20000
+    }
+  ],
+  &quot;tax_total&quot;: [
+    {
+      &quot;tax_amount&quot;: 60750,
+      &quot;tax_subtotal&quot;: [
+        {
+          &quot;taxable_amount&quot;: 810000,
+          &quot;tax_amount&quot;: 60750,
+          &quot;tax_category&quot;: {
+            &quot;id&quot;: &quot;STANDARD_VAT&quot;,
+            &quot;percent&quot;: 7.5
+          }
+        }
+      ]
+    }
+  ],
+  &quot;legal_monetary_total&quot;: {
+    &quot;line_extension_amount&quot;: 830000,
+    &quot;tax_exclusive_amount&quot;: 810000,
+    &quot;tax_inclusive_amount&quot;: 870750,
+    &quot;payable_amount&quot;: 870750
+  },
+  &quot;invoice_line&quot;: [
+    {
+      &quot;invoiced_quantity&quot;: 1,
+      &quot;line_extension_amount&quot;: 650000,
+      &quot;discount_amount&quot;: 0,
+      &quot;discount_rate&quot;: 0,
+      &quot;fee_rate&quot;: 0,
+      &quot;fee_amount&quot;: 0,
+      &quot;item&quot;: {
+        &quot;name&quot;: &quot;Recreational riding horse&quot;,
+        &quot;description&quot;: &quot;Adult trained riding horse, not for food or breeding&quot;,
+        &quot;sellers_item_identification&quot;: &quot;HORSE&quot;
+      },
+      &quot;price&quot;: {
+        &quot;price_amount&quot;: 650000,
+        &quot;base_quantity&quot;: 1,
+        &quot;price_unit&quot;: &quot;EA&quot;
+      },
+      &quot;hsn_code&quot;: &quot;0101.29&quot;,
+      &quot;product_category&quot;: &quot;Horses; live, other than pure-bred breeding animals&quot;
+    },
+    {
+      &quot;invoiced_quantity&quot;: 1,
+      &quot;line_extension_amount&quot;: 180000,
+      &quot;discount_amount&quot;: 0,
+      &quot;discount_rate&quot;: 0,
+      &quot;fee_rate&quot;: 0,
+      &quot;fee_amount&quot;: 0,
+      &quot;item&quot;: {
+        &quot;name&quot;: &quot;Rice cultivation service&quot;,
+        &quot;description&quot;: &quot;Contract crop cultivation per agreed work package&quot;,
+        &quot;sellers_item_identification&quot;: &quot;RICE-SVC&quot;
+      },
+      &quot;price&quot;: {
+        &quot;price_amount&quot;: 180000,
+        &quot;base_quantity&quot;: 1,
+        &quot;price_unit&quot;: &quot;EA&quot;
+      },
+      &quot;isic_code&quot;: &quot;0112&quot;,
+      &quot;service_category&quot;: &quot;Growing of rice&quot;
+    }
+  ],
+  &quot;payee_party&quot;: {
+    &quot;party_name&quot;: &quot;Aldercrest Agro-Industrial Trading Limited&quot;,
+    &quot;tin&quot;: &quot;76348219-0001&quot;,
+    &quot;email&quot;: &quot;accounts@aldercrest.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348025550148&quot;,
+    &quot;business_description&quot;: &quot;Livestock, food and specialist industrial supplies; contract cultivation&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;24 Cedar Trade Avenue&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450102&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ANO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;bill_party&quot;: {
+    &quot;party_name&quot;: &quot;Meridian Grove Procurement Limited&quot;,
+    &quot;tin&quot;: &quot;83419572-0001&quot;,
+    &quot;email&quot;: &quot;procurement@meridiangrove.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348035550193&quot;,
+    &quot;business_description&quot;: &quot;Agricultural and equestrian supplies procurement and distribution&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;18 Willow Commerce Road&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450211&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ASO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;ship_party&quot;: {
+    &quot;party_name&quot;: &quot;Meridian Grove Procurement Limited&quot;,
+    &quot;tin&quot;: &quot;83419572-0001&quot;,
+    &quot;email&quot;: &quot;procurement@meridiangrove.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348035550193&quot;,
+    &quot;business_description&quot;: &quot;Agricultural and equestrian supplies procurement and distribution&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;18 Willow Commerce Road&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450211&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ASO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;tax_representative_party&quot;: {
+    &quot;party_name&quot;: &quot;Northfern Trading and Advisory Limited&quot;,
+    &quot;tin&quot;: &quot;RN-847789&quot;,
+    &quot;email&quot;: &quot;accounts@northfern.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348075550162&quot;,
+    &quot;business_description&quot;: &quot;Agricultural procurement and commercial advisory&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;31 Northfern Lane&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450102&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ANO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;accounting_cost&quot;: &quot;CC-AGRI-001&quot;,
+  &quot;invoice_delivery_period&quot;: {
+    &quot;start_date&quot;: &quot;2026-11-28&quot;,
+    &quot;end_date&quot;: &quot;2026-12-01&quot;
+  },
+  &quot;dispatch_document_reference&quot;: {
+    &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+    &quot;issue_date&quot;: &quot;2026-11-01&quot;
+  },
+  &quot;receipt_document_reference&quot;: {
+    &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+    &quot;issue_date&quot;: &quot;2026-11-01&quot;
+  },
+  &quot;originator_document_reference&quot;: {
+    &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+    &quot;issue_date&quot;: &quot;2026-11-01&quot;
+  },
+  &quot;contract_document_reference&quot;: {
+    &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+    &quot;issue_date&quot;: &quot;2026-11-01&quot;
+  },
+  &quot;additional_document_reference&quot;: [
+    {
+      &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+      &quot;issue_date&quot;: &quot;2026-11-01&quot;
+    }
+  ],
+  &quot;billing_reference&quot;: [
+    {
+      &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+      &quot;issue_date&quot;: &quot;2026-11-01&quot;
+    }
+  ]
+}</code></pre></div><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;code&quot;: 201,
+  &quot;data&quot;: {
+    &quot;ok&quot;: true
+  }
+}</code></pre></div><p>The supplied document also shows HTTP 200 on its separate validation page. The adapter recognises both success statuses and rejects error results.</p>
+<h3 id="create-sign-invoice">Create (sign) invoice</h3><p><code>POST /api/v1/invoice/sign</code> — same schema and full populated request body as validation. No separate CSID or QR is promised by the response.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;business_id&quot;: &quot;6389237e-4f6e-4371-aece-aea5d2536df3&quot;,
+  &quot;irn&quot;: &quot;DI20261211-A7F4C2D9-20261201&quot;,
+  &quot;issue_date&quot;: &quot;2026-12-01&quot;,
+  &quot;due_date&quot;: &quot;2026-12-31&quot;,
+  &quot;issue_time&quot;: &quot;09:30:00&quot;,
+  &quot;tax_point_date&quot;: &quot;2026-12-01&quot;,
+  &quot;actual_delivery_date&quot;: &quot;2026-12-01&quot;,
+  &quot;payment_terms_note&quot;: &quot;Payment due by the stated due date.&quot;,
+  &quot;invoice_type_code&quot;: &quot;381&quot;,
+  &quot;invoice_kind&quot;: &quot;B2B&quot;,
+  &quot;payment_status&quot;: &quot;PENDING&quot;,
+  &quot;note&quot;: &quot;Supply under agreed terms; values in Nigerian naira.&quot;,
+  &quot;document_currency_code&quot;: &quot;NGN&quot;,
+  &quot;tax_currency_code&quot;: &quot;NGN&quot;,
+  &quot;buyer_reference&quot;: &quot;PROC-2026-0489&quot;,
+  &quot;order_reference&quot;: &quot;PO-2026-0489&quot;,
+  &quot;accounting_supplier_party&quot;: {
+    &quot;party_name&quot;: &quot;Aldercrest Agro-Industrial Trading Limited&quot;,
+    &quot;tin&quot;: &quot;76348219-0001&quot;,
+    &quot;email&quot;: &quot;accounts@aldercrest.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348025550148&quot;,
+    &quot;business_description&quot;: &quot;Livestock, food and specialist industrial supplies; contract cultivation&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;24 Cedar Trade Avenue&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450102&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ANO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;accounting_customer_party&quot;: {
+    &quot;party_name&quot;: &quot;Meridian Grove Procurement Limited&quot;,
+    &quot;tin&quot;: &quot;83419572-0001&quot;,
+    &quot;email&quot;: &quot;procurement@meridiangrove.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348035550193&quot;,
+    &quot;business_description&quot;: &quot;Agricultural and equestrian supplies procurement and distribution&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;18 Willow Commerce Road&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450211&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ASO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;payment_means&quot;: [
+    {
+      &quot;payment_means_code&quot;: &quot;30&quot;,
+      &quot;payment_due_date&quot;: &quot;2026-12-31&quot;
+    }
+  ],
+  &quot;allowance_charge&quot;: [
+    {
+      &quot;charge_indicator&quot;: false,
+      &quot;amount&quot;: 20000
+    }
+  ],
+  &quot;tax_total&quot;: [
+    {
+      &quot;tax_amount&quot;: 60750,
+      &quot;tax_subtotal&quot;: [
+        {
+          &quot;taxable_amount&quot;: 810000,
+          &quot;tax_amount&quot;: 60750,
+          &quot;tax_category&quot;: {
+            &quot;id&quot;: &quot;STANDARD_VAT&quot;,
+            &quot;percent&quot;: 7.5
+          }
+        }
+      ]
+    }
+  ],
+  &quot;legal_monetary_total&quot;: {
+    &quot;line_extension_amount&quot;: 830000,
+    &quot;tax_exclusive_amount&quot;: 810000,
+    &quot;tax_inclusive_amount&quot;: 870750,
+    &quot;payable_amount&quot;: 870750
+  },
+  &quot;invoice_line&quot;: [
+    {
+      &quot;invoiced_quantity&quot;: 1,
+      &quot;line_extension_amount&quot;: 650000,
+      &quot;discount_amount&quot;: 0,
+      &quot;discount_rate&quot;: 0,
+      &quot;fee_rate&quot;: 0,
+      &quot;fee_amount&quot;: 0,
+      &quot;item&quot;: {
+        &quot;name&quot;: &quot;Recreational riding horse&quot;,
+        &quot;description&quot;: &quot;Adult trained riding horse, not for food or breeding&quot;,
+        &quot;sellers_item_identification&quot;: &quot;HORSE&quot;
+      },
+      &quot;price&quot;: {
+        &quot;price_amount&quot;: 650000,
+        &quot;base_quantity&quot;: 1,
+        &quot;price_unit&quot;: &quot;EA&quot;
+      },
+      &quot;hsn_code&quot;: &quot;0101.29&quot;,
+      &quot;product_category&quot;: &quot;Horses; live, other than pure-bred breeding animals&quot;
+    },
+    {
+      &quot;invoiced_quantity&quot;: 1,
+      &quot;line_extension_amount&quot;: 180000,
+      &quot;discount_amount&quot;: 0,
+      &quot;discount_rate&quot;: 0,
+      &quot;fee_rate&quot;: 0,
+      &quot;fee_amount&quot;: 0,
+      &quot;item&quot;: {
+        &quot;name&quot;: &quot;Rice cultivation service&quot;,
+        &quot;description&quot;: &quot;Contract crop cultivation per agreed work package&quot;,
+        &quot;sellers_item_identification&quot;: &quot;RICE-SVC&quot;
+      },
+      &quot;price&quot;: {
+        &quot;price_amount&quot;: 180000,
+        &quot;base_quantity&quot;: 1,
+        &quot;price_unit&quot;: &quot;EA&quot;
+      },
+      &quot;isic_code&quot;: &quot;0112&quot;,
+      &quot;service_category&quot;: &quot;Growing of rice&quot;
+    }
+  ],
+  &quot;payee_party&quot;: {
+    &quot;party_name&quot;: &quot;Aldercrest Agro-Industrial Trading Limited&quot;,
+    &quot;tin&quot;: &quot;76348219-0001&quot;,
+    &quot;email&quot;: &quot;accounts@aldercrest.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348025550148&quot;,
+    &quot;business_description&quot;: &quot;Livestock, food and specialist industrial supplies; contract cultivation&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;24 Cedar Trade Avenue&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450102&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ANO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;bill_party&quot;: {
+    &quot;party_name&quot;: &quot;Meridian Grove Procurement Limited&quot;,
+    &quot;tin&quot;: &quot;83419572-0001&quot;,
+    &quot;email&quot;: &quot;procurement@meridiangrove.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348035550193&quot;,
+    &quot;business_description&quot;: &quot;Agricultural and equestrian supplies procurement and distribution&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;18 Willow Commerce Road&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450211&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ASO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;ship_party&quot;: {
+    &quot;party_name&quot;: &quot;Meridian Grove Procurement Limited&quot;,
+    &quot;tin&quot;: &quot;83419572-0001&quot;,
+    &quot;email&quot;: &quot;procurement@meridiangrove.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348035550193&quot;,
+    &quot;business_description&quot;: &quot;Agricultural and equestrian supplies procurement and distribution&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;18 Willow Commerce Road&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450211&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ASO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;tax_representative_party&quot;: {
+    &quot;party_name&quot;: &quot;Northfern Trading and Advisory Limited&quot;,
+    &quot;tin&quot;: &quot;RN-847789&quot;,
+    &quot;email&quot;: &quot;accounts@northfern.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348075550162&quot;,
+    &quot;business_description&quot;: &quot;Agricultural procurement and commercial advisory&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;31 Northfern Lane&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450102&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ANO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;accounting_cost&quot;: &quot;CC-AGRI-001&quot;,
+  &quot;invoice_delivery_period&quot;: {
+    &quot;start_date&quot;: &quot;2026-11-28&quot;,
+    &quot;end_date&quot;: &quot;2026-12-01&quot;
+  },
+  &quot;dispatch_document_reference&quot;: {
+    &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+    &quot;issue_date&quot;: &quot;2026-11-01&quot;
+  },
+  &quot;receipt_document_reference&quot;: {
+    &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+    &quot;issue_date&quot;: &quot;2026-11-01&quot;
+  },
+  &quot;originator_document_reference&quot;: {
+    &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+    &quot;issue_date&quot;: &quot;2026-11-01&quot;
+  },
+  &quot;contract_document_reference&quot;: {
+    &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+    &quot;issue_date&quot;: &quot;2026-11-01&quot;
+  },
+  &quot;additional_document_reference&quot;: [
+    {
+      &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+      &quot;issue_date&quot;: &quot;2026-11-01&quot;
+    }
+  ],
+  &quot;billing_reference&quot;: [
+    {
+      &quot;irn&quot;: &quot;DI20261101-A7F4C2D9-20261101&quot;,
+      &quot;issue_date&quot;: &quot;2026-11-01&quot;
+    }
+  ]
+}</code></pre></div><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;code&quot;: 201,
+  &quot;data&quot;: {
+    &quot;ok&quot;: true
+  }
+}</code></pre></div><h3 id="invoice-field-table-validate-and-sign">Invoice field table (validate and sign)</h3><p>The <a href="/docs/digitalinvoice-field-mapping-v1.2.csv">complete mapping CSV</a> supplies nested field types, mandatory conditions, examples and source fields. Top-level requirements are reproduced here.</p>
+<div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Field</th><th>Type</th><th>Mandatory</th><th>Meaning / example</th></tr></thead><tbody><tr><td>business_id</td><td>string</td><td>Y</td><td>6389237e-4f6e-4371-aece-aea5d2536df3</td></tr><tr><td>irn</td><td>string</td><td>Y</td><td>DI20261211-A7F4C2D9-20261201</td></tr><tr><td>issue_date</td><td>string</td><td>Y</td><td>2026-12-01</td></tr><tr><td>due_date</td><td>string</td><td>N</td><td>2026-12-31</td></tr><tr><td>issue_time</td><td>string</td><td>N</td><td>09:30:00</td></tr><tr><td>tax_point_date</td><td>string</td><td>N</td><td>2026-12-01</td></tr><tr><td>actual_delivery_date</td><td>string</td><td>N</td><td>2026-12-01</td></tr><tr><td>payment_terms_note</td><td>string</td><td>N</td><td>Payment due by the stated due date.</td></tr><tr><td>invoice_type_code</td><td>string</td><td>Y</td><td>381</td></tr><tr><td>invoice_kind</td><td>string</td><td>Y</td><td>B2B</td></tr><tr><td>payment_status</td><td>string</td><td>N</td><td>PENDING</td></tr><tr><td>note</td><td>string</td><td>N</td><td>Supply under the agreed purchase order; values in Nigerian naira.</td></tr><tr><td>document_currency_code</td><td>string</td><td>Y</td><td>NGN</td></tr><tr><td>tax_currency_code</td><td>string</td><td>Y</td><td>NGN</td></tr><tr><td>buyer_reference</td><td>string</td><td>N</td><td>PROC-2026-481</td></tr><tr><td>order_reference</td><td>string</td><td>N</td><td>PO-2026-481</td></tr><tr><td>accounting_supplier_party</td><td>object</td><td>Y</td><td>Populated object</td></tr><tr><td>accounting_customer_party</td><td>object</td><td>Conditional</td><td>Populated object</td></tr><tr><td>payment_means</td><td>array</td><td>N</td><td>Populated list</td></tr><tr><td>allowance_charge</td><td>array</td><td>N</td><td>Populated list</td></tr><tr><td>tax_total</td><td>array</td><td>Y</td><td>Populated list</td></tr><tr><td>legal_monetary_total</td><td>object</td><td>Y</td><td>Populated object</td></tr><tr><td>invoice_line</td><td>array</td><td>Y</td><td>Populated list</td></tr><tr><td>payee_party</td><td>object</td><td>N</td><td>Populated object</td></tr><tr><td>bill_party</td><td>object</td><td>N</td><td>Populated object</td></tr><tr><td>ship_party</td><td>object</td><td>N</td><td>Populated object</td></tr><tr><td>tax_representative_party</td><td>object</td><td>N</td><td>Populated object</td></tr><tr><td>accounting_cost</td><td>string</td><td>N</td><td>CC-AGRI-001</td></tr><tr><td>invoice_delivery_period</td><td>object</td><td>N</td><td>Populated object</td></tr><tr><td>dispatch_document_reference</td><td>object</td><td>N</td><td>Populated object</td></tr><tr><td>receipt_document_reference</td><td>object</td><td>N</td><td>Populated object</td></tr><tr><td>originator_document_reference</td><td>object</td><td>N</td><td>Populated object</td></tr><tr><td>contract_document_reference</td><td>object</td><td>N</td><td>Populated object</td></tr><tr><td>additional_document_reference</td><td>array</td><td>N</td><td>Populated list</td></tr><tr><td>billing_reference</td><td>array</td><td>Conditional</td><td>Populated list</td></tr></tbody></table></div><h3 id="confirm-invoice">Confirm invoice</h3><p><code>GET /api/v1/invoice/confirm/{irn}</code>. No request body; IRN is the path parameter. Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;code&quot;: 200,
+  &quot;data&quot;: {
+    &quot;issue_date&quot;: &quot;2026-12-01&quot;,
+    &quot;due_date&quot;: &quot;2026-12-31&quot;,
+    &quot;sync_date&quot;: &quot;2026-12-02&quot;,
+    &quot;payment_status&quot;: &quot;PENDING&quot;,
+    &quot;transmitted&quot;: false,
+    &quot;delivered&quot;: true
+  }
+}</code></pre></div><p>The response contains no IRN; retain the requested identifier and check the response fields and issue date.</p>
+<h3 id="download-invoice">Download invoice</h3><p><code>GET /api/v1/invoice/download/{irn}</code>. No request body. Response format (per NRS documentation), with locally generated encrypted test data:</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;code&quot;: 200,
+  &quot;data&quot;: {
+    &quot;iv_hex&quot;: &quot;0123456789abcdef0123456789abcdef&quot;,
+    &quot;pub&quot;: &quot;ExamplePublicKey12345678&quot;,
+    &quot;data&quot;: &quot;jJtCRL9t_m5H5N38zhcclGjX-AL62l1k3ZUDoHmcnRRVHQkvYZcMXscEHmbPRVFsYn5M--aXr9Zc6OH4T14f_RIUGThO5ivuKNyRyC68oIwhqmSUUPDNpfjoMqfTdrmmD6NwTe1N8D9xjALR1Tcsf4ROqy_NKxYkDalenlOXGN1XqE8XHCp0usOnTliAHQqVpSUJAyPeOOoVyU5ehE9j7LSiRMqLEnI79FfkeVGv6tkfmA9U8LMmfhPZQWUehxxq5Gl51a3VCn0nNXZq9iILDAuo7EWvGiHdPajNK8_uwnOqjisxuksVB-RViyoYD3g54t5YOqVjL3vC3hwv1bd86Gq-dQQ9uy38fI6lxhBPnKXT8d9Pda-bEAmydn-MCaC1L-MnMRtz8QsoJBxoOI-r30N0a9of8QzKiaDQNgut8ICOHhY78UjTXQjX4EAkqSm33qemRMmZNZc4dN-4NTrGEL73wFnP0YlyTFuX4xZ6rZsEntohsQ_sxDexyiqXg3CqbGLGnPK1Klazuj2ujvBvX1uDxInVIIRptyHGe7fPrC5N1R3drU4UQz7O2eVkA5vNI6IhJSITcb1wTTEv41J9HAQhIcP1zO_y74fWZdRJNx_-k2SNR-VQ2zYNp_yo56ffWwoRKGCWyV8eoHMsOxsrw4xxD2AMOGItYlMoEVQa3KEaXx8HZdBE4JkXsFKSmEWW5mKoqPDencle_FgEGMPqXr7BL9YMMkFqpNGCDZh8Z9tveAs5OxPTfUWwMnYadM2QvdOtDOpa92JUwJ3JaRQ_2MoKJ7Kur6F72m3PSJrPgrzvNqlkZyiIuKRiLF6Aq4eTHTaotcQ-ID0veqRmKOfm0lTr2H7ynI6Nl0jBbl7Ow51pdCd0bjc7GLPuPYHIb4dMous9C3p3geu3-rh0Pnkc-OdNpeUUtBZBf94azaQ1KdBKcfCg-8MvbgvwEgcjRNAxIslJ3ADemDywJoDn6RQVwe1fX_0hgoHnLoKc-6OGKJCdSiw016QYgD-t4dRj7aCzT1-dEU0f-jjaRLmN7GzuFE1hDjKZBr-_mzgYc9B1r43h8pdn_ScPh6C8QYQvzeR3rTh60Tzh-RK42tIhDrzJ72IOV6A2NXl-HvbSwkjLpjAgPsbHLo5ytY7sRroxBWmolRWMCoVmC6jGAf8n7lsv9aIOKgbL22occRweJuIy9Bbe3UzTy2vuLu6kjG4LdBtPWyZGsSnnwiVjGIHY4m8TYa6YqvAq-RWj-N_bo94O_jpGlGhbYrRf3j7DPrpOXZhLniTnzAbotq_1gF4QGyqdCF4Yui3LlV8h2FeGj4c-lcBc7CjvcCfbRQX9hoPcPXzZet2cw8uzaZPQBdyiOWY00FPGoDpn5stqubgWYzY2m_lCfy6QYu5coAaApSqz3Va4NHl6_sYs3jO24DbIJMdXHhmuLjzS5CeB8_YmKLK068ZHckJj3XTapY5hmaSyqlp6h4yOVksbX4zdN_Z3kjPHgWgVfeKcF_45nsmezIsOJR6a1NdfoXT8FuqzLpVHVmsbsBo1D329CMcY1QgwYPLH17LAL41njIxFTeJD-9YFUPJWhUueUEGw2f15ST9MkxhAn0RqU8X0J9iFBGE9e6-YuQrt4xrAYVIdscw9wdjcI4IHuRj56m84eP98G2L73eOGWpaCYIh3FoCD8EYIL0fKafcOzQ8RpUf5zyHHiyxFdJp39rTi0XGoAhDwFOX7qbXavj8_KQg3xA7yDg7E_N2rGUC8lHlIvDsW2TZ3pA5XPdcHts4nttjFIrJc4kfHNqk7ifYRSBBpMIfwPXFQ8L9wFvvk4ecH82q6fW3MuyxLHtiIwnbQSEE3WYV-EO-uPYgob8ZdDD5mVkg3OTv8-KI3l8NHK2lLJG7I4t6nRGPQHplsGOuknyybCRMeJaZP9grSWx-yBkO_Vuo3Rq1hStfCTC2NgR3IxqVx0hW3FSdLbhMlLN8ent8MVVMm_5w2kSmsZsoRG14kA0zx_TqhOBFxk6HF7oBs9Z1BeB1zecv1qQXdJFjjuHP3303GdXL2_3McjT-RbLWjKmq6I8hOQgKp8Cf-IHz3AN2Gww-NFHNihXkb3_edVdxMHykP0szAtN2SppBg4blFc7Rre4YV6UzjzGV_xe2EjCxooI54_5xTDGpVnIalQn74GhUCSxLkW1_9Lo2z-e558-ndteC2IhGtHCEqqG18dgvZwCvcHlDnvM_qlYCDey12PDtz_1vllrlA-3vLi4xOkOL0eD_PJ0plGvKvEniWCsTGvbQ46Xrg9F43bFZ8C-X2ebXtQ0w4ywqTsXUlGG_W1JxCyxKdBbGJ7zCH2bcKANgdPJrm6lVNG6XxMZDpb6xLooqwnKbBsQVEnrXcVPeer6RCePuEtTVLEPIFK9ffHoSl5mVMb9D865Puo4Wg020GCiEwiREPqOQYdbFnLiFIZjrSXnKvaZIhWwKn63amFrTKp0wZ8T1hmMvBQGUzJViRKVUFUmk-lCJC_NzRHlhkFcHNvvLj3ETF0B6Hnfn26LzIbPbAtcqrPXc_FTNycJY7UNHf8JyZ-TTDjcdGSgBHMpbBWA7EOowJdYBFRlRLM8_10JYlEcMfEKDvif2y576k7pmFqpscwXqMHpo3aB4eblOVqkIdSeVLdn8TxDv0utdDpjJreo0qlugMKoAPL948GAFXc2nDp7Kfr8Cv5ixtEA2fSPJjvsFVW48YUko82FaxobyigvugVK52bUqbWIYRDfZ9j9BBjUogqIF0K2ZDmFBqMfjptUuLj6_ufcX_v7k1FFPUpuoSyrKsSafPWabmD3LgaUCrNjFYnUEW6-OeQ6M2X98YuwRTNVA1i6K3SPn_3jI9XLEafV_Ey4hDlk8H4pvAPmvmMFe5Riqzo4hhhPZiaoDyGJ9IHNpGWkQHp8LD7kuQtHFl7b_wXAS91iRBV7wzsKeqoLmPqGFCl-bO2qwkBAdmHDIdBl4btghYqPgyFMGi9AzF7ePy1istJ3sSw82Sb2q52ROjDg2DoFNfi3iY-V0F5Yexomdb-bI7hL2kd7i0Za_T2zdNrp5ORI2F1eB1GWn-gi30rViQWnyzabG_Rax3HAfRez8oPf6qDZ40i3to76BIkWuVgAROb3AgrZaaK96ZQ749_Yn38C7y3ZwNZZEX2NPizkWeWFe5SFeiTjFVXmSAcPnFrqZ-zO3KfoAkPWfctXCBj5a0KsH0QDHjQoQUj3TV3gaZ7eGoYMcCx2jBS6DtWk7TtPyT-nkL499QsUxmfOvyQQEtKEH3j_oRH_-P0L1L2Ll7zVMe5LHJgR6oJf1wIKlGL94BqElkzlOC7ebg53Umf_pnO59vkWo4S6sEU4bPS_MqsppMNqqOF2-ABjGG8POWAaACDOO7wv1N75CSckRk0lOECir1JAZpagbO-R-gG-a3b7PXrQse1MUafm9K3PSEH0nIGxqHcXFGQpvXWFXRjxNM0eN3m_fHSx5bo9Bm4hnlgjbihhPVoVSzWG26ARONQr5TzRuIGK1zy1RKumRuKV9FZwEIWoQ673lr3qFZ7YD4a6e5fjQJqrFXXIVyiD5tFlmMNUO1KusSWrepKBwXrTngvtVu-Chb-BLkOfcnXEJjjvkmFccB3XSgPTvPWX0Qxz1Db2rRx-inayUJHUUSJVuKovXtPjQvHZT2nJ4SalhvW6jrMrYKegD82E6X-n4Dd_NbwhEFhSXP5klvgI82x9k-BXiIEdXBKhGoLPDDBOx1-6Rt4azfAXVer1gi5YLqObU-wdKklFZ6srEy81pVKCMnMQv5W6x-7LwGsYPK3s3dIVM0bQkyL_xAFAsiV14_a02P-YrD6WNsjGryDvX66gbMBA5LV8grGSMEZSuzpvoXsb_UnI5Sy6ivRA6MGJT8hbG0h3im6TZvTzNEehdDUSlU-ionMlZTNwtnRT_YVrHeaqZx4Fjh1KnPwFxHXCayb6qbbDL4g1jgbVZr7mZeM_eI339suocxmMY2rHcfZmBeK4amAAh0FB1T_7jzLfqB10RXgsbDIssjrZP8_ZC11925smsjetr5OfV4mLNM89qjtJtkZsCgMi4hy0NErOXmE-v55JENew6p74YGfPjEskS4HrgkamDmgKhKQA4kgglaMYWtGT0tkMjYpFScy1uSt2yUE-gHmJwotl1zRv28STryBnE9l3JglYRqh5msIQ2vJsddpXs_CNnkpwikAWh6GmctcSGwYfx85l2hO_8T01miXRmcr-lOLZPviE1MuGa51TDas6m1V0oSmDy5rYTExjXqtrhAiuicFbUeVovMQTOKqV_-p4LxT-OqbEflbxPzTeobvu8ZcRKxNhbeCCOzVGiFN9VaonDPTSsNfPLs4sZG8sLOOSqmiKi9HG1Zrjwvwa3zhbQdo8qSa3x_5Xd_iU6St5VlvbU8puckNBV01bfuOuqD6kr7EiYHPENALaX0jZnvdoczfGvOnftUfwvtyJRuPRkMXBkGl60-Cx3K1ibYCLaHlh2aSdQAWPsk2YwhpFQpb153KkIazL4EVe1wW6tRibZRRYDxVU7tsPro96EOnlrF06c5i614qv0tYPWMR-Bv29rIM9ZaFRfKoCb6JkrHnfiPKkC_t6hB96XOw_IaS9KA8b4tB0vAW6rziqQYigHCl643FJsQ4Apyp3EAWwaEg1luNHGCpmJoZSvp8OcFk-iImxCgfneAAHJkzwp1WNuqlCzFVzMh8uYqtSn-HYA8H1I-abuaqoBMM1K1UtH5ytBrkmcNgOkLfTNrJVoTarl1alivAg_zGxG_WOSblALDY0yaqgSz8lV7QVLJarD_VEuElrPlT1Y40nCfRCnwyHTRAK4YjLbS0SM9-6tPWacRP86dL2EzqqZNS24F_Y2dBt0NNw42M2q11R1XQ4No3LBoV8REDKATgqEVq7HZ6T3qEjK4IdlSSGp7IILp5gTe5DtSbmrrTAu0tncrShJU4_EPuZlvp6TFpyDkreQL8iO0zVAgaa8V7iUlaYHldbFVZ2ZM5Q2HlOAkzzT0Er7L21_LlBJUJQ4GkQ0Uj035dCMTyNwowbtcATkQ-PzHjt7yYI0kGoloIlANhlqtMa1b2HprpaSHaSJWNRsfeNfbav2F9AmJXmFOJNbiqR9oU-8i0ApJ4FMU41jsR2c6Yx3c4NFF2tSUarJR4R1epnJ-tbQbARWoNWnj3yFh_LnWDpm-6rdHLMics_bGWBrbT5OI1NSfcaRuXk1Sx0rGcw4eIVktau9eRzfkvazTi8PqHsGm3PTx4vgLoKh__V6HzgDJxwZT91AzgHKtVslSK2z2OKvtUJ3GQx7D76jTpeokC-5cdTA4Pha1QBYwa2bL7jsgmiEby-eVtxhcoJaw-qCb1KA1t2lBkuL5Qog-aMlw9k1vD221zN_SgaDQi_Dj3dU5BhVxnFks7oq_UTv3Av4zteMg6lFTIAmeNxW0gzrXsT-rg0ZiudFMDdxf5rsmrmcfmYmuXsYuX9wSl-UhVbIbZWFUtppsvCdtD8DL57yffUgtxG75LGAnghM_Z4_ovEv1xN9_-bZsnIXYBkfs9lWTWfayYWQgG1Z-Asb8m9lbS_P-G8DDUlKuaLkYYfKk3HxLUXfJ1vr8pNPHLk5D0zYWkLqitk6RiMJh_ZOMBtkfm-JU8TER6UyZNK0iTS-VnTCM57KeaN1lh09fd6LpnKPI24lnBWKcqm5IpKptWAI2zMF1C4HpTUnyvNC5j7HDAjvmWpnP4_mmazPLhs4N41OJxm402_Oa__Mqi0oQCU7B71wEQ8U_XqEt1qpu2gVYaFpk0JgRkwpzR3CpFCNQzKBiVUn-QthMIPdb3nERycym-WbvWEmvCuNO9CwAiQe1EP4RJgJApQvKupXbP9jwW4BTnwUFeoLiTcHGDfM1JH4QSnCJeMTrX6HK7x4c8yx_ZDKKBwsCmzLs-erGQN0cNcCkNmc95ZTGM7lk5cPnN44ZMMDTk4W5_mNjzOXX1lwI0tETEFBcFh0QOWFDqdmViloj96YIe1Z5x0qKerpq_W3g-EJx1yL70s34mq9WhPP_tNlXtiJhy5EZT2aibKE8i68TFmZ6EPZ9KFKAuUNEUYDSQwFp3QBpOaKjeM0Hg-ykagQp_mZEDFe_Qadsbr5--c7nQLj3GZrjzcxOwfYBRzlv_FsWoo9PnjQBXaqARM_6H03jnCz8h8zeMqOHwtCdqKlSMYz2eZZaZwjhGkf7CZszUmuN5hhXjkOayz_n60E8H4QzSPkpA-jaTyajzO6gnlgx9RHZpRN2rHlAhcbZUDVcHyO-k2Or5emn4dQFc4Wc_ZqmwdU76xi5Wg_34eqhJ7Io1lkNwFLQysgifZE&quot;
+  }
+}</code></pre></div><p><code>iv_hex</code>: hexadecimal IV decoded to 16 bytes; <code>pub</code>: key prefix; <code>data</code>: Base64-URL ciphertext. The AES-256-CFB key is the <code>pub</code> string followed by the first hyphen-separated segment of the API key UUID (here the fictional segment is <code>55ca14d0</code>). Decode strictly, decrypt and check the invoice identity against the request. The supplied documentation&#39;s sample IV is malformed; the example above uses a valid IV.</p>
+<h3 id="update-payment-status">Update payment status</h3><p><code>PATCH /api/v1/invoice/update/{irn}</code> — payment status is PENDING, PARTIAL, PAID or REJECTED. Amount is required for PARTIAL, reference is optional. PAID omits amount.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;payment_status&quot;: &quot;PARTIAL&quot;,
+  &quot;amount&quot;: 4000,
+  &quot;reference&quot;: &quot;PAY-2026-001&quot;
+}</code></pre></div><div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;payment_status&quot;: &quot;PAID&quot;,
+  &quot;reference&quot;: &quot;PAY-2026-002&quot;
+}</code></pre></div><p>Response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;code&quot;: 200,
+  &quot;data&quot;: {
+    &quot;ok&quot;: true
+  }
+}</code></pre></div><h3 id="credit-and-debit-notes">Credit and debit notes</h3><p>Use type 380 or 384 respectively, with a populated <code>billing_reference</code> containing the original IRN and issue date. See the <a href="/docs/sample-payloads/digitalinvoice-credit-note-v1.2.json">credit note JSON</a> and <a href="/docs/sample-payloads/digitalinvoice-debit-note-v1.2.json">debit note JSON</a>.</p>
+<h2 id="5-app-exchange">5. APP exchange</h2><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Method</th><th>Path</th><th>Purpose</th></tr></thead><tbody><tr><td>GET</td><td>/api/v1/invoice/transmit/self-health-check</td><td>Check registered webhook readiness</td></tr><tr><td>GET</td><td>/api/v1/invoice/transmit/lookup/{irn}</td><td>Lookup invoice and parties</td></tr><tr><td>GET</td><td>/api/v1/invoice/transmit/lookup/tin/{tin}</td><td>Lookup taxpayer</td></tr><tr><td>POST</td><td>/api/v1/invoice/transmit/{irn}</td><td>Initiate exchange</td></tr><tr><td>PATCH</td><td>/api/v1/invoice/transmit/{irn}</td><td>Acknowledge receipt</td></tr><tr><td>GET</td><td>/api/v1/invoice/transmit/pull</td><td>Pull invoice</td></tr></tbody></table></div><p>The exchange page specifies these methods and paths but does not provide a complete request/response schema for each. No unspecified fields or successful responses are asserted here. Register an HTTPS POST webhook in the APP Developer section. Incoming notification format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;irn&quot;: &quot;DI20261211-A7F4C2D9-20261201&quot;,
+  &quot;message&quot;: &quot;TRANSMITTING&quot;
+}</code></pre></div><p>Messages may be TRANSMITTING, TRANSMITTED, ACKNOWLEDGED or FAILED. The receiver must respond HTTP 200, deduplicate events and log/retry processing; acknowledge and pull via the gated client. DigitalInvoice stores incoming events through its protected APP receiver; a separately enabled sandbox worker performs acknowledgement and pull. Complete transmission requires acknowledgement by all parties.</p>
+<h2 id="6-digitalinvoice-erp-integration">6. DigitalInvoice ERP integration</h2><p>The ERP SI endpoints accept NRS-named documents from authenticated accounting systems. They store an immutable, organisation-scoped source-document snapshot in a dedicated SI registry, not a native accounting invoice or ledger posting. Existing native approval and posting rules remain unchanged. OAuth scopes are granted by the workspace administrator. Examples below are <strong>DigitalInvoice response formats</strong>, not responses received from NRS.</p>
+<div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Method</th><th>Route</th><th>Scope / behavior</th></tr></thead><tbody><tr><td>POST</td><td>/integrations/v1/invoices</td><td>invoices.write; invoice preparation; 201</td></tr><tr><td>POST</td><td>/integrations/v1/invoices/{id}/submit</td><td>invoices.write; credit notes also require credit_notes.write; 202</td></tr><tr><td>GET</td><td>/integrations/v1/invoices/{id}/nrs</td><td>nrs:read; local lifecycle timeline</td></tr><tr><td>GET</td><td>/integrations/v1/invoices/{id}/download?format=json or pdf</td><td>invoices:read; credit notes also require credit_notes:read</td></tr><tr><td>PATCH</td><td>/integrations/v1/invoices/{id}/payment</td><td>payments.write; local payment status</td></tr><tr><td>POST</td><td>/integrations/v1/credit-notes</td><td>credit_notes.write; linked source invoice; 201</td></tr><tr><td>GET</td><td>/integrations/v1/resources/{name}</td><td>resources.read; dated reference list</td></tr><tr><td>POST</td><td>/nrs/webhook/{token}</td><td>public HTTPS endpoint; secret path token and approved IPs</td></tr></tbody></table></div><p>Every ERP request uses <code>Authorization: Bearer &lt;token&gt;</code>; JSON writes also use <code>Content-Type: application/json</code>. Create and payment writes require <code>Idempotency-Key</code> (client-generated 1–128 safe characters; use a UUID). Same client, scope of operation, key and equivalent body return the original result; a changed body with the same key returns 409. A unique invoice number/IRN collision returns 409. Tenant identity comes exclusively from OAuth. Documents are referenced by opaque <code>si_</code> IDs; they are not native invoice IDs. Request bodies are limited to 1 MB; responses use no-store and rate limiting.</p>
+<h3 id="create-an-erp-invoice-post-integrationsv1invoices">Create an ERP invoice — POST /integrations/v1/invoices</h3><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Field</th><th>Type</th><th>Required</th><th>Description</th></tr></thead><tbody><tr><td>invoice_number</td><td>string</td><td>Yes</td><td>Alphanumeric, 1–60 characters</td></tr><tr><td>issue_date</td><td>YYYY-MM-DD</td><td>Yes</td><td>Used to generate IRN</td></tr><tr><td>business_id, irn</td><td>server assigned</td><td>Omit</td><td>Derived from the authenticated organisation&#39;s NRS profile</td></tr><tr><td>invoice_type_code, invoice_kind, document_currency_code, tax_currency_code</td><td>string</td><td>Yes</td><td>Official reference values</td></tr><tr><td>accounting_supplier_party</td><td>object</td><td>Yes</td><td>Supplier tax identifier must match the organisation</td></tr><tr><td>accounting_customer_party</td><td>object</td><td>Conditional</td><td>Buyer details for B2B/B2G/G2B</td></tr><tr><td>tax_total, invoice_line</td><td>array</td><td>Yes</td><td>Populated and reconciled</td></tr><tr><td>legal_monetary_total</td><td>object</td><td>Yes</td><td>Reconciled monetary values</td></tr><tr><td>billing_reference</td><td>array</td><td>Conditional</td><td>Credit/debit note references in same organisation</td></tr><tr><td>other NRS fields</td><td>per schema</td><td>Conditional/optional</td><td>See full invoice mapping and schema</td></tr></tbody></table></div><p>Request example (include an Idempotency-Key):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;invoice_number&quot;: &quot;DI20261201&quot;,
+  &quot;issue_date&quot;: &quot;2026-12-01&quot;,
+  &quot;due_date&quot;: &quot;2026-12-31&quot;,
+  &quot;issue_time&quot;: &quot;09:30:00&quot;,
+  &quot;tax_point_date&quot;: &quot;2026-12-01&quot;,
+  &quot;actual_delivery_date&quot;: &quot;2026-12-01&quot;,
+  &quot;payment_terms_note&quot;: &quot;Payment due by the stated due date.&quot;,
+  &quot;invoice_type_code&quot;: &quot;381&quot;,
+  &quot;invoice_kind&quot;: &quot;B2B&quot;,
+  &quot;payment_status&quot;: &quot;PENDING&quot;,
+  &quot;note&quot;: &quot;Supply under agreed terms; values in Nigerian naira.&quot;,
+  &quot;document_currency_code&quot;: &quot;NGN&quot;,
+  &quot;tax_currency_code&quot;: &quot;NGN&quot;,
+  &quot;buyer_reference&quot;: &quot;PROC-2026-0481&quot;,
+  &quot;order_reference&quot;: &quot;PO-2026-0481&quot;,
+  &quot;accounting_supplier_party&quot;: {
+    &quot;party_name&quot;: &quot;Aldercrest Agro-Industrial Trading Limited&quot;,
+    &quot;tin&quot;: &quot;76348219-0001&quot;,
+    &quot;email&quot;: &quot;accounts@aldercrest.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348025550148&quot;,
+    &quot;business_description&quot;: &quot;Livestock, food and specialist industrial supplies; contract cultivation&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;24 Cedar Trade Avenue&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450102&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ANO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;accounting_customer_party&quot;: {
+    &quot;party_name&quot;: &quot;Meridian Grove Procurement Limited&quot;,
+    &quot;tin&quot;: &quot;83419572-0001&quot;,
+    &quot;email&quot;: &quot;procurement@meridiangrove.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348035550193&quot;,
+    &quot;business_description&quot;: &quot;Agricultural and equestrian supplies procurement and distribution&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;18 Willow Commerce Road&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450211&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ASO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;payment_means&quot;: [
+    {
+      &quot;payment_means_code&quot;: &quot;30&quot;,
+      &quot;payment_due_date&quot;: &quot;2026-12-31&quot;
+    }
+  ],
+  &quot;allowance_charge&quot;: [
+    {
+      &quot;charge_indicator&quot;: false,
+      &quot;amount&quot;: 100000
+    }
+  ],
+  &quot;tax_total&quot;: [
+    {
+      &quot;tax_amount&quot;: 112500,
+      &quot;tax_subtotal&quot;: [
+        {
+          &quot;taxable_amount&quot;: 1500000,
+          &quot;tax_amount&quot;: 112500,
+          &quot;tax_category&quot;: {
+            &quot;id&quot;: &quot;STANDARD_VAT&quot;,
+            &quot;percent&quot;: 7.5
+          }
+        }
+      ]
+    }
+  ],
+  &quot;legal_monetary_total&quot;: {
+    &quot;line_extension_amount&quot;: 1600000,
+    &quot;tax_exclusive_amount&quot;: 1500000,
+    &quot;tax_inclusive_amount&quot;: 1612500,
+    &quot;payable_amount&quot;: 1612500
+  },
+  &quot;invoice_line&quot;: [
+    {
+      &quot;invoiced_quantity&quot;: 2,
+      &quot;line_extension_amount&quot;: 1200000,
+      &quot;discount_amount&quot;: 0,
+      &quot;discount_rate&quot;: 0,
+      &quot;fee_rate&quot;: 0,
+      &quot;fee_amount&quot;: 0,
+      &quot;item&quot;: {
+        &quot;name&quot;: &quot;Recreational riding horse&quot;,
+        &quot;description&quot;: &quot;Adult trained riding horse, not for food or breeding&quot;,
+        &quot;sellers_item_identification&quot;: &quot;HORSE&quot;
+      },
+      &quot;price&quot;: {
+        &quot;price_amount&quot;: 600000,
+        &quot;base_quantity&quot;: 1,
+        &quot;price_unit&quot;: &quot;EA&quot;
+      },
+      &quot;hsn_code&quot;: &quot;0101.29&quot;,
+      &quot;product_category&quot;: &quot;Horses; live, other than pure-bred breeding animals&quot;
+    },
+    {
+      &quot;invoiced_quantity&quot;: 1,
+      &quot;line_extension_amount&quot;: 400000,
+      &quot;discount_amount&quot;: 0,
+      &quot;discount_rate&quot;: 0,
+      &quot;fee_rate&quot;: 0,
+      &quot;fee_amount&quot;: 0,
+      &quot;item&quot;: {
+        &quot;name&quot;: &quot;Pack donkey&quot;,
+        &quot;description&quot;: &quot;Adult working donkey for non-food transport&quot;,
+        &quot;sellers_item_identification&quot;: &quot;DONKEY&quot;
+      },
+      &quot;price&quot;: {
+        &quot;price_amount&quot;: 400000,
+        &quot;base_quantity&quot;: 1,
+        &quot;price_unit&quot;: &quot;EA&quot;
+      },
+      &quot;hsn_code&quot;: &quot;0101.30&quot;,
+      &quot;product_category&quot;: &quot;Asses; live&quot;
+    }
+  ]
+}</code></pre></div><p>HTTP 201 response:</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: &quot;si_0123456789abcdef0123456789abcdef&quot;,
+    &quot;invoice_number&quot;: &quot;DI20261201&quot;,
+    &quot;irn&quot;: &quot;DI20261201-A7F4C2D9-20261201&quot;,
+    &quot;status&quot;: &quot;prepared&quot;,
+    &quot;nrs_status&quot;: &quot;prepared&quot;,
+    &quot;validation&quot;: {
+      &quot;schema_valid&quot;: true,
+      &quot;code_lists_valid&quot;: true,
+      &quot;authenticated_resource_check&quot;: false,
+      &quot;nrs_validated&quot;: false
+    },
+    &quot;links&quot;: {
+      &quot;status&quot;: &quot;/integrations/v1/invoices/si_0123456789abcdef0123456789abcdef/nrs&quot;,
+      &quot;submit&quot;: &quot;/integrations/v1/invoices/si_0123456789abcdef0123456789abcdef/submit&quot;,
+      &quot;download&quot;: &quot;/integrations/v1/invoices/si_0123456789abcdef0123456789abcdef/download&quot;
+    }
+  }
+}</code></pre></div><p><code>authenticated_resource_check: false</code> means the local check used documentation excerpts; authenticated resource data must be available before sandbox transmission. NRS validation is not inferred from local success.</p>
+<h3 id="create-a-credit-note-post-integrationsv1credit-notes">Create a credit note — POST /integrations/v1/credit-notes</h3><p>Same field table and idempotency rules as create, with <code>invoice_type_code: &quot;380&quot;</code> and nonempty <code>billing_reference</code>. Every original IRN and issue date must match an existing invoice in this organisation&#39;s SI registry. Create the original first. A missing or foreign reference is 422. In the example below, the original invoice-level allowance is allocated proportionally (6.25% of the returned gross amount): NGN 37,500.00 of the original discount, NGN 562,500.00 taxable, NGN 42,187.50 VAT and NGN 604,687.50 payable.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;invoice_number&quot;: &quot;CN20261201&quot;,
+  &quot;issue_date&quot;: &quot;2026-12-02&quot;,
+  &quot;issue_time&quot;: &quot;09:30:00&quot;,
+  &quot;tax_point_date&quot;: &quot;2026-12-02&quot;,
+  &quot;actual_delivery_date&quot;: &quot;2026-12-02&quot;,
+  &quot;invoice_type_code&quot;: &quot;380&quot;,
+  &quot;invoice_kind&quot;: &quot;B2B&quot;,
+  &quot;note&quot;: &quot;Credit for one returned riding horse, including its share of the original discount.&quot;,
+  &quot;document_currency_code&quot;: &quot;NGN&quot;,
+  &quot;tax_currency_code&quot;: &quot;NGN&quot;,
+  &quot;accounting_supplier_party&quot;: {
+    &quot;party_name&quot;: &quot;Aldercrest Agro-Industrial Trading Limited&quot;,
+    &quot;tin&quot;: &quot;76348219-0001&quot;,
+    &quot;email&quot;: &quot;accounts@aldercrest.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348025550148&quot;,
+    &quot;business_description&quot;: &quot;Livestock, food and specialist industrial supplies; contract cultivation&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;24 Cedar Trade Avenue&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450102&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ANO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;accounting_customer_party&quot;: {
+    &quot;party_name&quot;: &quot;Meridian Grove Procurement Limited&quot;,
+    &quot;tin&quot;: &quot;83419572-0001&quot;,
+    &quot;email&quot;: &quot;procurement@meridiangrove.example.com&quot;,
+    &quot;telephone&quot;: &quot;+2348035550193&quot;,
+    &quot;business_description&quot;: &quot;Agricultural and equestrian supplies procurement and distribution&quot;,
+    &quot;postal_address&quot;: {
+      &quot;street_name&quot;: &quot;18 Willow Commerce Road&quot;,
+      &quot;city_name&quot;: &quot;Aba&quot;,
+      &quot;postal_zone&quot;: &quot;450211&quot;,
+      &quot;lga&quot;: &quot;NG-AB-ASO&quot;,
+      &quot;state&quot;: &quot;NG-AB&quot;,
+      &quot;country&quot;: &quot;NG&quot;
+    }
+  },
+  &quot;allowance_charge&quot;: [
+    {
+      &quot;charge_indicator&quot;: false,
+      &quot;amount&quot;: 37500
+    }
+  ],
+  &quot;tax_total&quot;: [
+    {
+      &quot;tax_amount&quot;: 42187.5,
+      &quot;tax_subtotal&quot;: [
+        {
+          &quot;taxable_amount&quot;: 562500,
+          &quot;tax_amount&quot;: 42187.5,
+          &quot;tax_category&quot;: {
+            &quot;id&quot;: &quot;STANDARD_VAT&quot;,
+            &quot;percent&quot;: 7.5
+          }
+        }
+      ]
+    }
+  ],
+  &quot;legal_monetary_total&quot;: {
+    &quot;line_extension_amount&quot;: 600000,
+    &quot;tax_exclusive_amount&quot;: 562500,
+    &quot;tax_inclusive_amount&quot;: 604687.5,
+    &quot;payable_amount&quot;: 604687.5
+  },
+  &quot;invoice_line&quot;: [
+    {
+      &quot;invoiced_quantity&quot;: 1,
+      &quot;line_extension_amount&quot;: 600000,
+      &quot;discount_amount&quot;: 0,
+      &quot;discount_rate&quot;: 0,
+      &quot;fee_rate&quot;: 0,
+      &quot;fee_amount&quot;: 0,
+      &quot;item&quot;: {
+        &quot;name&quot;: &quot;Recreational riding horse&quot;,
+        &quot;description&quot;: &quot;One returned riding horse from the original supply.&quot;,
+        &quot;sellers_item_identification&quot;: &quot;HORSE&quot;
+      },
+      &quot;price&quot;: {
+        &quot;price_amount&quot;: 600000,
+        &quot;base_quantity&quot;: 1,
+        &quot;price_unit&quot;: &quot;EA&quot;
+      },
+      &quot;hsn_code&quot;: &quot;0101.29&quot;,
+      &quot;product_category&quot;: &quot;Horses; live, other than pure-bred breeding animals&quot;
+    }
+  ],
+  &quot;billing_reference&quot;: [
+    {
+      &quot;irn&quot;: &quot;DI20261201-A7F4C2D9-20261201&quot;,
+      &quot;issue_date&quot;: &quot;2026-12-01&quot;
+    }
+  ]
+}</code></pre></div><p>HTTP 201 response format is the same as create, with the new credit-note ID and IRN.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: &quot;si_1123456789abcdef0123456789abcdef&quot;,
+    &quot;invoice_number&quot;: &quot;CN20261201&quot;,
+    &quot;irn&quot;: &quot;CN20261201-A7F4C2D9-20261202&quot;,
+    &quot;status&quot;: &quot;prepared&quot;,
+    &quot;nrs_status&quot;: &quot;prepared&quot;,
+    &quot;validation&quot;: {
+      &quot;schema_valid&quot;: true,
+      &quot;code_lists_valid&quot;: true,
+      &quot;authenticated_resource_check&quot;: false,
+      &quot;nrs_validated&quot;: false
+    },
+    &quot;links&quot;: {
+      &quot;status&quot;: &quot;/integrations/v1/invoices/si_1123456789abcdef0123456789abcdef/nrs&quot;,
+      &quot;submit&quot;: &quot;/integrations/v1/invoices/si_1123456789abcdef0123456789abcdef/submit&quot;,
+      &quot;download&quot;: &quot;/integrations/v1/invoices/si_1123456789abcdef0123456789abcdef/download&quot;
+    }
+  }
+}</code></pre></div><h3 id="submit-post-integrationsv1invoicesidsubmit">Submit — POST /integrations/v1/invoices/{id}/submit</h3><p>No request body required. The ID is the opaque ERP SI document ID. HTTP 202 returns the current local status; disabled access results in <code>awaiting_nrs_enablement</code>. When existing sandbox gates and authenticated catalogues permit, it becomes <code>queued_sandbox</code>. An explicitly enabled operator worker advances the durable lifecycle one operation at a time (IRN validate, validate, sign, confirm, download). It never signs in production or retries ambiguous signing automatically.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: &quot;si_0123456789abcdef0123456789abcdef&quot;,
+    &quot;invoice_number&quot;: &quot;DI20261201&quot;,
+    &quot;irn&quot;: &quot;DI20261201-A7F4C2D9-20261201&quot;,
+    &quot;status&quot;: &quot;prepared&quot;,
+    &quot;nrs_status&quot;: &quot;awaiting_nrs_enablement&quot;,
+    &quot;payment_status&quot;: &quot;PENDING&quot;,
+    &quot;csid&quot;: null,
+    &quot;qr_code&quot;: null,
+    &quot;signed_at&quot;: null,
+    &quot;confirmed_at&quot;: null,
+    &quot;nrs_issued&quot;: false
+  }
+}</code></pre></div><h3 id="status-get-integrationsv1invoicesidnrs">Status — GET /integrations/v1/invoices/{id}/nrs</h3><p>No body. HTTP 200 returns local status, payment state, timeline, optional CSID, optional QR, timestamps and issuance flag. Null means unavailable, not fabricated evidence.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: &quot;si_0123456789abcdef0123456789abcdef&quot;,
+    &quot;invoice_number&quot;: &quot;DI20261201&quot;,
+    &quot;irn&quot;: &quot;DI20261201-A7F4C2D9-20261201&quot;,
+    &quot;status&quot;: &quot;prepared&quot;,
+    &quot;nrs_status&quot;: &quot;awaiting_nrs_enablement&quot;,
+    &quot;payment_status&quot;: &quot;PENDING&quot;,
+    &quot;csid&quot;: null,
+    &quot;qr_code&quot;: null,
+    &quot;signed_at&quot;: null,
+    &quot;confirmed_at&quot;: null,
+    &quot;nrs_issued&quot;: false,
+    &quot;timeline&quot;: [
+      {
+        &quot;event_type&quot;: &quot;created&quot;,
+        &quot;outcome&quot;: &quot;prepared&quot;,
+        &quot;created_at&quot;: &quot;2026-12-01 09:30:00&quot;
+      },
+      {
+        &quot;event_type&quot;: &quot;submit&quot;,
+        &quot;outcome&quot;: &quot;awaiting_nrs_enablement&quot;,
+        &quot;created_at&quot;: &quot;2026-12-01 09:31:00&quot;
+      }
+    ]
+  }
+}</code></pre></div><h3 id="download-get-integrationsv1invoicesiddownload">Download — GET /integrations/v1/invoices/{id}/download</h3><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Parameter</th><th>Required</th><th>Description</th></tr></thead><tbody><tr><td>id</td><td>Yes</td><td>Tenant-scoped SI document ID</td></tr><tr><td>format</td><td>No</td><td>json (default) or pdf</td></tr></tbody></table></div><p>JSON HTTP 200 wraps the full stored NRS-format invoice; if a genuine sandbox download has been received and decrypted, returns that snapshot. The status and environment remain explicit. For PDF, HTTP 200 returns <code>Content-Type: application/pdf</code> and attachment filename derived from the invoice number; the prepared PDF is not NRS-issued. A confirmed sandbox QR requires a configured local qrencode executable. No JSON body is sent for a GET.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;invoice&quot;: {
+      &quot;business_id&quot;: &quot;6389237e-4f6e-4371-aece-aea5d2536df3&quot;,
+      &quot;irn&quot;: &quot;DI20261201-A7F4C2D9-20261201&quot;,
+      &quot;issue_date&quot;: &quot;2026-12-01&quot;,
+      &quot;due_date&quot;: &quot;2026-12-31&quot;,
+      &quot;issue_time&quot;: &quot;09:30:00&quot;,
+      &quot;tax_point_date&quot;: &quot;2026-12-01&quot;,
+      &quot;actual_delivery_date&quot;: &quot;2026-12-01&quot;,
+      &quot;payment_terms_note&quot;: &quot;Payment due by the stated due date.&quot;,
+      &quot;invoice_type_code&quot;: &quot;381&quot;,
+      &quot;invoice_kind&quot;: &quot;B2B&quot;,
+      &quot;payment_status&quot;: &quot;PENDING&quot;,
+      &quot;note&quot;: &quot;Supply under agreed terms; values in Nigerian naira.&quot;,
+      &quot;document_currency_code&quot;: &quot;NGN&quot;,
+      &quot;tax_currency_code&quot;: &quot;NGN&quot;,
+      &quot;buyer_reference&quot;: &quot;PROC-2026-0481&quot;,
+      &quot;order_reference&quot;: &quot;PO-2026-0481&quot;,
+      &quot;accounting_supplier_party&quot;: {
+        &quot;party_name&quot;: &quot;Aldercrest Agro-Industrial Trading Limited&quot;,
+        &quot;tin&quot;: &quot;76348219-0001&quot;,
+        &quot;email&quot;: &quot;accounts@aldercrest.example.com&quot;,
+        &quot;telephone&quot;: &quot;+2348025550148&quot;,
+        &quot;business_description&quot;: &quot;Livestock, food and specialist industrial supplies; contract cultivation&quot;,
+        &quot;postal_address&quot;: {
+          &quot;street_name&quot;: &quot;24 Cedar Trade Avenue&quot;,
+          &quot;city_name&quot;: &quot;Aba&quot;,
+          &quot;postal_zone&quot;: &quot;450102&quot;,
+          &quot;lga&quot;: &quot;NG-AB-ANO&quot;,
+          &quot;state&quot;: &quot;NG-AB&quot;,
+          &quot;country&quot;: &quot;NG&quot;
+        }
+      },
+      &quot;accounting_customer_party&quot;: {
+        &quot;party_name&quot;: &quot;Meridian Grove Procurement Limited&quot;,
+        &quot;tin&quot;: &quot;83419572-0001&quot;,
+        &quot;email&quot;: &quot;procurement@meridiangrove.example.com&quot;,
+        &quot;telephone&quot;: &quot;+2348035550193&quot;,
+        &quot;business_description&quot;: &quot;Agricultural and equestrian supplies procurement and distribution&quot;,
+        &quot;postal_address&quot;: {
+          &quot;street_name&quot;: &quot;18 Willow Commerce Road&quot;,
+          &quot;city_name&quot;: &quot;Aba&quot;,
+          &quot;postal_zone&quot;: &quot;450211&quot;,
+          &quot;lga&quot;: &quot;NG-AB-ASO&quot;,
+          &quot;state&quot;: &quot;NG-AB&quot;,
+          &quot;country&quot;: &quot;NG&quot;
+        }
+      },
+      &quot;payment_means&quot;: [
+        {
+          &quot;payment_means_code&quot;: &quot;30&quot;,
+          &quot;payment_due_date&quot;: &quot;2026-12-31&quot;
+        }
+      ],
+      &quot;allowance_charge&quot;: [
+        {
+          &quot;charge_indicator&quot;: false,
+          &quot;amount&quot;: 100000
+        }
+      ],
+      &quot;tax_total&quot;: [
+        {
+          &quot;tax_amount&quot;: 112500,
+          &quot;tax_subtotal&quot;: [
+            {
+              &quot;taxable_amount&quot;: 1500000,
+              &quot;tax_amount&quot;: 112500,
+              &quot;tax_category&quot;: {
+                &quot;id&quot;: &quot;STANDARD_VAT&quot;,
+                &quot;percent&quot;: 7.5
+              }
+            }
+          ]
+        }
+      ],
+      &quot;legal_monetary_total&quot;: {
+        &quot;line_extension_amount&quot;: 1600000,
+        &quot;tax_exclusive_amount&quot;: 1500000,
+        &quot;tax_inclusive_amount&quot;: 1612500,
+        &quot;payable_amount&quot;: 1612500
+      },
+      &quot;invoice_line&quot;: [
+        {
+          &quot;invoiced_quantity&quot;: 2,
+          &quot;line_extension_amount&quot;: 1200000,
+          &quot;discount_amount&quot;: 0,
+          &quot;discount_rate&quot;: 0,
+          &quot;fee_rate&quot;: 0,
+          &quot;fee_amount&quot;: 0,
+          &quot;item&quot;: {
+            &quot;name&quot;: &quot;Recreational riding horse&quot;,
+            &quot;description&quot;: &quot;Adult trained riding horse, not for food or breeding&quot;,
+            &quot;sellers_item_identification&quot;: &quot;HORSE&quot;
+          },
+          &quot;price&quot;: {
+            &quot;price_amount&quot;: 600000,
+            &quot;base_quantity&quot;: 1,
+            &quot;price_unit&quot;: &quot;EA&quot;
+          },
+          &quot;hsn_code&quot;: &quot;0101.29&quot;,
+          &quot;product_category&quot;: &quot;Horses; live, other than pure-bred breeding animals&quot;
+        },
+        {
+          &quot;invoiced_quantity&quot;: 1,
+          &quot;line_extension_amount&quot;: 400000,
+          &quot;discount_amount&quot;: 0,
+          &quot;discount_rate&quot;: 0,
+          &quot;fee_rate&quot;: 0,
+          &quot;fee_amount&quot;: 0,
+          &quot;item&quot;: {
+            &quot;name&quot;: &quot;Pack donkey&quot;,
+            &quot;description&quot;: &quot;Adult working donkey for non-food transport&quot;,
+            &quot;sellers_item_identification&quot;: &quot;DONKEY&quot;
+          },
+          &quot;price&quot;: {
+            &quot;price_amount&quot;: 400000,
+            &quot;base_quantity&quot;: 1,
+            &quot;price_unit&quot;: &quot;EA&quot;
+          },
+          &quot;hsn_code&quot;: &quot;0101.30&quot;,
+          &quot;product_category&quot;: &quot;Asses; live&quot;
+        }
+      ]
+    },
+    &quot;nrs_status&quot;: &quot;awaiting_nrs_enablement&quot;,
+    &quot;environment&quot;: null,
+    &quot;nrs_issued&quot;: false
+  }
+}</code></pre></div><h3 id="payment-patch-integrationsv1invoicesidpayment">Payment — PATCH /integrations/v1/invoices/{id}/payment</h3><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Field</th><th>Type</th><th>Required</th><th>Description</th></tr></thead><tbody><tr><td>payment_status</td><td>string</td><td>Yes</td><td>PENDING, PARTIAL, PAID, REJECTED</td></tr><tr><td>amount</td><td>number</td><td>For PARTIAL</td><td>Positive amount strictly below remaining balance</td></tr><tr><td>reference</td><td>string</td><td>No</td><td>Up to 120 characters</td></tr><tr><td>Idempotency-Key</td><td>header</td><td>Yes</td><td>Protects against duplicate payment records</td></tr></tbody></table></div><p>Local payment events update the SI registry only. A separate gated sandbox worker can transmit the recorded NRS payment update following confirmation. PAID omits amount. A payment reversal must be reconciled by the originating ERP.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;payment_status&quot;: &quot;PARTIAL&quot;,
+  &quot;amount&quot;: 10000,
+  &quot;reference&quot;: &quot;BNK-20261201-001&quot;
+}</code></pre></div><div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: &quot;si_0123456789abcdef0123456789abcdef&quot;,
+    &quot;invoice_number&quot;: &quot;DI20261201&quot;,
+    &quot;irn&quot;: &quot;DI20261201-A7F4C2D9-20261201&quot;,
+    &quot;status&quot;: &quot;prepared&quot;,
+    &quot;nrs_status&quot;: &quot;awaiting_nrs_enablement&quot;,
+    &quot;payment_status&quot;: &quot;PARTIAL&quot;,
+    &quot;csid&quot;: null,
+    &quot;qr_code&quot;: null,
+    &quot;signed_at&quot;: null,
+    &quot;confirmed_at&quot;: null,
+    &quot;nrs_issued&quot;: false,
+    &quot;paid_amount&quot;: &quot;10000.00&quot;,
+    &quot;nrs_update_payload&quot;: {
+      &quot;payment_status&quot;: &quot;PARTIAL&quot;,
+      &quot;amount&quot;: 10000,
+      &quot;reference&quot;: &quot;BNK-20261201-001&quot;
+    }
+  }
+}</code></pre></div><div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;payment_status&quot;: &quot;PAID&quot;,
+  &quot;reference&quot;: &quot;BNK-20261202-002&quot;
+}</code></pre></div><h3 id="resources-get-integrationsv1resourcesname">Resources — GET /integrations/v1/resources/{name}</h3><p>Accepted names: invoice-types, tax-categories, payment-means, currencies, invoice-quantity-codes, states, lgas, hs-codes, services-codes, vat-exemptions, countries. No request body. The response identifies the source and retrieval time; documentation excerpts have <code>retrieved_at: null</code> and are not a complete authenticated NRS catalogue.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;name&quot;: &quot;invoice-types&quot;,
+    &quot;source&quot;: &quot;nrs_documentation_excerpt&quot;,
+    &quot;retrieved_at&quot;: null,
+    &quot;entries&quot;: [
+      {
+        &quot;code&quot;: &quot;381&quot;,
+        &quot;value&quot;: &quot;Commercial Invoice&quot;
+      },
+      {
+        &quot;code&quot;: &quot;380&quot;,
+        &quot;value&quot;: &quot;Credit Note&quot;
+      }
+    ]
+  }
+}</code></pre></div><h3 id="incoming-app-notifications-post-nrswebhooktoken">Incoming APP notifications — POST /nrs/webhook/{token}</h3><p>An authorised platform administrator obtains the read-only HTTPS webhook URL from Platform → FIRS/MBS. Configure the secret path token and verified NRS IP/CIDR allow-list server-side, then register the exact URL in the NRS APP portal Developer section. Do not publish the token or log it. No ERP bearer token is used. Wrong token, disabled receiver or unapproved source returns 404. The receiver persists an event and replies 200 without making a synchronous NRS call. Duplicate IRN/message pairs are ignored; a gated sandbox worker handles acknowledgement of TRANSMITTING and pull; other statuses are recorded. Review ambiguous requests before retrying.</p>
+<div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Field</th><th>Type</th><th>Required</th><th>Description</th></tr></thead><tbody><tr><td>irn</td><td>string</td><td>Yes</td><td>Valid IRN and issue-date suffix</td></tr><tr><td>message</td><td>string</td><td>Yes</td><td>TRANSMITTING, TRANSMITTED, ACKNOWLEDGED, FAILED</td></tr></tbody></table></div><div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;irn&quot;: &quot;DI20261201-A7F4C2D9-20261201&quot;,
+  &quot;message&quot;: &quot;TRANSMITTING&quot;
+}</code></pre></div><div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;received&quot;: true,
+    &quot;duplicate&quot;: false
+  }
+}</code></pre></div><div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;received&quot;: true,
+    &quot;duplicate&quot;: true
+  }
+}</code></pre></div><h3 id="erp-si-errors">ERP SI errors</h3><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>HTTP</th><th>Error</th><th>Meaning</th></tr></thead><tbody><tr><td>401</td><td>request_failed</td><td>Invalid or expired token</td></tr><tr><td>403</td><td>insufficient_scope</td><td>Required scope not granted</td></tr><tr><td>404</td><td>not_found</td><td>Unknown or cross-organisation document</td></tr><tr><td>409</td><td>conflict</td><td>Idempotency mismatch or duplicate invoice number</td></tr><tr><td>422</td><td>validation_failed</td><td>Missing or invalid invoice/payment field</td></tr><tr><td>503</td><td>unavailable</td><td>ERP capability disabled or reference data unavailable</td></tr></tbody></table></div><div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;failed&quot;,
+  &quot;message&quot;: &quot;Invoice validation failed.&quot;,
+  &quot;error&quot;: &quot;validation_failed&quot;,
+  &quot;errors&quot;: [
+    {
+      &quot;field&quot;: &quot;invoice_number&quot;,
+      &quot;message&quot;: &quot;Use an alphanumeric invoice number (1\u201360 characters).&quot;,
+      &quot;code&quot;: &quot;invalid&quot;
+    }
+  ]
+}</code></pre></div><div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;failed&quot;,
+  &quot;message&quot;: &quot;ERP token does not include the required scope: invoices.write&quot;,
+  &quot;error&quot;: &quot;insufficient_scope&quot;
+}</code></pre></div><div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;failed&quot;,
+  &quot;message&quot;: &quot;Idempotency key was already used with a different request.&quot;,
+  &quot;error&quot;: &quot;conflict&quot;
+}</code></pre></div><h3 id="erp-access-oauth-20-client-credentials">ERP access — OAuth 2.0 client credentials</h3><p>A workspace owner or administrator creates a named ERP client, with only the scopes it needs. The client identifier (<code>di_...</code>) and secret (<code>di_secret_...</code>) are returned on creation; the secret is shown <strong>once</strong>. Send these using <strong>HTTP Basic</strong> to <span class="docs-method" data-method="POST">POST</span> <code>/oauth/token</code> with <code>Content-Type: application/x-www-form-urlencoded</code>, <code>grant_type=client_credentials</code> and, optionally, a space-separated <code>scope</code> subset. The response is an OAuth bearer token; include it in <code>Authorization: Bearer ...</code> on versioned ERP requests.</p>
 <p>Access tokens are opaque, hashed in storage, and valid for <strong>300–900 seconds</strong> (default <strong>900 seconds</strong>); there is <strong>no refresh token</strong> in this flow. Client revocation, secret rotation and scope changes invalidate outstanding tokens. Requests are authorised against the database-assigned organisation, active/onboarded workspace, eligible subscription and requested scope. No client-provided organisation ID is trusted.</p>
 <div class="docs-code"><div class="docs-code-head"><span>bash</span><button type="button" class="docs-code-copy" aria-label="Copy bash code">Copy code</button></div><pre><code class="language-bash"># Configure the actual deployed API root before running; no credentials in source control.
 API_BASE_URL=&quot;${DIGITALINVOICE_API_BASE_URL:?Set your confirmed HTTPS API root}&quot;
@@ -35,14 +1219,18 @@ curl --request POST &quot;${API_BASE_URL%/}/oauth/token&quot; \
   --user &quot;$ERP_CLIENT_ID:$ERP_CLIENT_SECRET&quot; \
   --header &#39;Content-Type: application/x-www-form-urlencoded&#39; \
   --data-urlencode &#39;grant_type=client_credentials&#39; \
-  --data-urlencode &#39;scope=customers:read invoices:read&#39;</code></pre></div><p><strong>Illustrative token response</strong> (the token is deliberately a placeholder; the response has no <code>status</code> wrapper):</p>
+  --data-urlencode &#39;scope=customers:read invoices:read&#39;</code></pre></div><p><strong>Example token response</strong> (the token is deliberately a placeholder; the response has no <code>status</code> wrapper):</p>
 <div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
   &quot;access_token&quot;: &quot;&lt;REDACTED_EXAMPLE_ACCESS_TOKEN&gt;&quot;,
   &quot;token_type&quot;: &quot;Bearer&quot;,
   &quot;expires_in&quot;: 900,
   &quot;scope&quot;: &quot;customers:read invoices:read&quot;
-}</code></pre></div><h3 id="erp-scopes">ERP scopes</h3><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Scope</th><th>Permitted read resources</th></tr></thead><tbody><tr><td><code>customers:read</code></td><td>Customers list</td></tr><tr><td><code>items:read</code></td><td>Products and services list</td></tr><tr><td><code>invoices:read</code></td><td>Invoices list and invoice detail</td></tr><tr><td><code>credit_notes:read</code></td><td>Credit notes list and detail</td></tr><tr><td><code>payments:read</code></td><td>Payments list and detail</td></tr><tr><td><code>nrs:read</code></td><td>Local invoice/NRS queue readiness view, not external NRS operations</td></tr></tbody></table></div><aside class="docs-callout" data-tone="warning" aria-label="No ERP write access"><strong class="docs-callout-title">No ERP write access</strong><div><p>ERP OAuth tokens <strong>cannot create, update, approve, reject or void invoices</strong>, post payments, manage clients, or call NRS submission/signing endpoints. The backend does not expose public client self-registration, ERP API keys or a browser OAuth authorization-code flow.</p>
-</div></aside><h3 id="web-application-sessions-csrf-and-mfa">Web application sessions, CSRF and MFA</h3><p>Browser users authenticate with password or Google Sign-In, with authenticator-based TOTP MFA where required/enabled. A successful full sign-in issues an HS256 JWT access cookie (configured default <strong>15 minutes</strong>), a rotating refresh-session cookie (configured default <strong>12 hours</strong>, subject to inactivity and absolute session limits), and a readable CSRF cookie. Session cookies are HttpOnly; the CSRF token is readable so the frontend can send it with state-changing requests. <code>Secure</code> and <code>SameSite</code> cookie attributes are set by server configuration. The browser workflow uses:</p>
+}</code></pre></div><h3 id="current-erp-scopes">Current ERP scopes</h3><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Scope</th><th>Permitted resources</th></tr></thead><tbody><tr><td><code>customers:read</code></td><td>Customers list</td></tr><tr><td><code>items:read</code></td><td>Products and services list</td></tr><tr><td><code>invoices:read</code></td><td>Invoices list and invoice detail</td></tr><tr><td><code>credit_notes:read</code></td><td>Credit notes list and detail</td></tr><tr><td><code>payments:read</code></td><td>Payments list and detail</td></tr><tr><td><code>nrs:read</code></td><td>Local invoice/NRS queue readiness view, not external NRS operations</td></tr></tbody></table></div><p>| <code>invoices.write</code> | Prepare and submit SI invoices |
+| <code>credit_notes.write</code> | Prepare SI credit notes |
+| <code>payments.write</code> | Record SI payment status |
+| <code>resources.read</code> | Read NRS reference lists |</p>
+<p>ERP OAuth cannot approve, reject or void native accounting invoices, post native ledger payments, manage clients or bypass NRS transport gates. No public client self-registration or browser authorization-code flow is provided.</p>
+<h3 id="web-application-sessions-csrf-and-mfa">Web application sessions, CSRF and MFA</h3><p>Browser users authenticate with password or Google Sign-In, with authenticator-based TOTP MFA where required/enabled. A successful full sign-in issues an HS256 JWT access cookie (configured default <strong>15 minutes</strong>), a rotating refresh-session cookie (configured default <strong>12 hours</strong>, subject to inactivity and absolute session limits), and a readable CSRF cookie. Session cookies are HttpOnly; the CSRF token is readable so the frontend can send it with state-changing requests. <code>Secure</code> and <code>SameSite</code> cookie attributes are set by server configuration. The browser workflow uses:</p>
 <ol>
 <li><span class="docs-method" data-method="GET">GET</span> <code>/auth/csrf</code> to obtain the CSRF token.</li>
 <li><span class="docs-method" data-method="POST">POST</span> <code>/auth/login</code> or <code>/auth/google</code>; if MFA is required, complete <span class="docs-method" data-method="POST">POST</span> <code>/auth/mfa/verify</code> before receiving an authenticated session.</li>
@@ -56,7 +1244,7 @@ curl --request POST &quot;${API_BASE_URL%/}/oauth/token&quot; \
 <li><strong>Pagination:</strong> <code>page</code> defaults to <code>1</code>; <code>limit</code> defaults to <code>20</code>, minimum <code>1</code>, maximum <code>100</code>; <code>pagination</code> includes <code>page</code>, <code>limit</code>, <code>total</code>, <code>total_pages</code>. Optional filters differ by resource.</li>
 <li><strong>Dates and amounts:</strong> invoice/payment dates use <code>YYYY-MM-DD</code> and timestamps are returned as stored by the service; monetary amounts are decimal values (often serialized as strings) and accompanied by <code>currency</code> such as <code>NGN</code>. Do not assume timestamps are UTC unless specified.</li>
 <li><strong>Consistency:</strong> lists are ordered by the resource service. Fetch current resource state when processing a webhook; do not infer it from an event alone.</li>
-<li><strong>Idempotency:</strong> ERP v1 has <strong>no write endpoints</strong> and does <strong>not</strong> advertise an <code>Idempotency-Key</code> HTTP contract. For webhook consumers, deduplicate by delivery ID or event ID. Do not retry non-idempotent browser writes automatically without checking the resource state.</li>
+<li><strong>Idempotency:</strong> ERP SI create and payment require <code>Idempotency-Key</code>; identical requests replay the original response, conflicts return 409. For webhook consumers, deduplicate by delivery ID or event ID. Do not retry non-idempotent browser writes automatically without checking the resource state.</li>
 </ul>
 <h2 id="errors-and-limits">Errors and limits</h2><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>HTTP status</th><th>Meaning</th><th>Relevant context</th></tr></thead><tbody><tr><td><code>400</code></td><td>Bad request / invalid grant or input</td><td>OAuth form/grant validation; JSON parse errors</td></tr><tr><td><code>401</code></td><td>Invalid client credentials or missing/expired bearer token</td><td>OAuth token or ERP read</td></tr><tr><td><code>403</code></td><td>Insufficient scope or permission / transport restriction</td><td>Scope and browser access checks</td></tr><tr><td><code>404</code></td><td>Route or organisation-scoped resource not found</td><td>Missing record or wrong tenant</td></tr><tr><td><code>419</code></td><td>Browser CSRF validation failed</td><td>Cookie-authenticated state-changing call</td></tr><tr><td><code>422</code></td><td>Invalid ID, filters or business input</td><td>ERP resource argument validation</td></tr><tr><td><code>429</code></td><td>Rate limit reached</td><td>OAuth token issuance or browser sign-in</td></tr><tr><td><code>500</code></td><td>Unhandled/server error</td><td>Contact support with request context, not secrets</td></tr><tr><td><code>503</code></td><td>ERP integration disabled</td><td>ERP feature flag not enabled</td></tr></tbody></table></div><p><strong>Example ERP error:</strong></p>
 <div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
@@ -80,13 +1268,13 @@ curl --request POST &quot;${API_BASE_URL%/}/oauth/token&quot; \
       ERP v1 can READ but cannot change these states.
     end note</code></pre></div><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Action</th><th>Browser route</th><th>Required access / constraint</th></tr></thead><tbody><tr><td>Create or edit draft</td><td><span class="docs-method" data-method="POST">POST</span> <code>/invoices</code>; <span class="docs-method" data-method="PUT">PUT</span> <code>/invoices</code></td><td>Workspace invoice create/edit permission and workflow validation</td></tr><tr><td>Submit</td><td><span class="docs-method" data-method="POST">POST</span> <code>/invoices/submit-for-approval</code></td><td><code>invoices.edit</code>, subject to editable state</td></tr><tr><td>Approve / reject</td><td><span class="docs-method" data-method="POST">POST</span> <code>/invoices/approve</code>; <span class="docs-method" data-method="POST">POST</span> <code>/invoices/reject</code></td><td>Approver permissions and valid pending state</td></tr><tr><td>Record and allocate payment</td><td><span class="docs-method" data-method="POST">POST</span> <code>/payments</code>; <span class="docs-method" data-method="POST">POST</span> <code>/payments/allocate</code></td><td>Payment permissions; invoice payment state updated locally</td></tr><tr><td>Read state (ERP)</td><td><span class="docs-method" data-method="GET">GET</span> <code>/integrations/v1/invoice?id=123</code></td><td><code>invoices:read</code> only</td></tr></tbody></table></div><h2 id="erp-integration-endpoint-reference">ERP integration endpoint reference</h2><aside class="docs-callout" data-tone="info" aria-label="Paths and feature gates"><strong class="docs-callout-title">Paths and feature gates</strong><div><p>All ERP paths below are relative to the <strong>confirmed API root</strong>. The OAuth token request and read endpoints require <code>ERP_INTEGRATIONS_ENABLED=1</code>; outbound delivery additionally requires <code>ERP_WEBHOOKS_ENABLED=1</code> and a scheduled dispatch worker. Workspace owners/admins configure clients and webhooks through <strong>browser-session + CSRF</strong> management routes, not machine bearer tokens.</p>
 </div></aside><h3 id="post-oauthtoken">POST /oauth/token</h3><p><span class="docs-method" data-method="POST">POST</span> <code>/oauth/token</code></p>
-<p><strong>Authentication:</strong> HTTP Basic using the one-time ERP client identifier and secret. <strong>Body:</strong> <code>application/x-www-form-urlencoded</code> with <code>grant_type=client_credentials</code> (required) and optional <code>scope</code> (space-separated subset of granted read scopes). <strong>Response:</strong> <code>access_token</code>, <code>token_type</code> (<code>Bearer</code>), <code>expires_in</code> and <code>scope</code>; <code>Cache-Control: no-store</code>. The sample request and response appear under <a href="#erp-access-oauth-20-client-credentials">ERP access</a>.</p>
+<p><strong>Authentication:</strong> HTTP Basic using the one-time ERP client identifier and secret. <strong>Body:</strong> <code>application/x-www-form-urlencoded</code> with <code>grant_type=client_credentials</code> (required) and optional <code>scope</code> (space-separated subset of granted scopes). <strong>Response:</strong> <code>access_token</code>, <code>token_type</code> (<code>Bearer</code>), <code>expires_in</code> and <code>scope</code>; <code>Cache-Control: no-store</code>. The sample request and response appear under <a href="#erp-access-oauth-20-client-credentials">ERP access</a>.</p>
 <h3 id="get-integrationsv1customers">GET /integrations/v1/customers</h3><p><span class="docs-method" data-method="GET">GET</span> <code>/integrations/v1/customers</code></p>
 <p><strong>Scope:</strong> <code>customers:read</code>. Optional <code>page</code>, <code>limit</code>, <code>search</code>, <code>type</code> (<code>business</code>, <code>individual</code>, <code>government</code>, <code>international</code>), <code>status</code> (<code>active</code>, <code>inactive</code>, <code>archived</code>, <code>all</code>; default <code>active</code>). Returns a <code>customers</code> array and <code>pagination</code> object.</p>
 <div class="docs-code"><div class="docs-code-head"><span>bash</span><button type="button" class="docs-code-copy" aria-label="Copy bash code">Copy code</button></div><pre><code class="language-bash">curl --get &quot;${API_BASE_URL%/}/integrations/v1/customers&quot; \
   --header &quot;Authorization: Bearer $ERP_ACCESS_TOKEN&quot; \
   --data-urlencode &#39;page=1&#39; --data-urlencode &#39;limit=20&#39; \
-  --data-urlencode &#39;status=active&#39;</code></pre></div><p><strong>Illustrative successful response</strong> (fictional records and IDs):</p>
+  --data-urlencode &#39;status=active&#39;</code></pre></div><p><strong>Example successful response</strong> (fictional records and IDs):</p>
 <div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
   &quot;status&quot;: &quot;success&quot;,
   &quot;data&quot;: {
@@ -117,7 +1305,7 @@ curl --request POST &quot;${API_BASE_URL%/}/oauth/token&quot; \
 <p><strong>Scope:</strong> <code>invoices:read</code>. Required positive integer query parameter <code>id</code>. Returns <code>data.invoice</code> with the invoice and its details; always filtered to the ERP client&#39;s organisation. If the invoice is missing or archived, the route responds with <code>404</code>.</p>
 <div class="docs-code"><div class="docs-code-head"><span>bash</span><button type="button" class="docs-code-copy" aria-label="Copy bash code">Copy code</button></div><pre><code class="language-bash">curl --get &quot;${API_BASE_URL%/}/integrations/v1/invoice&quot; \
   --header &quot;Authorization: Bearer $ERP_ACCESS_TOKEN&quot; \
-  --data-urlencode &#39;id=123&#39;</code></pre></div><p><strong>Illustrative response excerpt</strong> (fictional invoice; additional fields are omitted below for readability):</p>
+  --data-urlencode &#39;id=123&#39;</code></pre></div><p><strong>Example response excerpt</strong> (fictional invoice; additional fields are omitted below for readability):</p>
 <div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
   &quot;status&quot;: &quot;success&quot;,
   &quot;data&quot;: {
@@ -187,7 +1375,7 @@ function verifyDigitalInvoiceWebhook({ timestamp, rawBody, signature, secret }) 
   if (!supplied) return false
   return timingSafeEqual(Buffer.from(expected, &#39;hex&#39;), Buffer.from(supplied[1], &#39;hex&#39;))
 }
-// Additionally store X-DigitalInvoice-Delivery durably and reject repeats.</code></pre></div><p><strong>Illustrative event body</strong> (fictional ID):</p>
+// Additionally store X-DigitalInvoice-Delivery durably and reject repeats.</code></pre></div><p><strong>Example event body</strong> (fictional ID):</p>
 <div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
   &quot;id&quot;: &quot;evt_314&quot;,
   &quot;type&quot;: &quot;invoice.approved&quot;,
@@ -195,55 +1383,191 @@ function verifyDigitalInvoiceWebhook({ timestamp, rawBody, signature, secret }) 
   &quot;created_at&quot;: &quot;2026-11-07T12:00:00+00:00&quot;,
   &quot;data&quot;: {&quot;object&quot;: &quot;invoice&quot;, &quot;id&quot;: 123},
   &quot;note&quot;: &quot;Fetch current resource state using a scoped ERP access token.&quot;
-}</code></pre></div><h2 id="nrs-mbs-integration-separate-licence-gated-system">NRS MBS integration — separate, licence-gated system</h2><p>DigitalInvoice contains a local UBL payload adapter, readiness validation, queue records, and a sandbox-gated NRS client. Those components <strong>do not establish</strong> that the service is licensed, connected to NRS production or that any invoice has received an official IRN, CSID or QR code. The external submission and response-verification process remains licence-gated.</p>
-<p>The following Mermaid sequence shows the <strong>intended production flow after licensing</strong>, <strong>not the current executed flow</strong>:</p>
-<p><img src="/docs/digitalinvoice-api-nrs-flow-v1.0.svg" alt="Illustrative future NRS clearance and receipt flow, clearly separated from local readiness" loading="lazy" /></p>
-<div class="docs-code"><div class="docs-code-head"><span>mermaid</span><button type="button" class="docs-code-copy" aria-label="Copy mermaid code">Copy code</button></div><pre><code class="language-mermaid">sequenceDiagram
-    autonumber
-    participant U as Business user
-    participant W as DigitalInvoice web app
-    participant A as DigitalInvoice API
-    participant N as NRS MBS (after licence)
-    U-&gt;&gt;W: Approve invoice
-    W-&gt;&gt;A: Save approval and number
-    A-&gt;&gt;A: Map and validate UBL payload locally
-    Note over A,N: External production submission not implemented / licensed
-    A--&gt;&gt;W: Local readiness / dry-run queue status
-    opt After licensing and enablement only
-      A-&gt;&gt;N: Submit via NRS-prescribed authentication
-      N--&gt;&gt;A: Official response / evidence (if accepted)
-      A-&gt;&gt;A: Verify and persist official IRN, CSID / QR where supplied
-      A--&gt;&gt;W: Updated regulatory status and document evidence
-    end</code></pre></div><h3 id="browser-readiness-operations-not-erp-oauth">Browser readiness operations (not ERP OAuth)</h3><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Method</th><th>Browser route</th><th>Required access</th><th>Meaning</th></tr></thead><tbody><tr><td><span class="docs-method" data-method="GET">GET</span></td><td><code>/firs/status</code></td><td><code>reports.view</code></td><td>Workspace readiness configuration/status</td></tr><tr><td><span class="docs-method" data-method="GET">GET</span></td><td><code>/firs/options</code></td><td>Active product/workspace access</td><td>Local options and cached code-list availability</td></tr><tr><td><span class="docs-method" data-method="GET">GET</span></td><td><code>/firs/classification-codes</code></td><td><code>catalogue.view</code></td><td>Classification code lookup/state</td></tr><tr><td><span class="docs-method" data-method="GET">GET</span></td><td><code>/firs/submission-queue</code></td><td><code>invoices.view</code></td><td>Local submission-queue tracking</td></tr><tr><td><span class="docs-method" data-method="POST">POST</span></td><td><code>/firs/invoice-readiness</code></td><td><code>invoices.view</code>; body <code>{ &quot;invoice_id&quot;: 123 }</code></td><td>Local UBL validation plus <code>official_code_preflight</code>; no external NRS call</td></tr><tr><td><span class="docs-method" data-method="POST">POST</span></td><td><code>/firs/credit-note-readiness</code></td><td><code>credit_notes.view</code></td><td>Local credit-note validation; no NRS acceptance implied</td></tr><tr><td><span class="docs-method" data-method="POST">POST</span></td><td><code>/firs/sandbox-invoice-validate</code></td><td><code>invoices.approve</code>; JSON <code>{ &quot;invoice_id&quot;: 123 }</code></td><td><strong>Authorised sandbox</strong> NRS <code>/validate</code> request for an approved invoice only; never signs, submits, clears or stores production evidence</td></tr></tbody></table></div><p>The client contains safeguards for external calls, and queue processing has licence/production gates. Actual NRS endpoint URLs, credentials, response formats and availability are governed by official NRS onboarding material and must not be inferred from local samples.</p>
-<h3 id="phase-5-authorised-sandbox-reference-synchronisation">Phase 5 — authorised sandbox reference synchronisation</h3><p>Platform administrators with the <code>platform.firs.manage</code> permission can request <strong>one approved reference catalogue at a time</strong> using the existing NRS/MBS admin screen. The public ERP OAuth API does <strong>not</strong> expose this operation. Supported catalogue keys are <code>invoice_types</code>, <code>payment_means</code>, <code>tax_categories</code>, <code>currencies</code>, <code>quantity_codes</code>, <code>hs_codes</code>, <code>service_codes</code>, <code>states</code> and <code>lgas</code>. The older <code>unit_codes</code> catalogue is local-only.</p>
-<p>A sync requires saved NRS sandbox credentials, an approved HTTPS sandbox origin and explicit <code>NRS_SANDBOX_HTTP_ENABLED=1</code> configuration. The backend accepts an authenticated provider response only if its HTTP/envelope status and every code entry pass checks; then it atomically records the fetched catalogue as <code>synced</code>. A manual entry remains <code>manual_seed</code>; invalid or failed provider responses <strong>preserve the existing cache</strong>. Large resources exceeding the sandbox transport&#39;s 2 MiB response limit may fail safely; successful full-catalogue synchronisation has <strong>not</strong> been independently evidenced.</p>
-<h3 id="phase-5-official-code-preflight-and-sandbox-validation">Phase 5 — official-code preflight and sandbox validation</h3><p>Local invoice readiness now includes <code>official_code_preflight</code>, comparing the prepared UBL-style JSON with <strong>authenticated <code>synced</code></strong> lists for invoice type, currencies, payment means, supplier/buyer state and LGA, line unit codes, goods HS or service classification codes, and tax categories. A missing, manually seeded or mismatched catalogue causes this additional preflight to fail; it does not change existing invoice monetary calculations or approval status.</p>
-<p>The separate browser-session operation <span class="docs-method" data-method="POST">POST</span> <code>/firs/sandbox-invoice-validate</code> uses <code>invoices.approve</code> permission, session/CSRF protection and an approved <strong>B2B or B2C</strong> invoice snapshot. It requires a valid NRS-issued Business ID and eight-character Service ID, an alphanumeric IRN component, successful local UBL checks and a passing official-code preflight before an authorised HTTP request to the NRS sandbox <code>/validate</code> endpoint. <strong>This endpoint has no new public UI or ERP bearer-token access.</strong> It sends real invoice details to an external sandbox; use only approved test data with the necessary authorisation.</p>
-<p>Its returned summary includes <code>environment: &quot;sandbox&quot;</code>, <code>operation: &quot;validate&quot;</code>, <code>validation_response_ok</code>, and explicit <code>invoice_submitted: false</code>, <code>invoice_cleared: false</code>, <code>production_evidence: false</code> fields. A successful response is a <strong>sandbox validation test</strong>, not an IRN issuance, sign, confirm, transmit or clearance event. No production NRS evidence record or invoice submission queue state is updated.</p>
-<aside class="docs-callout" data-tone="warning" aria-label="Existing invoice-number constraint"><strong class="docs-callout-title">Existing invoice-number constraint</strong><div><p>The current issued-number format may include hyphens (for example <code>INV-000001</code>); Phase 5 rejects such numbers for NRS IRN construction rather than silently stripping characters. A persisted, collision-safe NRS invoice alias and an approved reconciliation strategy are still required before these invoices can pass the sandbox request preflight.</p>
-</div></aside><h3 id="signing-and-production-activation-checks">Signing and production activation checks</h3><p>The new X.509 inspection helper checks an <strong>ECDSA public certificate</strong>, supported curve, validity window and SHA-256 fingerprint. It separately reports gaps for secure HSM/KMS key custody, independent JAdES tests and certificate enrolment. <strong>No private-key signature or JAdES message is created.</strong> Production readiness checks are advisory: <code>production_submission_enabled</code> stays <strong>false</strong> even when individual prerequisites are met. The existing queue remains dry-run only.</p>
-<h2 id="nrs-api-v11-changes-and-authentication-boundary-13-november-2026">NRS API v1.1 changes and authentication boundary — 13 November 2026</h2><p>The external NRS API uses <strong><code>x-api-key</code> and <code>x-api-secret</code></strong> headers as described by its <a href="https://einvoice.nrs.gov.ng/docs/authentication">authentication guide</a>. DigitalInvoice&#39;s <strong>ERP clients use OAuth 2.0 bearer tokens instead</strong>. These credential systems are separate. The supplied PHP NRS sandbox client constructs <code>POST /api/v1/invoice/validate</code> and related operations only after a strict sandbox gate. Never send NRS secrets through the public ERP API or include them in downloadable examples.</p>
-<p>The <a href="https://einvoice.nrs.gov.ng/changelog">official NRS v1.1 changelog</a> includes the April 2026 <code>PARTIAL</code> payment update and quantity-code resource, February 2026 tax category additions, and December 2025 invoice kinds <code>B2B</code>, <code>B2C</code>, <code>B2G</code> and <code>G2B</code>. The supplied local adapter already maps invoice payments marked <code>partially_paid</code> to <code>PARTIAL</code> and recognises the NRS quantity-code resource. <strong>The latest backend now implements authenticated sandbox resource-sync operations and an official-code preflight, but neither a completed provider sync in deployment nor an authorised sandbox acceptance test has been evidenced. There is still no production <code>/update</code> payment sender or B2G/G2B invoice workflow.</strong></p>
-<p>The NRS <a href="https://einvoice.nrs.gov.ng/serivce-providers/system-integrators">System Integrator requirements</a> describe cryptographic stamping with <strong>ECDSA</strong> and <strong>JAdES</strong> signatures. The backend has a sandbox-gated remote <code>sign</code> operation plus <strong>ECDSA certificate inspection and signing-readiness checks</strong>; it does <strong>not</strong> implement a verified local JAdES/ECDSA signer. Whether DigitalInvoice or an authorised Access Point Provider must apply specific signatures must be resolved in the licensed integration design. The <a href="https://einvoice.nrs.gov.ng/serivce-providers/system-integrators">NRS System Integrator guidance</a> remains authoritative for signing responsibilities and approved service-provider roles.</p>
-<h2 id="data-structure-and-schema">Data structure and schema</h2><p>The NRS mapping derives from the backend&#39;s <strong>local UBL JSON schema, UBL adapter, generated fixtures and SQL migrations</strong>. The intended public mapping covers supplier, buyer, invoice metadata, lines, discounts, tax categories, monetary totals, payment data, and references. Values such as local <code>firs_compliance_status</code> are <strong>internal readiness fields</strong>, not evidence of NRS acceptance.</p>
-<p>The versioned machine-readable schema, field mapping CSV, and B2B/B2C/credit-note examples are <strong>published</strong> at <a href="/developers/data-structure/">Data structure</a>. DigitalInvoice tracks current NRS MBS technical documentation (v1.1) and updates its payload mapping as official change notices are published. This API reference intentionally avoids inventing official NRS field names or manually fabricating a compliant UBL payload.</p>
-<h2 id="versioning-and-changelog">Versioning and changelog</h2><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Date</th><th>Version</th><th>Change</th></tr></thead><tbody><tr><td>2026-11-07</td><td><code>1.0</code></td><td>Initial public documentation of verified v1 ERP OAuth read endpoints, administration, webhooks, browser session boundaries and NRS licence-gated readiness</td></tr><tr><td>2026-11-13</td><td><code>1.1</code> (documentation only)</td><td>NRS v1.1 review, then Phase 5 reconciliation: sandbox reference-sync safeguards, official-code preflight, permission-controlled sandbox <code>/validate</code>, ECDSA certificate checks and unchanged production lock; ERP route version remains <code>/integrations/v1/</code></td></tr></tbody></table></div><p><code>/integrations/v1/</code> is the implemented ERP route version. Breaking changes are announced at least <strong>90 days</strong> in advance, as set out in section 11 of the <a href="/sla/">Service Level Agreement</a>; urgent security fixes may require a shorter notice period, with immediate notice. This reference documents DigitalInvoice API version <strong>1.1</strong> as of <strong>25 November 2026</strong>.</p>
-<h2 id="support-and-service-level-agreement">Support and Service Level Agreement</h2><p>For technical access, provisioning and integration issues, contact <strong><a href="mailto:info@teecomsintegratedsolutions.ng">info@teecomsintegratedsolutions.ng</a></strong> or <strong>+2347038020088</strong> (Teecoms general contact channels shown on the website). Support hours, severity levels and escalation are defined in the <a href="/sla/">Service Level Agreement</a>, effective <strong>27 November 2026</strong>. For privacy and security, integration enquiries should not include client secrets, access tokens, customer records or webhook signing secrets. This API reference does not independently establish additional availability or rate-limit commitments.</p>
-23:I[27201,["/_next/static/chunks/2d9-549fa9lsx.js"],"IconMark"]
-8:["$","div",null,{"className":"container DocsLayout-module__pYLoOa__content","children":[["$","aside",null,{"className":"DocsLayout-module__pYLoOa__sidebar","children":["$","$L14",null,{"items":[{"id":"overview","label":"Overview","depth":2},{"id":"environments-and-base-urls","label":"Environments and base URLs","depth":2},{"id":"authentication-and-security","label":"Authentication and security","depth":2},{"id":"erp-access-oauth-20-client-credentials","label":"ERP access — OAuth 2.0 client credentials","depth":3},{"id":"erp-scopes","label":"ERP scopes","depth":3},{"id":"web-application-sessions-csrf-and-mfa","label":"Web application sessions, CSRF and MFA","depth":3},{"id":"api-conventions","label":"API conventions","depth":2},{"id":"errors-and-limits","label":"Errors and limits","depth":2},{"id":"invoice-lifecycle","label":"Invoice lifecycle","depth":2},{"id":"erp-integration-endpoint-reference","label":"ERP integration endpoint reference","depth":2},{"id":"post-oauthtoken","label":"POST /oauth/token","depth":3},{"id":"get-integrationsv1customers","label":"GET /integrations/v1/customers","depth":3},{"id":"get-integrationsv1items","label":"GET /integrations/v1/items","depth":3},{"id":"get-integrationsv1invoices","label":"GET /integrations/v1/invoices","depth":3},{"id":"get-integrationsv1invoice","label":"GET /integrations/v1/invoice","depth":3},{"id":"get-integrationsv1credit-notes","label":"GET /integrations/v1/credit-notes","depth":3},{"id":"get-integrationsv1credit-note","label":"GET /integrations/v1/credit-note","depth":3},{"id":"get-integrationsv1payments","label":"GET /integrations/v1/payments","depth":3},{"id":"get-integrationsv1payment","label":"GET /integrations/v1/payment","depth":3},{"id":"get-integrationsv1nrs-status","label":"GET /integrations/v1/nrs-status","depth":3},{"id":"integration-administration-browser-session-only","label":"Integration administration — browser session only","depth":2},{"id":"outbound-signed-webhooks","label":"Outbound signed webhooks","depth":2},{"id":"events-and-delivery-contract","label":"Events and delivery contract","depth":3},{"id":"headers-and-hmac-sha256-signature","label":"Headers and HMAC-SHA256 signature","depth":3},{"id":"nrs-mbs-integration-separate-licence-gated-system","label":"NRS MBS integration — separate, licence-gated system","depth":2},{"id":"browser-readiness-operations-not-erp-oauth","label":"Browser readiness operations (not ERP OAuth)","depth":3},{"id":"phase-5-authorised-sandbox-reference-synchronisation","label":"Phase 5 — authorised sandbox reference synchronisation","depth":3},{"id":"phase-5-official-code-preflight-and-sandbox-validation","label":"Phase 5 — official-code preflight and sandbox validation","depth":3},{"id":"signing-and-production-activation-checks","label":"Signing and production activation checks","depth":3},{"id":"nrs-api-v11-changes-and-authentication-boundary-13-november-2026","label":"NRS API v1.1 changes and authentication boundary — 13 November 2026","depth":2},{"id":"data-structure-and-schema","label":"Data structure and schema","depth":2},{"id":"versioning-and-changelog","label":"Versioning and changelog","depth":2},{"id":"support-and-service-level-agreement","label":"Support and Service Level Agreement","depth":2}]}]}],["$","div",null,{"className":"DocsLayout-module__pYLoOa__right","children":[["$","article",null,{"className":"DocsLayout-module__pYLoOa__article","aria-label":"DigitalInvoice API documentation","dangerouslySetInnerHTML":{"__html":"$15"}}],"$undefined"]}]]}]
-9:["$","$L16",null,{}]
-a:["$","footer",null,{"id":"footer","className":"Footer-module__3hUVsW__footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"Footer-module__3hUVsW__top","children":[["$","div",null,{"className":"Footer-module__3hUVsW__brand","children":[["$","a",null,{"className":"Footer-module__3hUVsW__brandLink","href":"/","aria-label":"Teecoms — home","children":["$","img",null,{"src":"/images/brand/teecoms-logo-dark.webp","alt":"Teecoms Integrated Solutions Limited","className":"","width":242,"height":40,"decoding":"async","loading":"lazy","fetchPriority":"$undefined","style":{"width":"auto","height":40}}]}],["$","p",null,{"className":"Footer-module__3hUVsW__tagline","children":"Connecting People. Securing Systems. Transforming Businesses."}],["$","p",null,{"className":"Footer-module__3hUVsW__description","children":"Innovative ICT, telecommunications and digital transformation solutions for a connected future."}]]}],["$","nav",null,{"className":"Footer-module__3hUVsW__column","aria-label":"Footer quick links","children":[["$","h2",null,{"className":"Footer-module__3hUVsW__heading","children":"Quick links"}],["$","ul",null,{"className":"Footer-module__3hUVsW__links","children":[["$","li","#home",{"children":["$","a",null,{"href":"/#home","children":"Home"}]}],["$","li","#about",{"children":["$","a",null,{"href":"/#about","children":"About Us"}]}],["$","li","#services",{"children":["$","a",null,{"href":"/#services","children":"Our Services"}]}],["$","li","#digitalinvoice",{"children":["$","a",null,{"href":"/#digitalinvoice","children":"DigitalInvoice"}]}],["$","li","#team",{"children":["$","a",null,{"href":"/#team","children":"Our Team"}]}],["$","li","#contact",{"children":["$","a",null,{"href":"/#contact","children":"Contact"}]}]]}]]}],["$","nav",null,{"className":"Footer-module__3hUVsW__column","aria-label":"Footer services","children":[["$","h2",null,{"className":"Footer-module__3hUVsW__heading","children":"Our services"}],["$","ul",null,{"className":"Footer-module__3hUVsW__links","children":[["$","li","IT Infrastructure",{"children":["$","a",null,{"href":"/#services","children":"IT Infrastructure"}]}],["$","li","Cloud & Hosting",{"children":["$","a",null,{"href":"/#services","children":"Cloud & Hosting"}]}],["$","li","Cybersecurity",{"children":["$","a",null,{"href":"/#services","children":"Cybersecurity"}]}],["$","li","Managed ICT",{"children":["$","a",null,{"href":"/#services","children":"Managed ICT"}]}],["$","li","Software Solutions",{"children":["$","a",null,{"href":"/#services","children":"Software Solutions"}]}],["$","li","Digital Transformation",{"children":["$","a",null,{"href":"/#services","children":"Digital Transformation"}]}]]}]]}],["$","nav",null,{"className":"Footer-module__3hUVsW__column","aria-label":"Legal and developers","children":[["$","h2",null,{"className":"Footer-module__3hUVsW__heading","children":"Legal & developers"}],["$","ul",null,{"className":"Footer-module__3hUVsW__links","children":[["$","li","/developers/",{"children":["$","a",null,{"href":"/developers/","children":"Developers"}]}],["$","li","/developers/api/",{"children":["$","a",null,{"href":"/developers/api/","children":"API documentation"}]}],["$","li","/developers/data-structure/",{"children":["$","a",null,{"href":"/developers/data-structure/","children":"Data structure"}]}],["$","li","/developers/samples/",{"children":["$","a",null,{"href":"/developers/samples/","children":"PDF samples"}]}],["$","li","/developers/architecture/",{"children":["$","a",null,{"href":"/developers/architecture/","children":"Architecture"}]}],["$","li","/developers/security/",{"children":["$","a",null,{"href":"/developers/security/","children":"Security"}]}],["$","li","/security/disclosure/",{"children":["$","a",null,{"href":"/security/disclosure/","children":"Vulnerability disclosure"}]}],["$","li","/developers/timeline/",{"children":["$","a",null,{"href":"/developers/timeline/","children":"Implementation timeline"}]}],["$","li","/sla/",{"children":["$","a",null,{"href":"/sla/","children":"Service Level Agreement"}]}]]}]]}],["$","div",null,{"className":"Footer-module__3hUVsW__product","children":[["$","h2",null,{"className":"Footer-module__3hUVsW__heading","children":"Flagship product"}],["$","a",null,{"href":"https://app.teecomsintegratedsolutions.ng/","className":"Footer-module__3hUVsW__productLogoLink","aria-label":"Explore DigitalInvoice","children":["$","img",null,{"src":"/images/digitalinvoice/digitalinvoice-logo-compact-dark.svg","alt":"DigitalInvoice by Teecoms","className":"","width":122,"height":26,"decoding":"async","loading":"lazy","fetchPriority":"$undefined","style":{"width":"auto","height":26}}]}],"$L17","$L18","$L19"]}]]}],"$L1a"]}]}]
-b:["$","$L1b",null,{}]
-c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0iown0-_u9a-m.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-d:["$","script","script-0",{"src":"/_next/static/chunks/1gyj6c0wf5cbe.js","async":true,"nonce":"$undefined"}]
-e:["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
-10:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-12:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1uvvuu_wr9f83.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-f:C
-17:["$","p",null,{"className":"Footer-module__3hUVsW__productDescription","children":"Digital invoicing and billing solutions by Teecoms."}]
-18:["$","a",null,{"href":"https://app.teecomsintegratedsolutions.ng/","type":"$undefined","className":"Button-module__8RiFmG__button Footer-module__3hUVsW__productButton","data-variant":"glass","data-size":"sm","data-shine":"hover","target":"_blank","rel":"noopener noreferrer","children":[["$","span",null,{"className":"Button-module__8RiFmG__label","children":"Explore DigitalInvoice"}],["$","span",null,{"className":"Button-module__8RiFmG__arrow","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M2.5 8h10M8.5 3.5 13 8l-4.5 4.5"}]}],["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M2.5 8h10M8.5 3.5 13 8l-4.5 4.5"}]}]]}]]}]
-19:["$","div",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__social","data-tone":"on-dark","data-compact":true,"aria-label":"DigitalInvoice social media","children":[["$","p",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__heading","children":"Follow Us"}],["$","ul",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__list","children":[["$","li","linkedin",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on LinkedIn (opens in a new tab)","title":"DigitalInvoice on LinkedIn","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":[["$","circle",null,{"cx":"4.8","cy":"5.25","r":"1.8"}],["$","path",null,{"d":"M3.2 9h3.3v11.1H3.2V9Zm6.05 0h3.15v1.5c.64-1.07 1.78-1.76 3.37-1.76 3.33 0 4.06 2.19 4.06 4.93v6.43h-3.3v-5.75c0-1.38-.08-2.64-1.91-2.64-1.79 0-2.08 1.32-2.08 2.55v5.84H9.25V9Z"}]]}]}]}],["$","li","facebook",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on Facebook (opens in a new tab)","title":"DigitalInvoice on Facebook","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M14.2 21v-8h2.7l.42-3.3H14.2V7.62c0-.96.28-1.61 1.64-1.61h1.69V3.08A22.2 22.2 0 0 0 15.04 3c-2.61 0-4.41 1.61-4.41 4.55V9.7H8V13h2.63v8h3.57Z"}]}]}]}],["$","li","twitter",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on Twitter (opens in a new tab)","title":"DigitalInvoice on Twitter","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M22.16 5.35a8.2 8.2 0 0 1-2.4.65 4.15 4.15 0 0 0 1.82-2.29 8.23 8.23 0 0 1-2.64 1.01 4.14 4.14 0 0 0-7.06 3.77A11.75 11.75 0 0 1 3.35 4.16a4.14 4.14 0 0 0 1.28 5.52 4.1 4.1 0 0 1-1.87-.52v.05a4.14 4.14 0 0 0 3.32 4.06 4.15 4.15 0 0 1-1.86.07 4.14 4.14 0 0 0 3.87 2.88 8.31 8.31 0 0 1-5.14 1.77c-.33 0-.66-.02-.99-.06a11.71 11.71 0 0 0 6.35 1.86c7.61 0 11.77-6.3 11.77-11.77l-.01-.54a8.4 8.4 0 0 0 2.09-2.15Z"}]}]}]}],["$","li","instagram",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on Instagram (opens in a new tab)","title":"DigitalInvoice on Instagram","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":[["$","rect",null,{"x":"2.85","y":"2.85","width":"18.3","height":"18.3","rx":"5.15","fill":"none","stroke":"currentColor","strokeWidth":"2.3"}],["$","circle",null,{"cx":"12","cy":"12","r":"4.15","fill":"none","stroke":"currentColor","strokeWidth":"2.3"}],["$","circle",null,{"cx":"17.45","cy":"6.55","r":"1.35"}]]}]}]}],["$","li","whatsapp",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on WhatsApp (opens in a new tab)","title":"DigitalInvoice on WhatsApp","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","focusable":"false","children":[["$","path",null,{"d":"M20.25 11.72a8.25 8.25 0 0 1-12.23 7.2L3 20.25l1.34-4.81a8.25 8.25 0 1 1 15.91-3.72Z","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M8.6 8.3c-.36-.38-.61-.16-.84.09-.26.29-.49.78-.35 1.32.37 1.56 2.83 4.64 5.75 5.33.57.13 1.05-.08 1.46-.52l.27-.43c.13-.22.07-.44-.17-.56l-1.67-.74c-.23-.1-.38-.05-.52.12l-.57.7c-.79-.25-2.12-1.41-2.55-2.19l.61-.65c.15-.16.18-.35.08-.56L9.2 8.69c-.14-.31-.31-.42-.6-.39Z","fill":"currentColor"}]]}]}]}]]}]]}]
-1a:["$","div",null,{"className":"Footer-module__3hUVsW__bottom","children":[["$","p",null,{"className":"Footer-module__3hUVsW__copyright","children":["© ",["$","span",null,{"className":"num","children":2026}]," ","Teecoms Integrated Solutions Limited",". ","All rights reserved."]}],["$","a",null,{"href":"#main","className":"Footer-module__3hUVsW__toTop","children":["Back to top",["$","$L6",null,{"ref":"$undefined","icon":{"name":"arrow-up","size":24,"node":[["path",{"d":"m5 12 7-7 7 7","key":"hav0vg"}],["path",{"d":"M12 19V5","key":"x0mq9r"}]]},"className":"$undefined","size":16,"strokeWidth":2,"aria-hidden":"true"}]]}]]}]
-20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f5f8fc","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#09131f","media":"(prefers-color-scheme: dark)"}]]
-1e:null
-22:[["$","title","0",{"children":"DigitalInvoice API documentation | Teecoms Developers"}],["$","meta","1",{"name":"description","content":"Versioned ERP read API, OAuth 2.0, webhooks, web application authentication and NRS readiness boundaries."}],["$","meta","2",{"name":"application-name","content":"Teecoms"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://teecomsintegratedsolutions.ng/developers/api/"}],["$","meta","5",{"property":"og:title","content":"DigitalInvoice API documentation"}],["$","meta","6",{"property":"og:description","content":"Versioned ERP read API, OAuth 2.0, webhooks, web application authentication and NRS readiness boundaries."}],["$","meta","7",{"property":"og:url","content":"https://teecomsintegratedsolutions.ng/developers/api/"}],["$","meta","8",{"property":"og:site_name","content":"Teecoms Integrated Solutions Limited"}],["$","meta","9",{"property":"og:type","content":"article"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"DigitalInvoice API documentation"}],["$","meta","12",{"name":"twitter:description","content":"Versioned ERP read API, OAuth 2.0, webhooks, web application authentication and NRS readiness boundaries."}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.21jmh47o6ka37.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","14",{"rel":"icon","href":"/icon.png?icon.27wehsmtjxnoq.png","sizes":"512x512","type":"image/png"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.1j900kea6-_sk.svg","sizes":"any","type":"image/svg+xml"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0lf8wu054ljsr.png","sizes":"180x180","type":"image/png"}],["$","$L23","17",{}]]
+}</code></pre></div><h3 id="digitalinvoice-browser-api-create-approve-submit-status-download-and-payment">DigitalInvoice browser API: create, approve, submit, status, download and payment</h3><p>The routes below use authenticated browser cookies; writes require the existing <code>X-CSRF-Token</code> header and workspace permissions. They are <strong>not</strong> available with an ERP OAuth bearer token. The examples are example and require existing workspace customer, catalogue, invoice and payment IDs. Response examples show the envelope and relevant fields; normal database-backed responses also contain full document, snapshot and workflow fields. No sandbox evidence is implied by local approval.</p>
+<h4 id="create-an-invoice-post-invoices">Create an invoice — POST /invoices</h4><p>Permission: <code>invoices.create</code>. The service resolves the authorised customer, catalogue and tax-rate records and calculates totals on the server. Do not send a taxpayer-supplied total or external IRN as an authoritative value.</p>
+<p>Example request:</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;customer_id&quot;: 17,
+  &quot;invoice_date&quot;: &quot;2026-12-08&quot;,
+  &quot;due_date&quot;: &quot;2027-01-07&quot;,
+  &quot;currency&quot;: &quot;NGN&quot;,
+  &quot;bank_account_id&quot;: null,
+  &quot;reference&quot;: &quot;PO2026481&quot;,
+  &quot;firs_transaction_type&quot;: &quot;b2b&quot;,
+  &quot;firs_document_type&quot;: &quot;tax_invoice&quot;,
+  &quot;firs_invoice_type_code&quot;: &quot;commercial_invoice&quot;,
+  &quot;firs_payment_means_code&quot;: &quot;direct_transfer&quot;,
+  &quot;discount_type&quot;: &quot;fixed&quot;,
+  &quot;discount_value&quot;: &quot;100.00&quot;,
+  &quot;items&quot;: [
+    {
+      &quot;item_id&quot;: 41,
+      &quot;quantity&quot;: &quot;1&quot;,
+      &quot;unit_price&quot;: &quot;1000.00&quot;,
+      &quot;tax_rate_id&quot;: 3
+    },
+    {
+      &quot;item_id&quot;: 42,
+      &quot;quantity&quot;: &quot;1&quot;,
+      &quot;unit_price&quot;: &quot;500.00&quot;,
+      &quot;tax_rate_id&quot;: 3
+    }
+  ]
+}</code></pre></div><p>Example HTTP 201 response envelope (invoice object excerpt):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;message&quot;: &quot;Invoice draft created successfully.&quot;,
+  &quot;contract_version&quot;: &quot;invoice-api-v3&quot;,
+  &quot;invoice_id&quot;: 123,
+  &quot;invoice&quot;: {
+    &quot;id&quot;: 123,
+    &quot;status&quot;: &quot;draft&quot;,
+    &quot;currency&quot;: &quot;NGN&quot;,
+    &quot;total_amount&quot;: &quot;1505.00&quot;
+  },
+  &quot;data&quot;: {
+    &quot;contract_version&quot;: &quot;invoice-api-v3&quot;,
+    &quot;invoice_id&quot;: 123,
+    &quot;invoice&quot;: {
+      &quot;id&quot;: 123,
+      &quot;status&quot;: &quot;draft&quot;,
+      &quot;currency&quot;: &quot;NGN&quot;,
+      &quot;total_amount&quot;: &quot;1505.00&quot;
+    }
+  }
+}</code></pre></div><h4 id="submit-for-approval-and-approve">Submit for approval and approve</h4><p><code>POST /invoices/submit-for-approval</code> requires invoice edit access; <code>POST /invoices/approve</code> requires <code>invoices.approve</code>. Approval assigns the accounting document number, not an NRS IRN. Use the same request body for each operation, in order.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;id&quot;: 123
+}</code></pre></div><p>Example approval response (invoice object excerpt):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;message&quot;: &quot;Invoice approved successfully.&quot;,
+  &quot;data&quot;: {
+    &quot;invoice&quot;: {
+      &quot;id&quot;: 123,
+      &quot;invoice_number&quot;: &quot;INV-000123&quot;,
+      &quot;status&quot;: &quot;approved&quot;,
+      &quot;currency&quot;: &quot;NGN&quot;,
+      &quot;total_amount&quot;: &quot;1505.00&quot;
+    }
+  }
+}</code></pre></div><p>Credit notes use <code>POST /credit-notes/submit-for-approval</code> and <code>POST /credit-notes/approve</code> with <code>id</code>, and their corresponding edit/approve permissions. The original invoice reference must be genuine and available to the issuing sandbox workspace.</p>
+<h4 id="advance-sandbox-lifecycle-post-firssandbox-lifecycle">Advance sandbox lifecycle — POST /firs/sandbox-lifecycle</h4><p>Permission: <code>invoices.approve</code> or <code>credit_notes.approve</code> according to document kind. The server requires non-production environment, explicit feature and contract-review switches, a matching test organisation and business ID, actual NRS sandbox credentials, and passing preflight. The request contains a document identifier and the expected next step from status; it cannot select an arbitrary provider operation, URL or request body. A stale step returns HTTP 409. Each successful call advances one step; the caller refreshes status before deciding whether to continue. Signing failures do not expose a retry action.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;document_kind&quot;: &quot;invoice&quot;,
+  &quot;document_id&quot;: 123,
+  &quot;expected_operation&quot;: &quot;irn_validate&quot;
+}</code></pre></div><p>Example successful first-step response (local response contract):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;environment&quot;: &quot;sandbox&quot;,
+    &quot;enabled&quot;: true,
+    &quot;state&quot;: &quot;irn_validated&quot;,
+    &quot;next_operation&quot;: &quot;validate&quot;,
+    &quot;irn&quot;: &quot;DI20261201-A7F4C2D9-20261201&quot;,
+    &quot;issued_number&quot;: &quot;DI20261201&quot;,
+    &quot;events&quot;: [
+      {
+        &quot;operation&quot;: &quot;irn_validate&quot;,
+        &quot;outcome&quot;: &quot;accepted&quot;,
+        &quot;http_status&quot;: 200,
+        &quot;provider_code&quot;: &quot;200&quot;,
+        &quot;created_at&quot;: &quot;2026-12-08 14:00:00&quot;
+      }
+    ],
+    &quot;production_evidence&quot;: false,
+    &quot;download_available&quot;: false
+  }
+}</code></pre></div><h4 id="lifecycle-status-get-firssandbox-lifecycle">Lifecycle status — GET /firs/sandbox-lifecycle</h4><p><code>GET /firs/sandbox-lifecycle?document_kind=invoice&amp;document_id=123</code> requires invoice view permission; use <code>credit_note</code> and the credit-note ID for a credit note. No external request is made. The response uses the same local timeline structure as above. When the gate is disabled, the actual disabled response is:</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;environment&quot;: &quot;sandbox&quot;,
+    &quot;enabled&quot;: false,
+    &quot;state&quot;: &quot;pending&quot;,
+    &quot;next_operation&quot;: null,
+    &quot;events&quot;: [],
+    &quot;production_evidence&quot;: false,
+    &quot;download_available&quot;: false
+  }
+}</code></pre></div><p>The timeline is a sandbox status indicator only, not a fiscal clearance state. Uncertain sign states are <code>sign_running</code> (interrupted/in progress) or <code>sign_review</code> (requires reconciliation). No automatic sign replay is allowed.</p>
+<h4 id="download-invoice-pdf-or-retrieved-nrs-json">Download invoice PDF or retrieved NRS JSON</h4><p><code>GET /invoices/document?id=123</code> requires <code>invoices.view</code>. The response includes <code>contract_version: invoice-output-v1</code> and the document data consumed by the browser PDF renderer. The API returns JSON, not PDF bytes. Example response envelope (document object excerpts):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;contract_version&quot;: &quot;invoice-output-v1&quot;,
+  &quot;data&quot;: {
+    &quot;invoice&quot;: {&quot;id&quot;: 123, &quot;invoice_number&quot;: &quot;INV-000123&quot;, &quot;status&quot;: &quot;approved&quot;, &quot;total_amount&quot;: &quot;1505.00&quot;, &quot;nrs_evidence&quot;: {&quot;verified&quot;: false, &quot;message&quot;: &quot;Not yet submitted to NRS&quot;}},
+    &quot;organization&quot;: {&quot;id&quot;: 12, &quot;name&quot;: &quot;Aldercrest Agro-Industrial Trading Limited&quot;},
+    &quot;delivery_history&quot;: []
+  }
+}</code></pre></div><p>The user can download the PDF in Invoice details; approval is required by the UI. Credit notes use <code>GET /credit-notes/document?id=45</code>.</p>
+<p><code>GET /firs/sandbox-lifecycle?document_kind=invoice&amp;document_id=123&amp;download=1</code> uses the corresponding view permission and returns the stored, credential-redacted NRS JSON only after successful sandbox download/identity check. It does not recontact NRS. Example response below uses an excerpt of the retrieved document for readability; the actual response contains the complete stored redacted JSON object.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;data&quot;: {
+    &quot;environment&quot;: &quot;sandbox&quot;,
+    &quot;production_evidence&quot;: false,
+    &quot;document&quot;: {
+      &quot;business_id&quot;: &quot;6389237e-4f6e-4371-aece-aea5d2536df3&quot;,
+      &quot;irn&quot;: &quot;DI20261201-A7F4C2D9-20261201&quot;,
+      &quot;invoice_kind&quot;: &quot;B2B&quot;,
+      &quot;invoice_type_code&quot;: &quot;381&quot;
+    }
+  }
+}</code></pre></div><p>The PDF and portal QR implementation permits matching sandbox signing and confirmation evidence, with a clear sandbox disclaimer. Unsigned documents have no QR. Actual PDF rendering and NRS/MBS360 interoperability remain unverified. Never present a locally rendered PDF as NRS-signed data.</p>
+<h4 id="record-payment-post-payments">Record payment — POST /payments</h4><p>Permission: <code>payments.record</code>. The backend validates the customer, currency, payment amount and allocation. The local transaction posts the payment and recalculates the invoice settlement state without calling NRS.</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;customer_id&quot;: 17,
+  &quot;payment_date&quot;: &quot;2026-12-08&quot;,
+  &quot;currency&quot;: &quot;NGN&quot;,
+  &quot;amount&quot;: &quot;500.00&quot;,
+  &quot;payment_method&quot;: &quot;bank_transfer&quot;,
+  &quot;bank_account_id&quot;: null,
+  &quot;reference&quot;: &quot;RCPT20261208&quot;,
+  &quot;allocations&quot;: [
+    {
+      &quot;invoice_id&quot;: 123,
+      &quot;amount&quot;: &quot;500.00&quot;
+    }
+  ]
+}</code></pre></div><p>Example HTTP 201 response envelope (payment object excerpt):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;status&quot;: &quot;success&quot;,
+  &quot;message&quot;: &quot;Payment recorded successfully.&quot;,
+  &quot;data&quot;: {
+    &quot;payment&quot;: {
+      &quot;id&quot;: 87,
+      &quot;receipt_number&quot;: &quot;REC-000087&quot;,
+      &quot;currency&quot;: &quot;NGN&quot;,
+      &quot;amount&quot;: &quot;500.00&quot;,
+      &quot;allocated_amount&quot;: &quot;500.00&quot;,
+      &quot;unallocated_amount&quot;: &quot;0.00&quot;,
+      &quot;status&quot;: &quot;allocated&quot;,
+      &quot;allocations&quot;: [
+        {
+          &quot;invoice_id&quot;: 123,
+          &quot;amount&quot;: &quot;500.00&quot;
+        }
+      ]
+    }
+  }
+}</code></pre></div><h2 id="7-errors">7. Errors</h2><p>NRS error response format (per NRS documentation):</p>
+<div class="docs-code"><div class="docs-code-head"><span>json</span><button type="button" class="docs-code-copy" aria-label="Copy json code">Copy code</button></div><pre><code class="language-json">{
+  &quot;error&quot;: {
+    &quot;code&quot;: 400,
+    &quot;message&quot;: &quot;Invalid request parameters&quot;,
+    &quot;details&quot;: &quot;Invalid invoice field&quot;
+  }
+}</code></pre></div><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>HTTP status</th><th>Meaning</th></tr></thead><tbody><tr><td>400</td><td>Bad request</td></tr><tr><td>401</td><td>Invalid or missing credentials</td></tr><tr><td>403</td><td>Forbidden</td></tr><tr><td>404</td><td>Resource not found</td></tr><tr><td>500</td><td>Server error</td></tr><tr><td>502</td><td>Gateway error</td></tr></tbody></table></div><p>DigitalInvoice uses its own OAuth and application error envelopes described in the ERP reference above; do not confuse these with NRS error responses. SI write routes return field errors on invalid input and reject missing scopes with HTTP 403.</p>
+<h2 id="8-nrs-change-coverage">8. NRS change coverage</h2><div class="docs-table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table><thead><tr><th>Change</th><th>Current coverage</th></tr></thead><tbody><tr><td>April 2026: partial payment</td><td>Update payload supports PARTIAL with amount; PAID omits amount. ERP SI payment route records the update locally; transmission uses the gated worker.</td></tr><tr><td>April 2026: quantity codes</td><td>price_unit and resource mapping; documented subset.</td></tr><tr><td>February 2026: tax categories</td><td>Full documented category code list; sample stamp-duty arithmetic is fictional.</td></tr><tr><td>December 2025: invoice kind</td><td>B2B, B2C, B2G, G2B in schema and adapter samples.</td></tr><tr><td>November 2025: direct reporting</td><td>DigitalInvoice reports as SI; no integrator_service_id field added without a confirmed v1.1 schema definition.</td></tr><tr><td>October 2025: buyer identifier</td><td>RN example; foreign buyer IDs supported by the field format.</td></tr><tr><td>April 2025: state and LGA</td><td>Postal address codes and LGA state-prefix check.</td></tr></tbody></table></div><p>Source: supplied NRS v1.1 documentation, and the changelog details supplied with the implementation request. The live pages did not expose readable content in this review. See <a href="https://einvoice.nrs.gov.ng/docs/?version=1.1">NRS documentation</a> and <a href="https://einvoice.nrs.gov.ng/changelog">changelog</a>. Full authenticated resource data and live interoperability are not established by these examples.</p>
+25:I[27201,["/_next/static/chunks/2d9-549fa9lsx.js"],"IconMark"]
+15:["$","div",null,{"className":"DocsLayout-module__pYLoOa__right","children":[["$","article",null,{"className":"DocsLayout-module__pYLoOa__article","aria-label":"DigitalInvoice API documentation","dangerouslySetInnerHTML":{"__html":"$24"}}],"$undefined"]}]
+17:["$","img",null,{"src":"/images/digitalinvoice/digitalinvoice-logo-compact-dark.svg","alt":"DigitalInvoice by Teecoms","className":"","width":122,"height":26,"decoding":"async","loading":"lazy","fetchPriority":"$undefined","style":{"width":"auto","height":26}}]
+18:["$","p",null,{"className":"Footer-module__3hUVsW__productDescription","children":"Digital invoicing and billing solutions by Teecoms."}]
+19:["$","a",null,{"href":"https://app.teecomsintegratedsolutions.ng/","type":"$undefined","className":"Button-module__8RiFmG__button Footer-module__3hUVsW__productButton","data-variant":"glass","data-size":"sm","data-shine":"hover","target":"_blank","rel":"noopener noreferrer","children":[["$","span",null,{"className":"Button-module__8RiFmG__label","children":"Explore DigitalInvoice"}],["$","span",null,{"className":"Button-module__8RiFmG__arrow","children":[["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M2.5 8h10M8.5 3.5 13 8l-4.5 4.5"}]}],["$","svg",null,{"viewBox":"0 0 16 16","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M2.5 8h10M8.5 3.5 13 8l-4.5 4.5"}]}]]}]]}]
+1a:["$","div",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__social","data-tone":"on-dark","data-compact":true,"aria-label":"DigitalInvoice social media","children":[["$","p",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__heading","children":"Follow Us"}],["$","ul",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__list","children":[["$","li","linkedin",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on LinkedIn (opens in a new tab)","title":"DigitalInvoice on LinkedIn","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":[["$","circle",null,{"cx":"4.8","cy":"5.25","r":"1.8"}],["$","path",null,{"d":"M3.2 9h3.3v11.1H3.2V9Zm6.05 0h3.15v1.5c.64-1.07 1.78-1.76 3.37-1.76 3.33 0 4.06 2.19 4.06 4.93v6.43h-3.3v-5.75c0-1.38-.08-2.64-1.91-2.64-1.79 0-2.08 1.32-2.08 2.55v5.84H9.25V9Z"}]]}]}]}],["$","li","facebook",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on Facebook (opens in a new tab)","title":"DigitalInvoice on Facebook","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M14.2 21v-8h2.7l.42-3.3H14.2V7.62c0-.96.28-1.61 1.64-1.61h1.69V3.08A22.2 22.2 0 0 0 15.04 3c-2.61 0-4.41 1.61-4.41 4.55V9.7H8V13h2.63v8h3.57Z"}]}]}]}],["$","li","twitter",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on Twitter (opens in a new tab)","title":"DigitalInvoice on Twitter","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":["$","path",null,{"d":"M22.16 5.35a8.2 8.2 0 0 1-2.4.65 4.15 4.15 0 0 0 1.82-2.29 8.23 8.23 0 0 1-2.64 1.01 4.14 4.14 0 0 0-7.06 3.77A11.75 11.75 0 0 1 3.35 4.16a4.14 4.14 0 0 0 1.28 5.52 4.1 4.1 0 0 1-1.87-.52v.05a4.14 4.14 0 0 0 3.32 4.06 4.15 4.15 0 0 1-1.86.07 4.14 4.14 0 0 0 3.87 2.88 8.31 8.31 0 0 1-5.14 1.77c-.33 0-.66-.02-.99-.06a11.71 11.71 0 0 0 6.35 1.86c7.61 0 11.77-6.3 11.77-11.77l-.01-.54a8.4 8.4 0 0 0 2.09-2.15Z"}]}]}]}],["$","li","instagram",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on Instagram (opens in a new tab)","title":"DigitalInvoice on Instagram","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","focusable":"false","children":[["$","rect",null,{"x":"2.85","y":"2.85","width":"18.3","height":"18.3","rx":"5.15","fill":"none","stroke":"currentColor","strokeWidth":"2.3"}],["$","circle",null,{"cx":"12","cy":"12","r":"4.15","fill":"none","stroke":"currentColor","strokeWidth":"2.3"}],["$","circle",null,{"cx":"17.45","cy":"6.55","r":"1.35"}]]}]}]}],["$","li","whatsapp",{"children":["$","a",null,{"className":"DigitalInvoiceSocialLinks-module__OxQ__q__icon","href":"https://app.teecomsintegratedsolutions.ng/request-demo","target":"_blank","rel":"noopener noreferrer","aria-label":"DigitalInvoice on WhatsApp (opens in a new tab)","title":"DigitalInvoice on WhatsApp","children":["$","svg",null,{"width":19,"height":19,"viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","focusable":"false","children":[["$","path",null,{"d":"M20.25 11.72a8.25 8.25 0 0 1-12.23 7.2L3 20.25l1.34-4.81a8.25 8.25 0 1 1 15.91-3.72Z","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M8.6 8.3c-.36-.38-.61-.16-.84.09-.26.29-.49.78-.35 1.32.37 1.56 2.83 4.64 5.75 5.33.57.13 1.05-.08 1.46-.52l.27-.43c.13-.22.07-.44-.17-.56l-1.67-.74c-.23-.1-.38-.05-.52.12l-.57.7c-.79-.25-2.12-1.41-2.55-2.19l.61-.65c.15-.16.18-.35.08-.56L9.2 8.69c-.14-.31-.31-.42-.6-.39Z","fill":"currentColor"}]]}]}]}]]}]]}]
+1b:["$","div",null,{"className":"Footer-module__3hUVsW__bottom","children":[["$","p",null,{"className":"Footer-module__3hUVsW__copyright","children":["© ",["$","span",null,{"className":"num","children":2026}]," ","Teecoms Integrated Solutions Limited",". ","All rights reserved."]}],["$","a",null,{"href":"#main","className":"Footer-module__3hUVsW__toTop","children":["Back to top",["$","$L6",null,{"ref":"$undefined","icon":{"name":"arrow-up","size":24,"node":[["path",{"d":"m5 12 7-7 7 7","key":"hav0vg"}],["path",{"d":"M12 19V5","key":"x0mq9r"}]]},"className":"$undefined","size":16,"strokeWidth":2,"aria-hidden":"true"}]]}]]}]
+21:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f5f8fc","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#09131f","media":"(prefers-color-scheme: dark)"}]]
+1f:null
+23:[["$","title","0",{"children":"DigitalInvoice API documentation | Teecoms Developers"}],["$","meta","1",{"name":"description","content":"NRS v1.1 system integrator and access point reference; DigitalInvoice ERP and browser interfaces."}],["$","meta","2",{"name":"application-name","content":"Teecoms"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://teecomsintegratedsolutions.ng/developers/api/"}],["$","meta","5",{"property":"og:title","content":"DigitalInvoice API documentation"}],["$","meta","6",{"property":"og:description","content":"NRS v1.1 system integrator and access point reference; DigitalInvoice ERP and browser interfaces."}],["$","meta","7",{"property":"og:url","content":"https://teecomsintegratedsolutions.ng/developers/api/"}],["$","meta","8",{"property":"og:site_name","content":"Teecoms Integrated Solutions Limited"}],["$","meta","9",{"property":"og:type","content":"article"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"DigitalInvoice API documentation"}],["$","meta","12",{"name":"twitter:description","content":"NRS v1.1 system integrator and access point reference; DigitalInvoice ERP and browser interfaces."}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.21jmh47o6ka37.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","14",{"rel":"icon","href":"/icon.png?icon.27wehsmtjxnoq.png","sizes":"512x512","type":"image/png"}],["$","link","15",{"rel":"icon","href":"/icon.svg?icon.1j900kea6-_sk.svg","sizes":"any","type":"image/svg+xml"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0lf8wu054ljsr.png","sizes":"180x180","type":"image/png"}],["$","$L25","17",{}]]

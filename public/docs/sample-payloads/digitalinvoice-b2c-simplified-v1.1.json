@@ -1,0 +1,92 @@
+{
+  "business_id": "6389237e-4f6e-4371-aece-aea5d2536df3",
+  "irn": "DI20261202-A7F4C2D9-20261201",
+  "issue_date": "2026-12-01",
+  "issue_time": "09:30:00",
+  "tax_point_date": "2026-12-01",
+  "actual_delivery_date": "2026-12-01",
+  "invoice_type_code": "381",
+  "invoice_kind": "B2C",
+  "payment_status": "PAID",
+  "note": "Retail purchase of two bags of rice; paid at checkout.",
+  "document_currency_code": "NGN",
+  "tax_currency_code": "NGN",
+  "accounting_supplier_party": {
+    "party_name": "Aldercrest Agro-Industrial Trading Limited",
+    "tin": "76348219-0001",
+    "email": "accounts@aldercrest.example.com",
+    "telephone": "+2348025550148",
+    "business_description": "Livestock, food and specialist industrial supplies; contract cultivation",
+    "postal_address": {
+      "street_name": "24 Cedar Trade Avenue",
+      "city_name": "Aba",
+      "postal_zone": "450102",
+      "lga": "NG-AB-ANO",
+      "state": "NG-AB",
+      "country": "NG"
+    }
+  },
+  "accounting_customer_party": {
+    "party_name": "Ireti Maple",
+    "tin": "59182643-0001",
+    "email": "ireti.maple@personal.example.com",
+    "telephone": "+2348055550174",
+    "business_description": "Individual purchaser",
+    "postal_address": {
+      "street_name": "7 Fern Garden Close",
+      "city_name": "Aba",
+      "postal_zone": "450102",
+      "lga": "NG-AB-ANO",
+      "state": "NG-AB",
+      "country": "NG"
+    }
+  },
+  "payment_means": [
+    {
+      "payment_means_code": "10"
+    }
+  ],
+  "tax_total": [
+    {
+      "tax_amount": 0,
+      "tax_subtotal": [
+        {
+          "taxable_amount": 13000,
+          "tax_amount": 0,
+          "tax_category": {
+            "id": "ZERO_VAT",
+            "percent": 0
+          }
+        }
+      ]
+    }
+  ],
+  "legal_monetary_total": {
+    "line_extension_amount": 13000,
+    "tax_exclusive_amount": 13000,
+    "tax_inclusive_amount": 13000,
+    "payable_amount": 13000
+  },
+  "invoice_line": [
+    {
+      "invoiced_quantity": 2,
+      "line_extension_amount": 13000,
+      "discount_amount": 0,
+      "discount_rate": 0,
+      "fee_rate": 0,
+      "fee_amount": 0,
+      "item": {
+        "name": "Parboiled rice, 5 kg bag",
+        "description": "Sealed 5 kg bag of parboiled rice",
+        "sellers_item_identification": "RICE"
+      },
+      "price": {
+        "price_amount": 6500,
+        "base_quantity": 1,
+        "price_unit": "XBG"
+      },
+      "hsn_code": "1006.30",
+      "product_category": "Cereals; rice, semi-milled or wholly milled, whether or not polished or glazed"
+    }
+  ]
+}

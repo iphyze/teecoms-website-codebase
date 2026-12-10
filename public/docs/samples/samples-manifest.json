@@ -1,60 +1,66 @@
 {
-  "source": "DigitalInvoice frontend documentModels.js + pdf.jsx",
-  "disclaimer": "Fictional samples for document design review. Mock identifiers and QR values are illustrations, not official verification evidence.",
+  "source": "DigitalInvoice app PDF renderer; sample NRS cryptographic key only",
+  "disclaimer": "Specimen invoice: QR generated with the sample key from the NRS QR documentation. Not issued by NRS.",
   "items": [
     {
       "title": "B2B tax invoice",
-      "state": "current",
-      "pdf": "digitalinvoice-b2b-tax-invoice-current-v1.0.pdf",
-      "preview": "digitalinvoice-b2b-tax-invoice-current-v1.0.png",
+      "state": "specimen",
+      "pdf": "digitalinvoice-b2b-tax-invoice-specimen-v1.2.pdf",
+      "preview": "digitalinvoice-b2b-tax-invoice-specimen-v1.2.png",
       "fictional": true,
       "nrsIssued": false,
-      "nrsValidated": false
-    },
-    {
-      "title": "B2B tax invoice",
-      "state": "mock-post-validation",
-      "pdf": "digitalinvoice-b2b-tax-invoice-mock-post-validation-v1.0.pdf",
-      "preview": "digitalinvoice-b2b-tax-invoice-mock-post-validation-v1.0.png",
-      "fictional": true,
-      "nrsIssued": false,
-      "nrsValidated": false
-    },
-    {
-      "title": "B2C simplified invoice",
-      "state": "current",
-      "pdf": "digitalinvoice-b2c-simplified-invoice-current-v1.0.pdf",
-      "preview": "digitalinvoice-b2c-simplified-invoice-current-v1.0.png",
-      "fictional": true,
-      "nrsIssued": false,
-      "nrsValidated": false
+      "nrsValidated": false,
+      "qrPresent": true,
+      "specimen": true,
+      "irn": "DI20261201-A7F4C2D9-20261201",
+      "qrMethod": "NRS-v1.1-RSA-PKCS1-v1_5",
+      "qrPayload": "VybKkyj5AKdSxwEklP+eCVYn516OIWGXuWSm00NzpmL1pTbz/8NbW1xKSjDfGCzC+LQ1cqtZVW6FyAW0oc/Ks9zCAQInEXnezX0JRd/NhixRx496nrE5EzOZ2RICWb3RABfYrnnC3Lo/wkPY6sdRrI6TgkGen2snwaehOj64YuBdVPB6D1bs3Ez1pFM0amCFrJ45u7mT5nbsiFekKTeFP36CwODQYdbdgwrCCUthE1w5hz6qJyRk+9xmjrVX5dfeB/6RhWRJQH0WuRHT0cjwRw0VRVxRHBhOeNyNsHREqYB9kzJbJoRu1EMDxBJ0Pcru6A46R20hZRY86AgUsM3+lQ==",
+      "source": "DigitalInvoice app PDF renderer",
+      "payloadFile": "digitalinvoice-b2b-multi-line-discount-vat-v1.2.json",
+      "payloadSha256": "ce4ccf43b3d3598a1ab7ebb69e132a56054ab3956d3f6a1bca006c9ea4832f9b",
+      "pdfSha256": "77729dcb985543450fc7882a27fb2459d085c664d8b2ed39f248c7e524ccd878",
+      "previewSha256": "ec4c988a3de300f985c4f7500d3a3f7f66e1452ff6a499e4247e13967c3228e1",
+      "renderedBy": "admin/src/components/documents/pdf.jsx"
     },
     {
       "title": "B2C simplified invoice",
-      "state": "mock-post-validation",
-      "pdf": "digitalinvoice-b2c-simplified-invoice-mock-post-validation-v1.0.pdf",
-      "preview": "digitalinvoice-b2c-simplified-invoice-mock-post-validation-v1.0.png",
+      "state": "specimen",
+      "pdf": "digitalinvoice-b2c-simplified-invoice-specimen-v1.2.pdf",
+      "preview": "digitalinvoice-b2c-simplified-invoice-specimen-v1.2.png",
       "fictional": true,
       "nrsIssued": false,
-      "nrsValidated": false
+      "nrsValidated": false,
+      "qrPresent": true,
+      "specimen": true,
+      "irn": "DI20261202-A7F4C2D9-20261201",
+      "qrMethod": "NRS-v1.1-RSA-PKCS1-v1_5",
+      "qrPayload": "XKbLt5+71Xa2iLSdSc+7pn54i51YHuXSoN1UwtZcrKPRV+2FoDBPe366DxcjU3EdvWxQfnYPQ/MLq4tPPMwz5cNzZoAxBVo36D2crcR5goRRR1HaxN44wlssWFeSAf/sXihBozrz6b8wr88ow0pOkQoRsY+j88t7+0/JUWXYg59dXsAQa0ccnHgouxlaTEOvEd43Zl/wl10brJnnO2fj3AHoU/AMJkLluvvwZBRGg1h+gisaAruEndJ1PwGLFMVkFX7Oun1pDA5u3elTB3VwfCSGuzUlq3HUcl30RzIg1iJiVhby9WielgaAAHVov06nQBy8849AhGaj/mDLygrl5g==",
+      "source": "DigitalInvoice app PDF renderer",
+      "payloadFile": "digitalinvoice-b2c-simplified-v1.2.json",
+      "payloadSha256": "0bc6983c707e57e4048f44a1a1ee301ad45c1297c64feedbb99cf0debf965098",
+      "pdfSha256": "487d42ece72add1f30b5bde98a8143c6ee88084570419c49afc51e35092dba22",
+      "previewSha256": "ed8ba3af3e81c3d503e3a5a4ba8c17367af26fbb56a31869d65d22a63278ae04",
+      "renderedBy": "admin/src/components/documents/pdf.jsx"
     },
     {
       "title": "Credit note",
-      "state": "current",
-      "pdf": "digitalinvoice-credit-note-current-v1.0.pdf",
-      "preview": "digitalinvoice-credit-note-current-v1.0.png",
+      "state": "specimen",
+      "pdf": "digitalinvoice-credit-note-specimen-v1.2.pdf",
+      "preview": "digitalinvoice-credit-note-specimen-v1.2.png",
       "fictional": true,
       "nrsIssued": false,
-      "nrsValidated": false
-    },
-    {
-      "title": "Credit note",
-      "state": "mock-post-validation",
-      "pdf": "digitalinvoice-credit-note-mock-post-validation-v1.0.pdf",
-      "preview": "digitalinvoice-credit-note-mock-post-validation-v1.0.png",
-      "fictional": true,
-      "nrsIssued": false,
-      "nrsValidated": false
+      "nrsValidated": false,
+      "qrPresent": true,
+      "specimen": true,
+      "irn": "CN20261201-A7F4C2D9-20261202",
+      "qrMethod": "NRS-v1.1-RSA-PKCS1-v1_5",
+      "qrPayload": "IUXIJfnzpOh4OOkpuryTbwq39XCTUrmpIj0jc956lKEW7B1ShXwHTqLKGt1JBC4nbbB1VGVsgAocmzh5o7piBNfBKpv6z8qLvRtlyfWu177egj3vDG2FhVRjplzWiroyV27mJ1mwrN9+CoSn4woQmOZaS3ON/ixSNV4LXe0+6Iy0LuQc39f/GVDuV9ZzTlsjNz+efwlqsxvET7bhMvJIKrF1H9BZgb6ta1SV02i2TMekkftd+vX3edzy8f0TuNChg8JocnKDI2Yd6St+NmXCv9c1b1nR6bTvaMea/iMg4scKMW/SqDUXPX1C4HFFcD6ILVQvTR6aZEXvNt/5U/Qn9g==",
+      "source": "DigitalInvoice app PDF renderer",
+      "payloadFile": "digitalinvoice-credit-note-v1.2.json",
+      "payloadSha256": "19db7a3231e3503d6168f7cadd4fc1590b065ff3a70347794ad78b1331b08900",
+      "pdfSha256": "4add2dc298484a76f2a60d8f7c9e0e19d669b5525cae224c9d13304f26a1db39",
+      "previewSha256": "bd369bec53621c581d1d933c05bd1822629bde378b1b6a7832f2b2a43318136f",
+      "renderedBy": "admin/src/components/documents/pdf.jsx"
     },
     {
       "title": "Payment receipt",
@@ -63,16 +69,8 @@
       "preview": "digitalinvoice-payment-receipt-current-v1.0.png",
       "fictional": true,
       "nrsIssued": false,
-      "nrsValidated": false
-    },
-    {
-      "title": "Payment receipt",
-      "state": "mock-post-validation",
-      "pdf": "digitalinvoice-payment-receipt-mock-post-validation-v1.0.pdf",
-      "preview": "digitalinvoice-payment-receipt-mock-post-validation-v1.0.png",
-      "fictional": true,
-      "nrsIssued": false,
-      "nrsValidated": false
+      "nrsValidated": false,
+      "qrPresent": false
     }
   ]
 }

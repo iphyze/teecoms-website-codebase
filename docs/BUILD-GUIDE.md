@@ -1,3 +1,5 @@
+> **Current NRS resubmission instructions (8 December 2026):** [NRS-RESUBMISSION-PACK.md](./NRS-RESUBMISSION-PACK.md) supersedes all older D5/D8 sample, version and submission instructions below. The mock QR downloads and obsolete API/schema versions must not be published. Ordinary website builds and final technical submission are separate; the strict NRS gate deliberately remains blocked.
+
 > **Current NRS resubmission guidance (25 November 2026):** The former public NRS v1.1 gap-analysis route and PDF were withdrawn. Any historical steps below naming `/developers/nrs-alignment/` are superseded. Follow the final checklist at `docs/NRS-PUBLISH-CHECKLIST.md` and remove the withdrawn route/PDF from the source and deployed web root. The public replacement is `/developers/timeline/`.
 
 # Teecoms website: build guide
@@ -1109,3 +1111,8 @@ packages, environment variables, database changes, or migrations.
 - The About statement deliberately has no separate logo mark; the header/footer are the single source of Teecoms brand imagery. The About light background is off-white, while the dark theme keeps the site's charcoal surface.
 - The fixed back-to-top button now measures 2.7rem desktop / 2.5rem mobile with an 18px arrow. Test mouse/keyboard and `prefers-reduced-motion`.
 - Run `node --test tests/about-story-option2.test.mjs tests/about-polish-followup.test.mjs`, then `npm run build` in the actual Teecoms project before deployment. Do not include generated QA screenshots or test fixture files in the deployment.
+
+
+## 2026-12-08 — Batch 3 overrides earlier sample-generation instructions
+
+The mock-QR renderer is retired. Delete all eight `*-mock-post-validation-v1.0.{pdf,png}` files from source, export, and (after approval) deployed `docs/samples/`. Keep the four existing unsigned v1.0 pairs for now. The Admin generator now creates only four **unsigned** v1.1 pairs; inspect locally before changing the website manifest/paths. Do not upload mock or test-key QR evidence. The `--nrs` release checker intentionally fails until genuine sandbox-signed sample pairs can be verified and registered in the final resubmission batch.

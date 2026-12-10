@@ -9,14 +9,17 @@ import {
 } from 'node:fs/promises'
 import path from 'node:path'
 import process from 'node:process'
-import sharp from 'sharp'
-import { writeMailerEnv } from './write-mailer-env.mjs'
+let sharp
+import { isSpecimenImage } from './image-optimization-policy.mjs'
 import { buildCsp } from './build-csp.mjs'
+import { verifyResubmissionSource } from './verify-nrs-resubmission.mjs'
 
 const ROOT = process.cwd()
 const BACKUP_DIR = path.join(ROOT, '.image-build-backup')
 const IMAGE_ROOTS = [path.join(ROOT, 'src'), path.join(ROOT, 'public')]
 const IMAGE_EXTENSIONS = new Set(['.png', '.jpg', '.jpeg', '.webp'])
+// Preserve the exact 300 dpi printable NRS architecture exports.
+const PRINT_DIAGRAMS = new Set(['system-data-flow', 'clearance-reporting'].map(name => path.join(ROOT, 'public', 'docs', 'diagrams', `digitalinvoice-nrs-${name}-v1.1.png`)))
 const RETRYABLE_FILE_ERRORS = new Set(['EPERM', 'EACCES', 'EBUSY'])
 const FILE_OPERATION_RETRIES = 6
 
@@ -156,7 +159,8 @@ const createOptimizedCandidate = async (source, extension) => {
 const optimizeImages = async () => {
   const files = (await Promise.all(IMAGE_ROOTS.map(walk))).flat()
   const images = files.filter((filePath) =>
-    IMAGE_EXTENSIONS.has(path.extname(filePath).toLowerCase()),
+    IMAGE_EXTENSIONS.has(path.extname(filePath).toLowerCase()) && !PRINT_DIAGRAMS.has(filePath)
+    && !isSpecimenImage(filePath),
   )
 
   let optimizedCount = 0
@@ -231,10 +235,13 @@ let buildError = null
 
 try {
   await restoreBackups()
+  await verifyResubmissionSource(ROOT, { strict: process.argv.includes('--nrs') })
+  sharp = (await import('sharp')).default
   await cleanupLegacyTempFiles()
   await optimizeImages()
   await runNextBuild()
   // Contact mailer settings from .env -> out/api/env.php
+  const { writeMailerEnv } = await import("./write-mailer-env.mjs")
   await writeMailerEnv()
   // VAPT-08: generate enforced hashes from the final exported HTML.
   await buildCsp()

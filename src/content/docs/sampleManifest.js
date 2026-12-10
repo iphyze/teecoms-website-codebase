@@ -25,20 +25,15 @@ export const SAMPLE_DOCUMENTS = Object.freeze([
     key: 'payment-receipt',
     title: 'Payment receipt',
     type: 'Payment receipt',
-    description: 'A fictional receipt and allocation; the mock view only illustrates linked-invoice evidence placement.',
+    description: 'A fictional receipt and allocation; not NRS evidence.',
   },
 ])
 
 export const SAMPLE_STATES = Object.freeze([
   {
     key: 'current',
-    title: 'Standard document layout',
-    description: 'Fictional document example',
-  },
-  {
-    key: 'mock-post-validation',
-    title: 'Illustrative verification-field layout',
-    description: 'Mock IRN, CSID and QR placement',
+    title: 'Fictional specimen / receipt',
+    description: 'Fictional example; not issued by NRS',
   },
 ])
 
@@ -46,6 +41,6 @@ export function getSamplePaths(documentKey, stateKey) {
   if (!SAMPLE_DOCUMENTS.some((doc) => doc.key === documentKey) || !SAMPLE_STATES.some((state) => state.key === stateKey)) {
     throw new Error('Unsupported documentation sample key/state')
   }
-  const base = `/docs/samples/digitalinvoice-${documentKey}-${stateKey}-v1.0`
+  const base = `/docs/samples/digitalinvoice-${documentKey}-${documentKey==='payment-receipt'?'current-v1.0':'specimen-v1.2'}`
   return { pdf: `${base}.pdf`, preview: `${base}.png` }
 }

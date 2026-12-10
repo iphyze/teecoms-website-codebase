@@ -11,6 +11,8 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import process from 'node:process'
+import { validateNrsExample, payloadNames } from './verify-nrs-payloads.mjs'
+import { verifyResubmissionSource, verifyFreshSpecimens, verifyPublicationAssets, verifyApiCoverage, validateUnsignedManifest, CURRENT_ASSETS, RETIRED } from './verify-nrs-resubmission.mjs'
 
 const ROOT = process.cwd()
 const DOCS = path.join(ROOT, 'src', 'content', 'docs')
@@ -21,6 +23,7 @@ const DOC_ROUTES = Object.freeze({
   'data-structure': '/developers/data-structure/',
   samples: '/developers/samples/',
   architecture: '/developers/architecture/',
+  'project-review': '/developers/project-review/',
   security: '/developers/security/',
   timeline: '/developers/timeline/',
   sla: '/sla/',
@@ -31,17 +34,23 @@ const IMAGE_MAGIC = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])
 const PDF_MAGIC = Buffer.from('%PDF-')
 
 const resources = [
-  { path: '/docs/digitalinvoice-api-documentation-v1.1.pdf', kind: 'pdf', doc: 'api' },
+  { path: '/docs/samples/samples-manifest.json', kind: 'json', doc: 'samples' },
+  { path: '/docs/digitalinvoice-api-documentation-v1.3.pdf', kind: 'pdf', doc: 'api' },
   { path: '/docs/digitalinvoice-implementation-timeline-v1.0.pdf', kind: 'pdf', doc: 'timeline' },
   ...['', '-dark'].map((theme) => ({ path: `/docs/diagrams/digitalinvoice-implementation-timeline-v1.0${theme}.svg`, kind: 'svg', doc: 'timeline' })),
   { path: '/docs/diagrams/digitalinvoice-implementation-timeline-v1.0.mmd', kind: 'text', doc: 'timeline' },
-  { path: '/docs/digitalinvoice-invoice-schema-v1.0.json', kind: 'json', doc: 'data-structure' },
-  { path: '/docs/digitalinvoice-field-mapping-v1.0.csv', kind: 'csv', doc: 'data-structure' },
+  { path: '/docs/digitalinvoice-nrs-invoice-schema-v1.2.json', kind: 'json', doc: 'data-structure' },
+  { path: '/docs/digitalinvoice-field-mapping-v1.2.csv', kind: 'csv', doc: 'data-structure' },
+  { path: '/docs/digitalinvoice-nrs-mbs-project-review-v1.1.pdf', kind: 'pdf', doc: 'project-review' },
+  { path: '/docs/digitalinvoice-architecture-v1.1.pdf', kind: 'pdf', doc: 'architecture' },
+  ...['system-data-flow', 'clearance-reporting'].flatMap(name => [
+    { path: `/docs/diagrams/digitalinvoice-nrs-${name}-v1.1.svg`, kind: 'svg', doc: 'architecture' },
+    { path: `/docs/diagrams/digitalinvoice-nrs-${name}-v1.1-dark.svg`, kind: 'svg', doc: 'architecture' },
+    { path: `/docs/diagrams/digitalinvoice-nrs-${name}-v1.1.png`, kind: 'png', doc: 'architecture' },
+  ]),
   { path: '/docs/digitalinvoice-architecture-v1.0.pdf', kind: 'pdf', doc: 'architecture' },
-  ...[
-    'b2b-multi-line-discount-vat', 'b2c-simplified', 'credit-note',
-    'vat-exempt', 'multiple-tax-categories', 'two-level-discount',
-  ].map((name) => ({ path: `/docs/sample-payloads/digitalinvoice-${name}-v1.0.json`, kind: 'json', doc: 'data-structure' })),
+  { path: '/docs/digitalinvoice-nrs-reference-doc-examples-v1.1.json', kind: 'json', doc: 'data-structure' },
+  ...payloadNames.map((name) => ({ path: `/docs/sample-payloads/${name}`, kind: 'json', doc: 'data-structure' })),
   ...[
     'system-architecture', 'b2b-clearance', 'b2c-reporting', 'buyer-verification',
   ].flatMap((name) => [
@@ -51,8 +60,8 @@ const resources = [
   ]),
   ...[
     'b2b-tax-invoice', 'b2c-simplified-invoice', 'credit-note', 'payment-receipt',
-  ].flatMap((name) => ['current', 'mock-post-validation'].flatMap((state) => {
-    const prefix = `/docs/samples/digitalinvoice-${name}-${state}-v1.0`
+  ].flatMap((name) => ['current'].flatMap((state) => {
+    const prefix = `/docs/samples/digitalinvoice-${name}-${name==='payment-receipt'?'current-v1.0':'specimen-v1.2'}`
     return [
       { path: `${prefix}.pdf`, kind: 'pdf', doc: 'samples' },
       { path: `${prefix}.png`, kind: 'png', doc: 'samples' },
@@ -187,6 +196,9 @@ async function local(options, statuses) {
   const out = options.out
   if (!(await exists(out))) throw new Error(`Static output is missing: ${out}. Run npm run build first.`)
   await verifyRemovedInternalReviewExport(out)
+  const sampleDir = path.join(out, 'docs/samples')
+  if (await exists(sampleDir)) assert(!(await fs.readdir(sampleDir)).some(name => name.includes('mock-post-validation')), 'No retired mock QR sample downloads in export')
+  try { await verifyPublicationAssets(out); if(options.strict) await verifyFreshSpecimens(out); report('pass', 'NRS publication assets and populated payload release gate') } catch (e) { report('fail', 'NRS publication assets and populated payload release gate', e.message) }
   const htmlBySlug = {}
   let origin
   for (const [slug, route] of Object.entries(DOC_ROUTES)) {
@@ -194,6 +206,7 @@ async function local(options, statuses) {
     if (!(await exists(file))) { report('fail', route, 'Missing exported index.html'); continue }
     const html = await text(file)
     htmlBySlug[slug] = html
+    if (slug === 'api') { try { verifyApiCoverage(html, true); report('pass', 'Exported API endpoint coverage') } catch (error) { report('fail', 'Exported API endpoint coverage', error.message) } }
     const canonical = canonicalOf(html)
     if (!origin && canonical) {
       try { origin = new URL(canonical).origin } catch { /* verified below */ }
@@ -221,7 +234,9 @@ async function local(options, statuses) {
       if (item.optional && !options.strict) { warn(`PDF not yet available: ${item.path}`, 'Link must be hidden until the verified PDF is added'); continue }
       report('fail', item.path, 'Missing published asset'); continue
     }
-    assert(hasSignature(await read(target), item.kind), `Asset ${item.path}`, `${item.kind} signature/content`)
+    const bytes = await read(target)
+    assert(hasSignature(bytes, item.kind), `Asset ${item.path}`, `${item.kind} signature/content`)
+    if (CURRENT_ASSETS.includes(item.path.slice(1))) assert(bytes.equals(await read(path.join(ROOT, 'public', item.path.slice(1)))), `Current asset matches source ${item.path}`)
   }
   const sampleFiles = resources.filter((item) => item.doc === 'samples')
   if (!isPublic(statuses.samples)) {
@@ -257,7 +272,11 @@ async function verifyLiveResource(origin, item) {
     assert(head.status === 200, `HEAD ${item.path}`, `HTTP ${head.status}`)
     assert(get.status === 200, `GET ${item.path}`, `HTTP ${get.status}`)
     if (get.status !== 200) return
-    assert(hasSignature(Buffer.from(await get.arrayBuffer()), item.kind), `Content ${item.path}`, item.kind)
+    const bytes = Buffer.from(await get.arrayBuffer())
+    assert(hasSignature(bytes, item.kind), `Content ${item.path}`, item.kind)
+    if (item.path.includes('/sample-payloads/')) { validateNrsExample(JSON.parse(bytes.toString('utf8')), item.path); report('pass', `Populated NRS payload ${item.path}`) }
+    if (CURRENT_ASSETS.includes(item.path.slice(1))) assert(bytes.equals(await read(path.join(ROOT, 'public', item.path.slice(1)))), `Live asset matches source ${item.path}`)
+    if (item.path === '/docs/samples/samples-manifest.json') validateUnsignedManifest(JSON.parse(bytes.toString('utf8')))
     const mime = (get.headers.get('content-type') || '').toLowerCase()
     if (item.kind === 'pdf' && !mime.includes('pdf')) warn(`MIME ${item.path}`, mime || 'Missing Content-Type')
     if (item.kind === 'png' && !mime.includes('image/png')) warn(`MIME ${item.path}`, mime || 'Missing Content-Type')
@@ -270,6 +289,9 @@ async function live(options, statuses) {
       const response = await publicRequest(`${origin}${removed}`)
       assert([404, 410].includes(response.status), `Internal review not publicly served: ${removed}`, `HTTP ${response.status}`)
     } catch (error) { report('fail', `Internal review URL check ${removed}`, error.message) }
+  }
+  for (const relative of RETIRED) {
+    try { const response = await publicRequest(`${origin}/${relative}`); assert([404,410].includes(response.status), `Retired asset unavailable: /${relative}`, `HTTP ${response.status}`) } catch (error) { report('fail', `Retired asset /${relative}`, error.message) }
   }
   const pages = [{ route: '/', slug: null }, ...Object.entries(DOC_ROUTES).map(([slug, route]) => ({ slug, route }))]
   for (const { slug, route } of pages) {
@@ -284,6 +306,7 @@ async function live(options, statuses) {
       assert(!includesInternalReviewLink(html), `Public HTML excludes internal review: ${route}`)
       assert(/<html\b/i.test(html) && /<h1\b/i.test(html), `HTML ${route}`)
       if (!slug) continue
+      if (slug === 'api') { try { verifyApiCoverage(html, true); report('pass', 'Live API endpoint coverage') } catch (error) { report('fail', 'Live API endpoint coverage', error.message) } }
       assert(canonicalOf(html) === url, `Canonical ${route}`, canonicalOf(html) || 'Missing or unexpected')
       assert(isNoindex(html) === !isPublic(statuses[slug]), `Robots meta ${route}`, statuses[slug])
     } catch (error) { report('fail', `Public page ${route}`, error.message) }
@@ -330,8 +353,12 @@ async function main() {
   console.log(`DigitalInvoice D8 release verification: ${options.mode}${options.strict ? ' (NRS submission gate)' : ''}\n`)
   const statuses = await statusesFromSource()
   await verifyRemovedInternalReviewSource()
+  try { const r = await verifyResubmissionSource(ROOT); report('pass', 'NRS source coverage and current assets', `${r.endpoints} endpoint/resource entries; ${r.assets} assets`) } catch (error) { report('fail', 'NRS source coverage and current assets', error.message) }
+  const sampleDir = path.join(ROOT, 'public/docs/samples')
+  if (await exists(sampleDir)) assert(!(await fs.readdir(sampleDir)).some(name => name.includes('mock-post-validation')), 'No retired mock QR sample downloads in source')
   if (options.strict) {
     assert(statuses.samples === 'published', 'NRS gate: samples published', `current: ${statuses.samples}`)
+    try { await verifyFreshSpecimens(path.join(ROOT,'public')); report('pass','NRS gate: app-rendered specimen payload and asset hashes') } catch(error) { report('fail','NRS gate: app-rendered specimens',error.message) }
     assert(statuses.sla === 'approved', 'NRS gate: management-approved SLA', `current: ${statuses.sla}`)
     for (const item of resources.filter((entry) => entry.optional)) {
       assert(await exists(path.join(ROOT, 'public', item.path.slice(1))), `NRS gate: ${item.path} source PDF present`)
@@ -344,7 +371,7 @@ async function main() {
   if (options.mode === 'local') await local(options, statuses)
   else await live(options, statuses)
   console.log(`\nSummary: ${counters.pass} passed, ${counters.warn} warnings, ${counters.fail} failed.`)
-  if (!options.strict && (statuses.sla !== 'approved' || statuses.samples !== 'published')) {
+  if (!options.strict) {
     console.log('Note: the documentation site can be published in draft/review state, but is not yet ready for final NRS submission.')
   }
   if (counters.fail) process.exitCode = 1

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188" role="img" aria-labelledby="title desc"><title id="title">B2B clearance and B2C reporting</title><desc id="desc">Target operating sequences • locally implemented controls distinguished from external and planned steps</desc>
+<rect x="0" y="0" width="1680" height="1188" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<rect x="40" y="32" width="1600" height="6" rx="0" fill="#216487" stroke="#216487" stroke-width="0"/>
+<text x="40" y="65" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#216487" text-anchor="start">TEECOMS INTEGRATED SOLUTIONS LIMITED  /  DIGITALINVOICE</text>
+<text x="1640" y="65" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#216487" text-anchor="end">NRS MBS • SI + APP APPLICATION</text>
+<text x="40" y="105" font-family="DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="700" fill="#173247" text-anchor="start">B2B clearance and B2C reporting</text>
+<text x="40" y="132" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536a79" text-anchor="start">Target operating sequences • locally implemented controls distinguished from external and planned steps</text>
+<polyline points="40,1137 1640,1137" fill="none" stroke="#b9cbd3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="1164" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#536a79" text-anchor="start">Design reference v1.1  |  08 December 2026  |  No NRS sandbox access or production clearance claimed</text>
+<text x="1640" y="1164" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#173247" text-anchor="end">2 / 2</text>
+<rect x="40" y="150" width="925" height="940" rx="8" fill="#ffffff" stroke="#b9cbd3" stroke-width="2"/>
+<rect x="41" y="151" width="923" height="45" rx="7" fill="#eff5f7" stroke="#ffffff" stroke-width="0"/>
+<text x="53" y="169" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="start">A  |  B2B / B2G clearance sequence</text>
+<text x="53" y="187" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536a79" text-anchor="start">Manual sandbox lifecycle candidate; production automation and APP exchange not active</text>
+<rect x="988" y="150" width="652" height="940" rx="8" fill="#ffffff" stroke="#b9cbd3" stroke-width="2"/>
+<rect x="989" y="151" width="650" height="45" rx="7" fill="#eff5f7" stroke="#ffffff" stroke-width="0"/>
+<text x="1001" y="169" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="start">B  |  B2C simplified invoice reporting</text>
+<text x="1001" y="187" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536a79" text-anchor="start">24-hour reporting obligation; current queue is dry-run only</text>
+<rect x="40" y="207" width="184" height="58" rx="4" fill="#eff5f7" stroke="#216487" stroke-width="1.6"/>
+<text x="132.0" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">Taxpayer</text>
+<text x="132.0" y="251" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">Staff / approval</text>
+<polyline points="132,265 132,902" fill="none" stroke="#b9cbd3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<rect x="260" y="207" width="184" height="58" rx="4" fill="#eff5f7" stroke="#216487" stroke-width="1.6"/>
+<text x="352.0" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">DigitalInvoice</text>
+<text x="352.0" y="251" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">API + SI/APP</text>
+<polyline points="352,265 352,902" fill="none" stroke="#b9cbd3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<rect x="498" y="207" width="184" height="58" rx="4" fill="#fff5e7" stroke="#92571e" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text x="590.0" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">NRS MBS</text>
+<text x="590.0" y="251" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">External service</text>
+<polyline points="590,265 590,902" fill="none" stroke="#b9cbd3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<rect x="746" y="207" width="184" height="58" rx="4" fill="#fff5e7" stroke="#92571e" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text x="838.0" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">Buyer / APP</text>
+<text x="838.0" y="251" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">External recipient</text>
+<polyline points="838,265 838,902" fill="none" stroke="#b9cbd3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polyline points="132,302 352,302" fill="none" stroke="#216487" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="352,302 341.0,297.0 341.0,307.0" fill="#216487"/>
+<text x="242.0" y="294" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#173247" text-anchor="middle">1. Create / approve</text>
+<polyline points="352,323 457,323 457,352 352,352" fill="none" stroke="#216487" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="352,352 363.0,357.0 363.0,347.0" fill="#216487"/>
+<text x="430" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#173247" text-anchor="middle">2. Build UBL</text>
+<polyline points="352,386 590,386" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="590,386 579.0,381.0 579.0,391.0" fill="#92571e"/>
+<polygon points="352,386 363.0,391.0 363.0,381.0" fill="#92571e"/>
+<text x="471.0" y="378" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">3. GET resources if needed</text>
+<polyline points="352,431 590,431" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="590,431 579.0,426.0 579.0,436.0" fill="#92571e"/>
+<polygon points="352,431 363.0,436.0 363.0,426.0" fill="#92571e"/>
+<text x="471.0" y="423" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">4. POST IRN validate</text>
+<polyline points="352,476 590,476" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="590,476 579.0,471.0 579.0,481.0" fill="#92571e"/>
+<polygon points="352,476 363.0,481.0 363.0,471.0" fill="#92571e"/>
+<text x="471.0" y="468" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">5. POST validate</text>
+<polyline points="352,521 590,521" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="590,521 579.0,516.0 579.0,526.0" fill="#92571e"/>
+<polygon points="352,521 363.0,526.0 363.0,516.0" fill="#92571e"/>
+<text x="471.0" y="513" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">6. POST sign (claim once)</text>
+<polyline points="352,566 590,566" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="590,566 579.0,561.0 579.0,571.0" fill="#92571e"/>
+<polygon points="352,566 363.0,571.0 363.0,561.0" fill="#92571e"/>
+<text x="471.0" y="558" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">7. GET confirm</text>
+<polyline points="352,611 590,611" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="590,611 579.0,606.0 579.0,616.0" fill="#92571e"/>
+<polygon points="352,611 363.0,616.0 363.0,606.0" fill="#92571e"/>
+<text x="471.0" y="603" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">8. GET download</text>
+<polyline points="352,634 457,634 457,663 352,663" fill="none" stroke="#216487" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="352,663 363.0,668.0 363.0,658.0" fill="#216487"/>
+<text x="435" y="629" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#173247" text-anchor="middle">9. Match IRN; store QR</text>
+<polyline points="352,698 590,698" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="590,698 579.0,693.0 579.0,703.0" fill="#92571e"/>
+<polygon points="352,698 363.0,703.0 363.0,693.0" fill="#92571e"/>
+<text x="471.0" y="690" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">10. APP transmit</text>
+<polyline points="590,743 838,743" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="838,743 827.0,738.0 827.0,748.0" fill="#92571e"/>
+<polygon points="590,743 601.0,748.0 601.0,738.0" fill="#92571e"/>
+<text x="714.0" y="735" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">11. Notify / pull / ack</text>
+<polyline points="352,788 838,788" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="838,788 827.0,783.0 827.0,793.0" fill="#92571e"/>
+<text x="595.0" y="780" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">12. Deliver eligible invoice / PDF</text>
+<polyline points="132,833 352,833" fill="none" stroke="#216487" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="352,833 341.0,828.0 341.0,838.0" fill="#216487"/>
+<text x="242.0" y="825" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#173247" text-anchor="middle">13. Record payment</text>
+<polyline points="352,878 590,878" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="590,878 579.0,873.0 579.0,883.0" fill="#92571e"/>
+<polygon points="352,878 363.0,883.0 363.0,873.0" fill="#92571e"/>
+<text x="471.0" y="870" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#92571e" text-anchor="middle">14. PATCH update</text>
+<rect x="58" y="920" width="889" height="144" rx="5" fill="#fff5e7" stroke="#92571e" stroke-width="1"/>
+<text x="74" y="945" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#92571e" text-anchor="start">Failure and verification rules</text>
+<text x="74" y="969" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">Run preflight against synced codes before step 4; correct failures before retry.</text>
+<text x="74" y="988" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">An uncertain signing outcome must be reconciled; never issue a blind duplicate sign.</text>
+<text x="74" y="1007" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">Download is encrypted NRS data, not a ready-made PDF. Match the IRN before display.</text>
+<text x="74" y="1026" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">APP health/lookup and authorised recipient acknowledgement are planned; no live exchange.</text>
+<text x="74" y="1045" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">Payment updates, JAdES/CSID responsibility and automatic clearance require NRS confirmation.</text>
+<rect x="1012" y="208" width="604" height="61" rx="4" fill="#eff5f7" stroke="#216487" stroke-width="1.6"/>
+<text x="1314.0" y="231" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">1. Issue / approve simplified invoice</text>
+<text x="1314.0" y="252" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">Record issue and approval time; build UBL payload.</text>
+<polyline points="1314.0,269 1314.0,294" fill="none" stroke="#216487" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1314.0,294 1319.0,283.0 1309.0,283.0" fill="#216487"/>
+<rect x="1012" y="294" width="604" height="61" rx="4" fill="#eff5f7" stroke="#216487" stroke-width="1.6"/>
+<text x="1314.0" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">2. Create local reporting job</text>
+<text x="1314.0" y="338" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">Current due timestamp = approval + 24h; dry-run tracking.</text>
+<polyline points="1314.0,355 1314.0,380" fill="none" stroke="#216487" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1314.0,380 1319.0,369.0 1309.0,369.0" fill="#216487"/>
+<rect x="1012" y="380" width="604" height="61" rx="4" fill="#eff5f7" stroke="#216487" stroke-width="1.6"/>
+<text x="1314.0" y="403" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">3. Preflight and deadline validation</text>
+<text x="1314.0" y="424" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">Check codes, IRN and totals; enforce issue-time deadline (target).</text>
+<polyline points="1314.0,441 1314.0,466" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="1314.0,466 1319.0,455.0 1309.0,455.0" fill="#92571e"/>
+<rect x="1012" y="466" width="604" height="61" rx="4" fill="#fff5e7" stroke="#92571e" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text x="1314.0" y="489" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">4. Submit to NRS under authorised contract</text>
+<text x="1314.0" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">Use confirmed fiscalization / reporting route; not operational.</text>
+<polyline points="1314.0,527 1314.0,552" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="1314.0,552 1319.0,541.0 1309.0,541.0" fill="#92571e"/>
+<rect x="1012" y="552" width="604" height="61" rx="4" fill="#fff5e7" stroke="#92571e" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text x="1314.0" y="575" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">5. Acceptance / rejection</text>
+<text x="1314.0" y="596" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">Persist matched acceptance evidence; only then mark reported.</text>
+<polyline points="1314.0,613 1314.0,638" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="1314.0,638 1319.0,627.0 1309.0,627.0" fill="#92571e"/>
+<rect x="1012" y="638" width="604" height="61" rx="4" fill="#fff5e7" stroke="#92571e" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text x="1314.0" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="middle">6. QR and document delivery</text>
+<text x="1314.0" y="682" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="middle">After acceptance only; sandbox clearly labelled.</text>
+<rect x="1012" y="730" width="604" height="115" rx="5" fill="#fff5e7" stroke="#92571e" stroke-width="1.5" stroke-dasharray="8 5"/>
+<text x="1025" y="754" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#92571e" text-anchor="start">Exception / deadline monitoring</text>
+<text x="1025" y="778" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">Rejected or uncertain: keep not-reported state; reconcile.</text>
+<text x="1025" y="795" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">Retry only safe operations; escalate overdue or blocked jobs.</text>
+<text x="1025" y="812" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">Deadline must be measured from issuance as NRS requires.</text>
+<text x="1025" y="829" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">Current approval-based timer is not proof of 24h compliance.</text>
+<polyline points="1616,582 1627,582 1627,718 1571,718 1571,730" fill="none" stroke="#92571e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="1571,730 1576.0,719.0 1566.0,719.0" fill="#92571e"/>
+<rect x="1012" y="868" width="604" height="196" rx="5" fill="#eff5f7" stroke="#b9cbd3" stroke-width="1.4"/>
+<text x="1025" y="894" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#173247" text-anchor="start">Control and evidence legend</text>
+<polyline points="1026,919 1074,919" fill="none" stroke="#216487" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1086" y="924" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">Solid: local capability or local processing</text>
+<polyline points="1026,945 1074,945" fill="none" stroke="#92571e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="1086" y="950" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#173247" text-anchor="start">Dashed: external, sandbox-gated or planned</text>
+<text x="1025" y="978" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="start">No authenticated sandbox calls have been run.</text>
+<text x="1025" y="995" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="start">No production licence or operational NRS sender is claimed.</text>
+<text x="1025" y="1012" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="start">NRS credentials: server-only, separate per environment.</text>
+<text x="1025" y="1029" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="start">Sources: NRS v1.1 docs (schema, exchange, QR, use cases);</text>
+<text x="1025" y="1046" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="start">DigitalInvoice API v1.2 and project review v1.1.</text>
+<text x="40" y="1120" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536a79" text-anchor="start">B2B/B2C sequences are conditional designs, not remote acceptance evidence. See the project review for readiness gates and the API guide for endpoint contracts.</text>
+</svg>
